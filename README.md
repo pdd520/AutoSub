@@ -1,6 +1,6 @@
 # 节点订阅统计与下载
 
-更新时间：2026-12-08 15:25 CST
+更新时间：2026-12-09 14:23 CST
 
 ## 节点统计：
 ```
@@ -34,16 +34,16 @@
 [警告] 下载失败：https://raw.githubusercontent.com/lagzian/SS-Collector/main/SS/VM_TrinityBase  404 Client Error: Not Found for url: https://raw.githubusercontent.com/lagzian/SS-Collector/main/SS/VM_TrinityBase
 [警告] 下载失败：https://raw.githubusercontent.com/lagzian/SS-Collector/main/SS/VM_TrinityBase  404 Client Error: Not Found for url: https://raw.githubusercontent.com/lagzian/SS-Collector/main/SS/VM_TrinityBase
 [警告] 下载失败：https://raw.githubusercontent.com/lagzian/SS-Collector/main/SS/VM_TrinityBase  404 Client Error: Not Found for url: https://raw.githubusercontent.com/lagzian/SS-Collector/main/SS/VM_TrinityBase
-[分组] 有效 36 条
-[分组] 失效 16 条
-[写入] ss.txt : 9693 条
+[分组] 有效 37 条
+[分组] 失效 15 条
+[写入] ss.txt : 9718 条
 [写入] ssr.txt : 12 条
-[写入] vmess.txt : 12665 条
-[写入] vless.txt : 16125 条
-[写入] trojan.txt : 3795 条
-[写入] hysteria2.txt : 537 条
-[写入] clash.yaml : 13362 条
-[完成] all.txt : 43094 条
+[写入] vmess.txt : 12691 条
+[写入] vless.txt : 16234 条
+[写入] trojan.txt : 3723 条
+[写入] hysteria2.txt : 526 条
+[写入] clash.yaml : 13749 条
+[完成] all.txt : 43169 条
 ```
 
 ## 下载链接：
