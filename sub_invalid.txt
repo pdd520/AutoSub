@@ -1,6 +1,7 @@
-# 失效订阅（共 14 条）
+# 失效订阅（共 16 条）
 https://raw.githubusercontent.com/Q3dlaXpoaQ/V2rayN_Clash_Node_Getter/main/APIs/sc3.yaml
 https://raw.githubusercontent.com/Q3dlaXpoaQ/V2rayN_Clash_Node_Getter/main/APIs/sc4.yaml
+https://raw.githubusercontent.com/free18/v2ray/main/c.yaml
 https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/yudou66.txt
 https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/nodefree.txt
 https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/v2rayshare.txt
@@ -11,5 +12,6 @@ https://raw.githubusercontent.com/lagzian/SS-Collector/main/SS/VM_TrinityBase
 https://raw.githubusercontent.com/lagzian/SS-Collector/main/SS/TrinityBase
 https://raw.githubusercontent.com/Flikify/getNode/main/clash.yaml
 https://raw.githubusercontent.com/a2470982985/getNode/main/clash.yaml
+https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/c.yaml
 https://raw.githubusercontent.com/lagzian/SS-Collector/main/SS/trinity_clash.yaml
 https://raw.githubusercontent.com/lagzian/SS-Collector/main/SS/VM_TrinityBase
