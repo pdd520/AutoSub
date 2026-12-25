@@ -1,12 +1,16 @@
 # 节点订阅统计与下载
 
-更新时间：2026-12-24 10:13 CST
+更新时间：2026-12-25 10:08 CST
 
 ## 节点统计：
 ```
+[警告] 下载失败：https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.yml  503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.yml
+[警告] 下载失败：https://raw.githubusercontent.com/xiaoji235/airport-free/main/v2ray.txt  503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/xiaoji235/airport-free/main/v2ray.txt
+[警告] 下载失败：https://raw.githubusercontent.com/xiaoji235/airport-free/main/v2ray/v2rayshare.txt  503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/xiaoji235/airport-free/main/v2ray/v2rayshare.txt
 [警告] 下载失败：https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/yudou66.txt  404 Client Error: Not Found for url: https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/yudou66.txt
 [警告] 下载失败：https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/yudou66.txt  404 Client Error: Not Found for url: https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/yudou66.txt
 [警告] 下载失败：https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/yudou66.txt  404 Client Error: Not Found for url: https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/yudou66.txt
+[警告] 下载失败：https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/nodev2ray.txt  503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/nodev2ray.txt
 [警告] 下载失败：https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/nodefree.txt  404 Client Error: Not Found for url: https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/nodefree.txt
 [警告] 下载失败：https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/nodefree.txt  404 Client Error: Not Found for url: https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/nodefree.txt
 [警告] 下载失败：https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/nodefree.txt  404 Client Error: Not Found for url: https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/nodefree.txt
@@ -36,14 +40,14 @@
 [警告] 下载失败：https://raw.githubusercontent.com/lagzian/SS-Collector/main/SS/VM_TrinityBase  404 Client Error: Not Found for url: https://raw.githubusercontent.com/lagzian/SS-Collector/main/SS/VM_TrinityBase
 [分组] 有效 35 条
 [分组] 失效 17 条
-[写入] ss.txt : 10265 条
+[写入] ss.txt : 11642 条
 [写入] ssr.txt : 12 条
-[写入] vmess.txt : 15712 条
-[写入] vless.txt : 13626 条
-[写入] trojan.txt : 3692 条
-[写入] hysteria2.txt : 436 条
-[写入] clash.yaml : 13669 条
-[完成] all.txt : 43981 条
+[写入] vmess.txt : 15743 条
+[写入] vless.txt : 14916 条
+[写入] trojan.txt : 3700 条
+[写入] hysteria2.txt : 553 条
+[写入] clash.yaml : 13809 条
+[完成] all.txt : 46865 条
 ```
 
 ## 下载链接：
