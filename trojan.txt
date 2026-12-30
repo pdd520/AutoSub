@@ -1,21 +1,25 @@
+trojan://01bb2e90-b0a3-8fea-2e5e-111cea1e3e7a@http.dev:443?path=%2FeyJqdW5rIjoiU1lRWEQyblRrSGUiLCJwcm90b2NvbCI6InRyIiwibW9kZSI6InByb3h5aXAiLCJwYW5lbElQcyI6W10sInJlbGF5SWR4Ijo0fQ%3D%3D&amp;security=tls&amp;host=d1.charlie4871.workers.dev&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=d1.charlie4871.workers.dev#🔥Join+Telegram:@Farah_VPN🟣
+trojan://01bb2e90-b0a3-8fea-2e5e-111cea1e3e7a@http.dev:443?path=/eyJqdW5rIjoiU1lRWEQyblRrSGUiLCJwcm90b2NvbCI6InRyIiwibW9kZSI6InByb3h5aXAiLCJwYW5lbElQcyI6W10sInJlbGF5SWR4Ijo0fQ==&security=tls&host=d1.charlie4871.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=d1.charlie4871.workers.dev#🔥Join+Telegram:@Farah_VPN🟣
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@167.88.61.20:443?security=tls&insecure=0&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&allowInsecure=0&sni=api.browseseniorrolesandenhanceyourcareertoday.com#🔥Join+Telegram:@Farah_VPN🟣
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@167.88.61.52:443?security=tls#🔥Join+Telegram:@Farah_VPN🟣
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@193.108.119.15:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=courses.iloverussia2026.com#🔥Join+Telegram:@Farah_VPN🟣
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.152.147.74:443?security=tls&insecure=0&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=api.connectingpeoplewithgreatjobs.com#🔥Join+Telegram:@Farah_VPN🟣
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.112.142:443?security=tls&insecure=0&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&allowInsecure=0&sni=cdn.unlockyourfuturefindyourperfectcareer.com#🔥Join+Telegram:@Farah_VPN🟣
 trojan://20ba0c60-0133-11f1-95ef-1239d0255272@172.64.152.23:443?path=/howdy&security=tls&insecure=1&host=uk1.test3.net&type=ws&allowInsecure=1&sni=uk1.test3.net#🔥Join+Telegram:@Farah_VPN🟣
-trojan://31591f6d-a620-4d78-80c1-a2c1625f8192@43.200.1.210:443?security=tls&amp;headerType=none&amp;type=tcp&amp;allowInsecure=0&amp;sni=43.200.1.210#🔥Join+Telegram:@Farah_VPN🟣
 trojan://31591f6d-a620-4d78-80c1-a2c1625f8192@43.200.1.210:443?security=tls&amp;insecure=0&amp;headerType=none&amp;type=tcp&amp;allowInsecure=0&amp;sni=43.200.1.210#🔥Join+Telegram:@Farah_VPN🟣
 trojan://31591f6d-a620-4d78-80c1-a2c1625f8192@43.200.1.210:443?security=tls&headerType=none&type=tcp&allowInsecure=0&sni=43.200.1.210#🔥Join+Telegram:@Farah_VPN🟣
+trojan://31591f6d-a620-4d78-80c1-a2c1625f8192@43.200.1.210:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=43.200.1.210#🔥Join+Telegram:@Farah_VPN🟣
+trojan://35d0b407d742f02e3aceaa9c28f60e15@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&allowInsecure=1#🔥Join+Telegram:@Farah_VPN🟣
 trojan://3c4e10af98c30972@23.247.137.64:443?mode=gun&amp;security=tls&amp;fp=chrome&amp;type=grpc&amp;serviceName=db&amp;sni=n2.gladns.com#🔥Join+Telegram:@Farah_VPN🟣
 trojan://44e660b0ee21cf3ac66aee2c08af85d2@160.16.107.37:3169?security=tls&amp;headerType=none&amp;type=tcp&amp;sni=www.nintendogames.net#🔥Join+Telegram:@Farah_VPN🟣
 trojan://4ea1d07c-41c2-42b5-954d-414fee051856@df.xiguajiasu.xyz:46002#🔥Join+Telegram:@Farah_VPN🟣
+trojan://5931134d1cde66bf83a54acdfebe7ab2@47.250.84.25:443?#🔥Join+Telegram:@Farah_VPN🟣
 trojan://63db084a-e2ce-46db-9dd6-d4ed2c3d2663@sg01.freeflyingcloud.xyz:35702?sni=sg01.freeflyingcloud.xyz#🔥Join+Telegram:@Farah_VPN🟣
 trojan://669d0ac7b5b64ebbb1abb75d5d540a5c@104.16.159.6:443?path=/6b777a91&security=tls&host=bangladeshipatri.com&type=ws&sni=bangladeshipatri.com#🔥Join+Telegram:@Farah_VPN🟣
 trojan://6c862415-30d2-4813-8e49-42e99a0bd415@104.16.72.101:443?security=tls&sni=space.byu.id.yxls.eu.cc&insecure=0&allowInsecure=0&type=ws&host=space.byu.id.yxls.eu.cc&path=/us-gllc@soskeynets#🔥Join+Telegram:@Farah_VPN🟣
 trojan://6ec301428255a78a1d826988d86cc87e@95.40.110.184:50887?security=tls&amp;insecure=0&amp;headerType=none&amp;type=tcp&amp;allowInsecure=0&amp;sni=www.nintendogames.net#🔥Join+Telegram:@Farah_VPN🟣
 trojan://6ec301428255a78a1d826988d86cc87e@95.40.110.184:50887?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=www.nintendogames.net#🔥Join+Telegram:@Farah_VPN🟣
 trojan://6ec301428255a78a1d826988d86cc87e@95.40.43.135:50887?security=tls&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=www.nintendogames.net#🔥Join+Telegram:@Farah_VPN🟣
+trojan://790c6741-ea40-4af2-99e5-8eaf193d8acc@159.69.25.32:2053?allowInsecure=1&sni=wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id&alpn=http/1.1&type=ws&host=wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id&path=/tr/xgIpW572ghv1vWk0aW9?ed=2560#🔥Join+Telegram:@Farah_VPN🟣
 trojan://7b3109586b86483e3cfbe7acf298df37@77.216.138.73:2083?alpn=h2,http/1.1&fp=chrome&sni=v.bitfabric.cam#🔥Join+Telegram:@Farah_VPN🟣
 trojan://883e3cc8-9613-4f2d-8c42-0dd3d429db55@104.25.95.49:443?path=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&insecure=0&host=ltf8.jueson.de5.net&type=ws&allowInsecure=0&sni=ltf8.jueson.de5.net#🔥Join+Telegram:@Farah_VPN🟣
 trojan://8bS8vVC5CQ2GsckhMh8IT1jv@193.124.46.65:443?security=tls&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=193.124.46.65#🔥Join+Telegram:@Farah_VPN🟣
@@ -25,12 +29,10 @@ trojan://955d4050-3152-42e3-b55a-79958c4566bc@45.78.4.8:4016/?type=tcp&security=
 trojan://@ZhilaVPN@91.107.174.133:14639?mode=auto&path=/&security=reality&pbk=E7nNU4kKyWD1oPuKzzXKsAhc8ZFWxBQuQf_xocrmdTk&fp=chrome&spx=/&type=xhttp&sni=play.google.com&sid=2f368a9b67#🔥Join+Telegram:@Farah_VPN🟣
 trojan://AE62539071@wanted-marmoset.rooster465.autos:443?security=tls&sni=wanted-marmoset.rooster465.autos&path=/#🔥Join+Telegram:@Farah_VPN🟣
 trojan://BxceQaOe@219.79.214.159:443?security=tls&amp;headerType=none&amp;type=tcp&amp;sni=t.me%252Fripaojiedian#🔥Join+Telegram:@Farah_VPN🟣
-trojan://CiK7coMJSTGbfhRFYJGCDJQM@eu1.px.enzonic.com:21402?security=tls&alpn=h2,http/1.1&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=eu1.px.enzonic.com#🔥Join+Telegram:@Farah_VPN🟣
 trojan://CiK7coMJSTGbfhRFYJGCDJQM@eu1.px.enzonic.com:21402?sni=eu1.px.enzonic.com&alpn=h2,http/1.1#🔥Join+Telegram:@Farah_VPN🟣
 trojan://CiK7coMJSTGbfhRFYJGCDJQM@eu1.px.enzonic.com:21402?sni=eu1.px.enzonic.com&amp;alpn=h2%2Chttp%2F1.1#🔥Join+Telegram:@Farah_VPN🟣
 trojan://F1V7MhBl382cAjQnT8MJ9y9DUSQ1uN2J@ger.traffic-tak.ir:8443?security=reality&pqv=F3kr2Uor51L1CfCqPzrbNFPCeeLbECDN35aFbGfi1TYNYy3DZoBnVgi5e4GUV_u2_CcMSQRxrOPXMd-i4fPA-2hsnLQNGrJiLVsLMuY5ofTCcnyc4mQMjoVPGJQ22jf4CIbeBoHgpfJShJpUNM7ridDdq1618mh6Ljv4Jm1Wml5PhQfw_gS1V9X3qCQkPm88Sti7_aPp0Cr0ZdoFNxyxzgyr-TWy21d82rQeBKCzrgfemCiq00Vv2AfKAr2zZs1VsqZAwpxEspyCjgLmtQwlk7E_5krxIyvPa0as3td0R6wB_DaSfAYfDJo8nCyiGmY3RJOIQol4QJ_TMgf8CwnOf8M-HVTZUdZ6BsDmp2Q05FRqtDsr_WEAnxhsuFrRw9KOba6g3fzeUqPbAUh4B8FSFsdJpC7UneaYFaASDSCtOj54Ez8yAlneTiC8720FbNQ1V-tDmsjW79I-V96cgspPxWnzmO38KsfQIZ0q9CSB7MJw_MMg1NCEd79eHDztF5CcESnf-ciiFPu-kyS6pavXOTaL-lNmX-eRLXHGCj-QQREhVI6nOSCov5XjtZ3V95vEnIId5R50UYEii9rbsxvqXDcSsHvVfHqF78ogB_1hDaWqRLalHIsG8BndkqZ0md5RZneuREcElFNX3QBG_2Oqrj87Ru9PcusyYlN6wKW7vtG7Ke7c9Aa8N9MsEGhxd56rkYKpvgcgPdVNwUVAndPOCdepc6moUyEWxgYlXCkGsgpmaKf63SmuArKIjYa1KzHfrO4PpTcJoAdDMrxCDf02AUkxgh4_7V04dC3rlMCIylW-3ULtZPV8XF0OgrPbcIbJxTwntpelp6yNJg4BQT0onEsOdilAb8mb013I5fYLLoPyF-zo-MHoSqJBP2AchlyMMEdijYvAH_uaQWmNljAcoPg_7W_fPTUcZNzu8B1VVE6d4uaep-W90i07upU_VycOUolR-kvMsUQCIVZ99zZH6tnHEkITgT3FTJ7ksZ2l-TtpRyQ-T0S-aDqzK0uzb_NhlndE-15AwzAfv1Fu9qga5C4AifuYvkRiI2CN5YQI4YvoNk3bJWMWi5QjjdXRVYn8PiBGfZ3CKjY_aMR2FCdjVhifbz6K-hV2MUqLYswV6kFXrWfsRUMkkEbUaPBXylvGK6cO8KsNegvsMSP5EYJz9g0Nj9Qzf9yh6MYwCPfFTRF8UPbp0XSPcbqvawgvijYLbsawqjLD9QZ5Tjjf5bx0eWWq0LT1v-a8N3eGGU7Nn6cEvt15IIG1kM3BK21YgDdHsLx5HH_UQikkcJY4KQk9GmtVsLVDJ5vQfnCb9P--m1bk_q669U0-AXK7hCpjXKEry7TyQtK_5HwF6m6YhR_TcWxan87vYAYTFJmZLrGQs87rEPuNa5sW-LqxFObZFb4CxXMxj_LVYft_JHAUQC9G-8WwRVks1FYL4CzNA7LbV273z44isSUhTE53NeTfo-ZlccwbYWMT3mGCZ_Y1ur7a7XxH5prBwjPTZdHMyK6ijXO72iNDQQjUdtoCiz5ttozGRbJUJAy5hBG0K1DnRBfdOpSTr9lbM3EgeabjbG1g1vKTd2U50xnxUutEe6VgEIPuwY7PxnB-Ko8wFXra8wIO3_4GII3LHkMWbWJybuclRT89U_ia9xuVvDqgODzIQ7I7NNFK8Z3tUOlIT_FlnH7G1imcbThTOtxlXt9_XlR1_dlXjMOEnTpwP58JOo_fHIMI9sYng2YsNxPaxu1Wbg2ItP6ty3VH-UjGftdYuCPpLLYdnBsyv1N01qJ9LRj9B5gTLDOMv2Ku5CsWkDUwMB4qwu9ysnBZUWQWYniMYIB058qvU5gm_Z5F0ObVZ5glWzTQNMnSiY7SoUx5TqRFT_yfaBufBBzDQUIDHvOLqhX38vzHrN6RxXfna7Z21PRGwXurDx5eKu3fR9Wj1_iBWT0IrfwX4KCXU3Kevfkf-_47XL761s3F-x52zU6X6HY6cQLu7WtYBo5h9et3sE3tim6owWTQyF987fyzBgI9nnWFZyKRGRfNWRLMy7JgAXv7PO4UA2T9qy21436YORuzPJHPnV92VdbPsASPfLT5EicjM6a9o9z1tgJ8oqBXMzNGGg2JCdebxy9XY4wPjutOiAeRx7f0f3Mw-OG9fS5p7rusl435eyoOvmhLEUu8ZUwZVVCMVBZ-5uVIXOU1Me8VbNWdtvc8cYydmZq_LZ8oEaIjCT06dqV_Ashg0N9k_KPOIW2vKR1gqzp7idIQQk7w05o5s9hKhCYNWSQUrl1R5rd3tgoLnfcuyu7oEaANUtE992C-UU91HjMd9gYvdd6TeCfQRjwC05H6gdUGmVoUbJu4QRYQ4pNTvtqQf7h66YXkV7Q7-tiKNk1fKzD0cMMk2Nf3jbARHkE74-s2sD229eMlo5x5DcIK3BnkTuMICXMZQdYBiVRck3CfK7iGloFJePr1ez4mKYwRTrmyEFHDyxLD-XvH6FM8WAu6d19RAZE6P-Kpdon8ZQE0EDeCDJoDfdbsC6BsUi3HpCpBSsjuX_algs214eU60_8RgUhBXuamrHIGBAR19sn1JkWzCzR6cBk2-fZWvt1KlPQmu52n3iWFA1Q&pbk=VEWqkVrE8xDGgnYuFuRnprmgV0u5UQiExEQciJr8piE&headerType=none&fp=chrome&type=tcp&sni=play.google.com&sid=95ee3fed069cb99c#🔥Join+Telegram:@Farah_VPN🟣
 trojan://F1V7MhBl382cAjQnT8MJ9y9DUSQ1uN2J@ssl-ger.zorfel.ir:8443?security=reality&pbk=VEWqkVrE8xDGgnYuFuRnprmgV0u5UQiExEQciJr8piE&host=/?Telegram---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP&headerType=none&fp=chrome&type=tcp&sni=play.google.com&sid=95ee3fed069cb99c#🔥Join+Telegram:@Farah_VPN🟣
-trojan://F1V7MhBl382cAjQnT8MJ9y9DUSQ1uN2J@ssl-ger.zorfel.ir:8443?security=reality&pqv=F3kr2Uor51L1CfCqPzrbNFPCeeLbECDN35aFbGfi1TYNYy3DZoBnVgi5e4GUV_u2_CcMSQRxrOPXMd-i4fPA-2hsnLQNGrJiLVsLMuY5ofTCcnyc4mQMjoVPGJQ22jf4CIbeBoHgpfJShJpUNM7ridDdq1618mh6Ljv4Jm1Wml5PhQfw_gS1V9X3qCQkPm88Sti7_aPp0Cr0ZdoFNxyxzgyr-TWy21d82rQeBKCzrgfemCiq00Vv2AfKAr2zZs1VsqZAwpxEspyCjgLmtQwlk7E_5krxIyvPa0as3td0R6wB_DaSfAYfDJo8nCyiGmY3RJOIQol4QJ_TMgf8CwnOf8M-HVTZUdZ6BsDmp2Q05FRqtDsr_WEAnxhsuFrRw9KOba6g3fzeUqPbAUh4B8FSFsdJpC7UneaYFaASDSCtOj54Ez8yAlneTiC8720FbNQ1V-tDmsjW79I-V96cgspPxWnzmO38KsfQIZ0q9CSB7MJw_MMg1NCEd79eHDztF5CcESnf-ciiFPu-kyS6pavXOTaL-lNmX-eRLXHGCj-QQREhVI6nOSCov5XjtZ3V95vEnIId5R50UYEii9rbsxvqXDcSsHvVfHqF78ogB_1hDaWqRLalHIsG8BndkqZ0md5RZneuREcElFNX3QBG_2Oqrj87Ru9PcusyYlN6wKW7vtG7Ke7c9Aa8N9MsEGhxd56rkYKpvgcgPdVNwUVAndPOCdepc6moUyEWxgYlXCkGsgpmaKf63SmuArKIjYa1KzHfrO4PpTcJoAdDMrxCDf02AUkxgh4_7V04dC3rlMCIylW-3ULtZPV8XF0OgrPbcIbJxTwntpelp6yNJg4BQT0onEsOdilAb8mb013I5fYLLoPyF-zo-MHoSqJBP2AchlyMMEdijYvAH_uaQWmNljAcoPg_7W_fPTUcZNzu8B1VVE6d4uaep-W90i07upU_VycOUolR-kvMsUQCIVZ99zZH6tnHEkITgT3FTJ7ksZ2l-TtpRyQ-T0S-aDqzK0uzb_NhlndE-15AwzAfv1Fu9qga5C4AifuYvkRiI2CN5YQI4YvoNk3bJWMWi5QjjdXRVYn8PiBGfZ3CKjY_aMR2FCdjVhifbz6K-hV2MUqLYswV6kFXrWfsRUMkkEbUaPBXylvGK6cO8KsNegvsMSP5EYJz9g0Nj9Qzf9yh6MYwCPfFTRF8UPbp0XSPcbqvawgvijYLbsawqjLD9QZ5Tjjf5bx0eWWq0LT1v-a8N3eGGU7Nn6cEvt15IIG1kM3BK21YgDdHsLx5HH_UQikkcJY4KQk9GmtVsLVDJ5vQfnCb9P--m1bk_q669U0-AXK7hCpjXKEry7TyQtK_5HwF6m6YhR_TcWxan87vYAYTFJmZLrGQs87rEPuNa5sW-LqxFObZFb4CxXMxj_LVYft_JHAUQC9G-8WwRVks1FYL4CzNA7LbV273z44isSUhTE53NeTfo-ZlccwbYWMT3mGCZ_Y1ur7a7XxH5prBwjPTZdHMyK6ijXO72iNDQQjUdtoCiz5ttozGRbJUJAy5hBG0K1DnRBfdOpSTr9lbM3EgeabjbG1g1vKTd2U50xnxUutEe6VgEIPuwY7PxnB-Ko8wFXra8wIO3_4GII3LHkMWbWJybuclRT89U_ia9xuVvDqgODzIQ7I7NNFK8Z3tUOlIT_FlnH7G1imcbThTOtxlXt9_XlR1_dlXjMOEnTpwP58JOo_fHIMI9sYng2YsNxPaxu1Wbg2ItP6ty3VH-UjGftdYuCPpLLYdnBsyv1N01qJ9LRj9B5gTLDOMv2Ku5CsWkDUwMB4qwu9ysnBZUWQWYniMYIB058qvU5gm_Z5F0ObVZ5glWzTQNMnSiY7SoUx5TqRFT_yfaBufBBzDQUIDHvOLqhX38vzHrN6RxXfna7Z21PRGwXurDx5eKu3fR9Wj1_iBWT0IrfwX4KCXU3Kevfkf-_47XL761s3F-x52zU6X6HY6cQLu7WtYBo5h9et3sE3tim6owWTQyF987fyzBgI9nnWFZyKRGRfNWRLMy7JgAXv7PO4UA2T9qy21436YORuzPJHPnV92VdbPsASPfLT5EicjM6a9o9z1tgJ8oqBXMzNGGg2JCdebxy9XY4wPjutOiAeRx7f0f3Mw-OG9fS5p7rusl435eyoOvmhLEUu8ZUwZVVCMVBZ-5uVIXOU1Me8VbNWdtvc8cYydmZq_LZ8oEaIjCT06dqV_Ashg0N9k_KPOIW2vKR1gqzp7idIQQk7w05o5s9hKhCYNWSQUrl1R5rd3tgoLnfcuyu7oEaANUtE992C-UU91HjMd9gYvdd6TeCfQRjwC05H6gdUGmVoUbJu4QRYQ4pNTvtqQf7h66YXkV7Q7-tiKNk1fKzD0cMMk2Nf3jbARHkE74-s2sD229eMlo5x5DcIK3BnkTuMICXMZQdYBiVRck3CfK7iGloFJePr1ez4mKYwRTrmyEFHDyxLD-XvH6FM8WAu6d19RAZE6P-Kpdon8ZQE0EDeCDJoDfdbsC6BsUi3HpCpBSsjuX_algs214eU60_8RgUhBXuamrHIGBAR19sn1JkWzCzR6cBk2-fZWvt1KlPQmu52n3iWFA1Q&pbk=VEWqkVrE8xDGgnYuFuRnprmgV0u5UQiExEQciJr8piE&headerType=none&fp=chrome&type=tcp&sni=play.google.com&sid=95ee3fed069cb99c#🔥Join+Telegram:@Farah_VPN🟣
 trojan://FDIypSwe64a3DA7un2R8DFjYXZO3NS05gKZTTOC8SxO0Fy3cqYg3EaFDA3ABaEYKNx39D@kuame.missionsec.us:443?security=tls&amp;headerType=none&amp;type=tcp&amp;sni=kuame.missionsec.us#🔥Join+Telegram:@Farah_VPN🟣
 trojan://I1vtf6pjYsAu-nFnraWAMjKTy90AHitdAz@91.233.8.25:443?security=tls&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=fra34.tracker-ws.click#🔥Join+Telegram:@Farah_VPN🟣
 trojan://Ixtv9_2nDz2YYxxiM3Q7Xncf1OZRHSDF@46.203.233.127:8446?security=tls&alpn=http/1.1&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=filesf1c9.static.tv-av.fun#🔥Join+Telegram:@Farah_VPN🟣
@@ -40,6 +42,8 @@ trojan://MITIVpN@167.82.76.7:443?path=/---@Tarkshodeh---@Tarkshodeh/---@Tarkshod
 trojan://MITIVpN@199.232.78.101:443?path=/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/NLSus---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh&security=tls&alpn=http/1.1&insecure=0&host=mitivpn---ss--s---mitivpn-11e.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#🔥Join+Telegram:@Farah_VPN🟣
 trojan://MITIVpN@199.232.78.160:443?path=/&security=tls&alpn=http/1.1&insecure=0&host=mitivpn---ss--s---mitivpn-44e.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#🔥Join+Telegram:@Farah_VPN🟣
 trojan://MITIVpN@199.232.78.160:443?path=/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/NLSus---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh&security=tls&alpn=http/1.1&insecure=0&host=mitivpn---ss--s---mitivpn-44e.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#🔥Join+Telegram:@Farah_VPN🟣
+trojan://MItIVPN@199.232.78.101:443?security=tls&alpn=http/1.1&insecure=0&host=mitivpn---ss--s---mitivpn-11e.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#🔥Join+Telegram:@Farah_VPN🟣
+trojan://MItIVPN@199.232.78.160:443?security=tls&alpn=http/1.1&insecure=0&host=mitivpn---ss--s---mitivpn-55e.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#🔥Join+Telegram:@Farah_VPN🟣
 trojan://Masir_Sefid@37.156.46.29:2053?security=reality&pbk=w0XepGv1Hk0gBh1Apiw-nvn8SfzjWcDuxdxN1mpaF3g&headerType=none&fp=chrome&spx=/W8svbYrFok2DfFx&type=tcp&sni=store.steampowered.com&sid=20b301df70#🔥Join+Telegram:@Farah_VPN🟣
 trojan://Masir_Sefid@83.228.225.220:1040?security=reality&pbk=w0XepGv1Hk0gBh1Apiw-nvn8SfzjWcDuxdxN1mpaF3g&headerType=none&fp=chrome&spx=/aRBYGa427aKKE16&type=tcp&sni=store.steampowered.com&sid=84e87fdcdf2ea9e8#🔥Join+Telegram:@Farah_VPN🟣
 trojan://Masir_Sefid@84.234.31.249:443?security=reality&headerType=none&fp=chrome&type=tcp&sni=store.steampowered.com#🔥Join+Telegram:@Farah_VPN🟣
@@ -51,13 +55,13 @@ trojan://MiTIVPN@199.232.78.160:443?path=/---@Tarkshodeh---@Tarkshodeh/---@Tarks
 trojan://MiTIVPN@199.232.78.160:443?path=/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/D-e2@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh&security=tls&alpn=http/1.1&insecure=0&host=mitivpn---ss--s---mitivpn-55e.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#🔥Join+Telegram:@Farah_VPN🟣
 trojan://MiTiVPN@140.248.185.253:443?path=/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/s-w@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN&security=tls&alpn=http/1.1&insecure=0&host=4-mitivpn--mitivpn------mitivpn.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#🔥Join+Telegram:@Farah_VPN🟣
 trojan://MiTiVPN@146.75.57.120:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&security=tls&alpn=http/1.1&insecure=0&host=mitivpn--mitivpn.ac.ir&fp=chrome&type=ws&allowInsecure=0&sni=firefox.com#🔥Join+Telegram:@Farah_VPN🟣
-trojan://MiTiVPN@146.75.57.160:443?type=ws&host=Abu.ac.ir&path=/—@MiTiVPN—@MiTiVPN&security=tls&fp=chrome&sni=cdn.akamai.steamstatic.com&alpn=http/1.1&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e#🔥Join+Telegram:@Farah_VPN🟣
 trojan://MiTiVPN@151.101.56.255:443?security=tls&alpn=http/1.1&insecure=0&host=mitivpn---nl--s---mitivpn-2.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#🔥Join+Telegram:@Farah_VPN🟣
 trojan://MiTiVPN@167.82.64.120:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&security=tls&alpn=http/1.1&insecure=0&host=mitivpn--mitivpn.ac.ir&fp=chrome&type=ws&allowInsecure=0&sni=firefox.com#🔥Join+Telegram:@Farah_VPN🟣
 trojan://MiTiVPN@199.232.78.254:443?type=ws&host=Abu.ac.ir&path=/---@MiTiVPN---@MiTiVPN&security=tls&fp=chrome&sni=cdn.akamai.steamstatic.com&alpn=http/1.1&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e#🔥Join+Telegram:@Farah_VPN🟣
 trojan://MiTiVPN@wwww.qarvian.ir:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&security=tls&alpn=http/1.1&insecure=0&host=mitivpn--mitivpn.ac.ir&fp=chrome&type=ws&allowInsecure=0&sni=firefox.com#🔥Join+Telegram:@Farah_VPN🟣
 trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.173:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=/&security=tls&insecure=0&host=0yh5fx0h24pv.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#🔥Join+Telegram:@Farah_VPN🟣
 trojan://Q2N72BKBByXWys3xXi2BKv-VwSEpPypQ@ir8.jetpingnet.com:2104?mode=stream-up&path=/&security=tls&alpn=h2&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=dl.jetpingnet.com#🔥Join+Telegram:@Farah_VPN🟣
+trojan://R3jyS309IFXY1Ta0NKZO_EC5@spider-mohsen-production.up.railway.app:443?path=/live/dc853641-4531-46d4-93d2-fc5eabfabfa9?ed=2560&security=tls&alpn=http/1.1&insecure=1&host=spider-mohsen-production.up.railway.app&fp=chrome&type=ws&allowInsecure=1&sni=spider-mohsen-production.up.railway.app#🔥Join+Telegram:@Farah_VPN🟣
 trojan://SvCfTrojanbcdd0a945ddc@[2606:4700:4408::ac40:9bd1]:443?path=/trojan-cf&security=tls&alpn=http/1.1&insecure=0&host=proxy.csctvawtfagent.com&fp=chrome&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#🔥Join+Telegram:@Farah_VPN🟣
 trojan://SvCfTrojanbcdd0a945ddc@[2a06:98c1:3120::7]:443?path=/trojan-cf&security=tls&alpn=http/1.1&insecure=0&host=proxy.csctvawtfagent.com&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#🔥Join+Telegram:@Farah_VPN🟣
 trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?path=/trojan-cf&security=tls&insecure=0&host=proxy.csctvawtfagent.com&fp=chrome&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#🔥Join+Telegram:@Farah_VPN🟣
@@ -74,12 +78,6 @@ trojan://UX82473651@87.121.33.206:443?security=tls&insecure=0&headerType=none&ty
 trojan://UX82473651@glad-mallard.otter826.click:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=glad-mallard.otter826.click#🔥Join+Telegram:@Farah_VPN🟣
 trojan://UX82473651@logical-kodiak.otter826.click:443?security=tls#🔥Join+Telegram:@Farah_VPN🟣
 trojan://WFer-5gN21nfHbVB2N8s71Z74EPUfzVj@fi.zhabulik.ru:443?security=tls&alpn=h2,http/1.1&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=fi.zhabulik.ru#🔥Join+Telegram:@Farah_VPN🟣
-trojan://XG59623478@concise-buck.rooster465.autos:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=concise-buck.rooster465.autos#🔥Join+Telegram:@Farah_VPN🟣
-trojan://Z-jckziI1rW4yrUMorrv0Q@ipfast.kingmna.com:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=/TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER&security=tls&insecure=0&host=looaboi4jji.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#🔥Join+Telegram:@Farah_VPN🟣
-trojan://Z-jckziI1rW4yrUMorrv0Q@ipfast.kingmna.com:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=/TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER&security=tls&insecure=0&host=looasaaa2boijji.global.ssl.fastly.net&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#🔥Join+Telegram:@Farah_VPN🟣
-trojan://Z-jckziI1rW4yrUMorrv0Q@ipfast.kingmna.com:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=/TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER&security=tls&insecure=0&host=looasaaaboijji.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#🔥Join+Telegram:@Farah_VPN🟣
-trojan://Z-jckziI1rW4yrUMorrv0Q@ipfast.kingmna.com:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=/TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER&security=tls&insecure=0&host=looazzboijji.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#🔥Join+Telegram:@Farah_VPN🟣
-trojan://Z-jckziI1rW4yrUMorrv0Q@ipfast.kingmna.com:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=/TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER&security=tls&insecure=0&host=loosnsj5aboijji.global.ssl.fastly.net&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#🔥Join+Telegram:@Farah_VPN🟣
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?type=tcp&security=tls&fp=chrome&sni=t21.emnode.top#🔥Join+Telegram:@Farah_VPN🟣
 trojan://auto@129.146.254.39:443?path=/@Azarakhsh_Proxy?ed=2560&security=tls&alpn=http/1.1&host=tg.cmliussss.us.kg&fp=chrome&type=ws&sni=tg.cmliussss.us.kg#🔥Join+Telegram:@Farah_VPN🟣
 trojan://auto@iranserver.com:8443?path=/@Azarakhsh_Proxy?ed=2560&security=tls&alpn=http/1.1&host=tg.cmliussss.us.kg&fp=chrome&type=ws&sni=tg.cmliussss.us.kg#🔥Join+Telegram:@Farah_VPN🟣
@@ -102,17 +100,14 @@ trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?secu
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&sni=hk.catxstar.com#🔥Join+Telegram:@Farah_VPN🟣
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=hk.catxstar.com#🔥Join+Telegram:@Farah_VPN🟣
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=hk.catxstar.com#🔥Join+Telegram:@Farah_VPN🟣
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&insecure=1&headerType=none&type=tcp&allowInsecure=1#🔥Join+Telegram:@Farah_VPN🟣
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com&fp=chrome&type=tcp&headerType=none#🔥Join+Telegram:@Farah_VPN🟣
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?sni=hk.catxstar.com#🔥Join+Telegram:@Farah_VPN🟣
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?type=tcp&sni=hk.catxstar.com#🔥Join+Telegram:@Farah_VPN🟣
-trojan://d7563108-615c-4338-a7bd-77f359869a4a@sclass-b1.catcat321.com:20051?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=hk.catxstar.com#🔥Join+Telegram:@Farah_VPN🟣
 trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?sni=107.174.218.92&type=tcp#🔥Join+Telegram:@Farah_VPN🟣
 trojan://db266163-bcd8-4d17-bd11-89dc2d47fe71@trj.thugiping.com:443?security=tls&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=grmtrj.thugiping.com#🔥Join+Telegram:@Farah_VPN🟣
 trojan://de4dbc41-fe13-4498-b5b4-083e451270f6@89.116.46.68:443?path=/my-wbv&security=tls&insecure=0&host=zaintest.vuclip.com.cyylr.eu.cc&type=ws&allowInsecure=0&sni=zaintest.vuclip.com.cyylr.eu.cc#🔥Join+Telegram:@Farah_VPN🟣
 trojan://e0e09a65-9868-43de-9265-0af95e8b4dd8@trj.thugiping.com:443?security=tls&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=grmtrj.thugiping.com#🔥Join+Telegram:@Farah_VPN🟣
-trojan://f2ndj386372kjaxh@v2b.irfast.isroot.in:25403?alpn=h2,http/1.1&fp=chrome&security=tls&sni=&type=tcp#🔥Join+Telegram:@Farah_VPN🟣
-trojan://f426d3c9-fb43-43c0-868b-898dfa451a74@194.5.98.83:8443?security=tls&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=likejennie.pages.dev#🔥Join+Telegram:@Farah_VPN🟣
+trojan://ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f@www.wto.org:8443?allowInsecure=1&sni=jiangjc.pages.dev&type=ws&host=jiangjc.pages.dev&path=/#🔥Join+Telegram:@Farah_VPN🟣
 trojan://ffa7b2ef-fffe-4643-b67c-f9fb9fa65766@trj.thugiping.com:443?security=tls&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=grmtrj.thugiping.com#🔥Join+Telegram:@Farah_VPN🟣
 trojan://frRpTvTxsCwm4vWGz88LMgoe@51.254.243.107:21402?security=tls&alpn=h2,http/1.1&insecure=0&headerType=&type=tcp&allowInsecure=0&sni=eu1.px.enzonic.com#🔥Join+Telegram:@Farah_VPN🟣
 trojan://frRpTvTxsCwm4vWGz88LMgoe@eu1.px.enzonic.com:21402?security=tls&alpn=h2,http/1.1&insecure=0&headerType=&type=tcp&allowInsecure=0&sni=eu1.px.enzonic.com#🔥Join+Telegram:@Farah_VPN🟣
@@ -190,11 +185,14 @@ trojan://humanity@188.114.97.6:443?path=%2Fassignment&security=tls&fm=%7B%22tcp%
 trojan://humanity@188.114.97.6:443?path=//assignment&security=tls&alpn=http/1.1&fm={"tcp":[{"type":"fragment","settings":{"packets":"tlshello","lengths":["0","104"]}}]}&insecure=0&host=www.calmlunch.com&type=ws&allowInsecure=0&sni=www.calmlunch.com#🔥Join+Telegram:@Farah_VPN🟣
 trojan://humanity@188.114.97.6:443?path=//assignment&security=tls&alpn=http/1.1&fm={"tcp":[{"type":"fragment","settings":{"packets":"tlshello","lengths":["0","104"]}}]}&insecure=0&host=www.ignitelimit.com&type=ws&allowInsecure=0&sni=www.ignitelimit.com#🔥Join+Telegram:@Farah_VPN🟣
 trojan://humanity@188.114.97.6:443?path=/assignment&security=tls&alpn=http/1.1&fm={"tcp":[{"type":"fragment","settings":{"packets":"tlshello","lengths":["0","104"]}}]}&insecure=0&host=www.calmlunch.com&type=ws&allowInsecure=0&sni=www.calmlunch.com#🔥Join+Telegram:@Farah_VPN🟣
+trojan://humanity@188.114.97.6:443?path=/assignment&security=tls&alpn=http/1.1&fm={"tcp":[{"type":"fragment","settings":{"packets":"tlshello","lengths":["0","104"]}}]}&insecure=0&host=www.ignitelimit.com&fp=unsafe&type=ws&allowInsecure=0&sni=www.ignitelimit.com#🔥Join+Telegram:@Farah_VPN🟣
 trojan://humanity@188.114.97.6:443?path=/assignment&security=tls&alpn=http/1.1&fm={"tcp":[{"type":"fragment","settings":{"packets":"tlshello","lengths":["0","104"]}}]}&insecure=0&host=www.pleadcourt.org&type=ws&allowInsecure=0&sni=www.pleadcourt.org#🔥Join+Telegram:@Farah_VPN🟣
 trojan://humanity@188.114.97.6:443?path=/assignment&security=tls&alpn=http/1.1&fm={"tcp":[{"type":"fragment","settings":{"packets":"tlshello","lengths":["0","104"]}}]}&insecure=0&host=www.volumeroot.com&type=ws&allowInsecure=0&sni=www.volumeroot.com#🔥Join+Telegram:@Farah_VPN🟣
 trojan://humanity@188.114.97.6:443?path=/assignment&security=tls&alpn=http/1.1&fm={#🔥Join+Telegram:@Farah_VPN🟣
 trojan://humanity@188.114.97.6:443?path=/assignment&security=tls&alpn=http/1.1&insecure=0&host=www.trusteeforward.com&fp=chrome&ech=cloudflare-ech.com+udp://1.1.1.1&type=ws&allowInsecure=0&sni=www.trusteeforward.com#🔥Join+Telegram:@Farah_VPN🟣
 trojan://humanity@188.114.97.6:443?path=/assignment&security=tls&alpn=http/1.1&insecure=0&host=www.volumeroot.com&fp=chrome&ech=cloudflare-ech.com+udp://1.1.1.1&type=ws&allowInsecure=0&sni=www.volumeroot.com#🔥Join+Telegram:@Farah_VPN🟣
+trojan://humanity@188.114.97.6:443?path=/assignment&security=tls&fm={"tcp":[{"type":"fragment","settings":{"packets":"tlshello","lengths":["0","104"]}}]}&insecure=0&host=www.ignitelimit.com&fp=unsafe&type=ws&allowInsecure=0&sni=www.ignitelimit.com#🔥Join+Telegram:@Farah_VPN🟣
+trojan://humanity@188.114.97.6:443?path=/assignment&security=tls&fm={"tcp":[{"type":"fragment","settings":{"packets":"tlshello","lengths":["0","104"]}}]}&insecure=0&host=www.pleadcourt.org&fp=unsafe&type=ws&allowInsecure=0&sni=www.pleadcourt.org#🔥Join+Telegram:@Farah_VPN🟣
 trojan://humanity@188.114.97.6:443?path=/assignment&security=tls&fm={"tcp":[{"type":"fragment","settings":{"packets":"tlshello","lengths":["0","104"]}}]}&insecure=0&host=www.pleadcourt.org&type=ws&allowInsecure=0&sni=www.pleadcourt.org#🔥Join+Telegram:@Farah_VPN🟣
 trojan://humanity@188.114.97.6:443?path=/assignment&security=tls&insecure=0&host=www.calmloud.com&type=ws&allowInsecure=0&sni=www.calmloud.com#🔥Join+Telegram:@Farah_VPN🟣
 trojan://humanity@188.114.97.7:443?path=%2Fassignment&security=tls&alpn=http%2F1.1&fm=tlshello-0-len&insecure=0&host=www.pleadcourt.org&fp=unsafe&type=ws&allowInsecure=0&sni=www.pleadcourt.org#🔥Join+Telegram:@Farah_VPN🟣
@@ -209,6 +207,7 @@ trojan://humanity@188.114.97.8:443?path=%2Fassignment&security=tls&fm=tlshello-0
 trojan://humanity@188.114.97.8:443?path=%2Fassignment&security=tls&fm=tlshello-0-len&insecure=0&host=www.pleadcourt.org&fp=unsafe&type=ws&allowInsecure=0&sni=www.pleadcourt.org#🔥Join+Telegram:@Farah_VPN🟣
 trojan://humanity@188.114.97.8:443?path=%2Fassignment&security=tls&fm=tlshello-0-len&insecure=0&host=www.volumerOot.coM.&fp=unsafe&type=ws&allowInsecure=0&sni=wWw.Volumeroot.cOm.#🔥Join+Telegram:@Farah_VPN🟣
 trojan://humanity@188.114.97.8:443?path=%2Fassignment&security=tls&fm=tlshello-0-len&insecure=0&host=www.volumeroot.com&fp=unsafe&type=ws&allowInsecure=0&sni=www.volumeroot.com#🔥Join+Telegram:@Farah_VPN🟣
+trojan://humanity@188.114.98.0:443?security=tls&sni=www.creationlong.org&type=ws&host=www.creationlong.org&path=%2Fassignment#🔥Join+Telegram:@Farah_VPN🟣
 trojan://humanity@188.42.145.180:443?path=%2Fassignment%3Fed%23Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&insecure=0&host=www.volumeroot.com&type=ws&allowInsecure=0&sni=www.volumeroot.com#🔥Join+Telegram:@Farah_VPN🟣
 trojan://humanity@188.42.145.180:443?path=%2Fassignment&security=tls&alpn=http%2F1.1&insecure=0&host=www.volumerOot.coM.&fp=android&type=ws&allowInsecure=0&sni=wWw.Volumeroot.cOm.#🔥Join+Telegram:@Farah_VPN🟣
 trojan://humanity@188.42.145.180:443?path=%2Fassignment&security=tls&alpn=http%2F1.1&insecure=0&host=www.volumerOot.coM.&fp=firefox&type=ws&allowInsecure=0&sni=wWw.Volumeroot.cOm.#🔥Join+Telegram:@Farah_VPN🟣
@@ -277,6 +276,7 @@ trojan://lDU6Jpl4nSXA-x4sWmb1LQ@ipfast.kingmna.com:443?pcs=cd6e838b9bfe31cab8b3d
 trojan://lDU6Jpl4nSXA-x4sWmb1LQ@ipfast.kingmna.com:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=/TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER&security=tls&insecure=0&host=copy_az_channel_NUFiLTER_17i.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#🔥Join+Telegram:@Farah_VPN🟣
 trojan://lDU6Jpl4nSXA-x4sWmb1LQ@ipfast.kingmna.com:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=/TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER&security=tls&insecure=0&host=copy_az_channel_NUFiLTER_7i.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#🔥Join+Telegram:@Farah_VPN🟣
 trojan://mI7wiFfe88IJluAcsjrTeA@6684c82b33301f686684c82b33301f686684c82b33301f68.valfena.ir:4075?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=e2295065d9dfa0c4.valfena.ir#🔥Join+Telegram:@Farah_VPN🟣
+trojan://miTivpn@151.101.56.90:443?security=tls&alpn=http/1.1&insecure=0&host=mitivpn---ss--s---mitivpn-66e.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#🔥Join+Telegram:@Farah_VPN🟣
 trojan://mitivpn@104.16.72.70:443?path=/index.php/ed=mitivpn&security=tls&alpn=http/1.1&insecure=0&host=gamingdll.ir&fp=chrome&type=ws&allowInsecure=0&sni=gamingdll.ir#🔥Join+Telegram:@Farah_VPN🟣
 trojan://mitivpn@151.101.36.244:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/NLSus---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN&security=tls&alpn=http/1.1&insecure=0&host=mitivpn-mitivpn.ac.ir&fp=chrome&type=ws&allowInsecure=0&sni=ns2.firefox.com#🔥Join+Telegram:@Farah_VPN🟣
 trojan://mitivpn@151.101.56.56:443?path=/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/D-e2@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh&security=tls&alpn=http/1.1&insecure=0&host=mitivpn---ss--s---mitivpn-66e.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#🔥Join+Telegram:@Farah_VPN🟣
@@ -300,9 +300,7 @@ trojan://mitivpn@199.232.78.160:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece
 trojan://mitivpn@208.103.161.248:443?pcs=269860ac87ec93b0940ffdda080a568911f4af517b1967e5535a4355f558f4c4&path=/mitivpn?&security=tls&alpn=http/1.1&insecure=0&host=shah.miti.lifeStyle.&fp=chrome&type=ws&allowInsecure=0&sni=shah.miti.lifeStyle#🔥Join+Telegram:@Farah_VPN🟣
 trojan://mitivpn@216.24.57.245:443?pcs=269860ac87ec93b0940ffdda080a568911f4af517b1967e5535a4355f558f4c4&path=/mitivpn?&security=tls&alpn=http/1.1&insecure=0&host=shah.miti.lifeStyle.&fp=chrome&type=ws&allowInsecure=0&sni=shah.miti.lifeStyle#🔥Join+Telegram:@Farah_VPN🟣
 trojan://mitivpn@27.50.48.49:443?path=/index.html/ed=mitivpn&security=tls&alpn=http/1.1&insecure=0&host=gamingdll.ir&fp=chrome&type=ws&allowInsecure=0&sni=gamingdll.ir#🔥Join+Telegram:@Farah_VPN🟣
-trojan://mitivpn@mitivpn-2.miti.lifestyle:443?pcs=269860ac87ec93b0940ffdda080a568911f4af517b1967e5535a4355f558f4c4&path=/mitivpn?&security=tls&alpn=http/1.1&insecure=0&host=shah.miti.lifeStyle.&fp=chrome&type=ws&allowInsecure=0&sni=shah.miti.lifeStyle#🔥Join+Telegram:@Farah_VPN🟣
 trojan://mitivpn@mitivpn-2.miti.lifestyle:443?type=ws&security=tls&path=/mitivpn?&host=shah.miti.lifeStyle.&sni=shah.miti.lifeStyle&alpn=http/1.1&fp=chrome&pinSHA256=269860ac87ec93b0940ffdda080a568911f4af517b1967e5535a4355f558f4c4&pcs=269860ac87ec93b0940ffdda080a568911f4af517b1967e5535a4355f558f4c4#🔥Join+Telegram:@Farah_VPN🟣
-trojan://mitivpn@mitivpn.miti.lifestyle:443?pcs=269860ac87ec93b0940ffdda080a568911f4af517b1967e5535a4355f558f4c4&path=/mitivpn?&security=tls&alpn=http/1.1&insecure=0&host=shah.miti.lifeStyle.&fp=chrome&type=ws&allowInsecure=0&sni=shah.miti.lifeStyle#🔥Join+Telegram:@Farah_VPN🟣
 trojan://mitivpn@mitivpn.miti.lifestyle:443?type=ws&security=tls&path=/mitivpn?&host=shah.miti.lifeStyle.&sni=shah.miti.lifeStyle&alpn=http/1.1&fp=chrome&pinSHA256=269860ac87ec93b0940ffdda080a568911f4af517b1967e5535a4355f558f4c4&pcs=269860ac87ec93b0940ffdda080a568911f4af517b1967e5535a4355f558f4c4#🔥Join+Telegram:@Farah_VPN🟣
 trojan://nzrc4ma4087c1ukr@104.18.154.96:2083?path=%2FWWEiIlL225IiiILl&amp;security=tls&amp;insecure=0&amp;host=dl1.rahetejarat.com&amp;fp=chrome&amp;type=httpupgrade&amp;allowInsecure=0&amp;sni=dl2.rahetejarat.com#🔥Join+Telegram:@Farah_VPN🟣
 trojan://nzrc4ma4087c1ukr@104.18.154.96:2083?path=/WWEiIlL225IiiILl&security=tls&insecure=0&host=dl1.rahetejarat.com&fp=chrome&type=httpupgrade&allowInsecure=0&sni=dl2.rahetejarat.com#🔥Join+Telegram:@Farah_VPN🟣
@@ -321,430 +319,431 @@ trojan://r-_YbwF.j0TtHVewoFIppramjAnmSfqYzJ@172.238.120.124:443?security=tls&ins
 trojan://s_WEN9lMmufG+qDIsn-4C7JOVAnDdbS3Ui@172.236.220.10:443?security=tls&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=172.236.220.10#🔥Join+Telegram:@Farah_VPN🟣
 trojan://sshs8_6481354771@86.38.247.109:2087?security=tls&sni=ul-singapore1.09vpn.com&fp=&type=tcp#🔥Join+Telegram:@Farah_VPN🟣
 trojan://t5ZTZ0bYgRLNmJKv-Wg2wmsMx21s6RhX@78.17.171.140:2053?path=/2fc2ec03a65d451dffa4592d68c43a29?&security=tls&alpn=http/1.1&insecure=0&host=ra-p1.victorycloud.ru&type=ws&allowInsecure=0&sni=ra-p1.victorycloud.ru#🔥Join+Telegram:@Farah_VPN🟣
-trojan://uAr_Uq9D-o_fL-WLtpNPJA@90.98.0.5:443?type=xhttp&security=tls&path=/&host=ax1oq5um3jgo.global.ssl.fastly.net&mode=auto&sni=office.net&fp=chrome&pinSHA256=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e#🔥Join+Telegram:@Farah_VPN🟣
-trojan://uAr_Uq9D-o_fL-WLtpNPJA@ipfaast1.kingmna.com:443?type=xhttp&security=tls&path=/&host=hk4ig6yof0m1.global.ssl.fastly.net&mode=auto&sni=office.net&fp=chrome&pinSHA256=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e#🔥Join+Telegram:@Farah_VPN🟣
-trojan://uAr_Uq9D-o_fL-WLtpNPJA@ipfaast2.kingmna.com:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=/&security=tls&insecure=0&host=klwzpdygb486.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#🔥Join+Telegram:@Farah_VPN🟣
-trojan://uAr_Uq9D-o_fL-WLtpNPJA@ipfaast2.kingmna.com:443?type=xhttp&security=tls&path=/&host=klwzpdygb486.global.ssl.fastly.net&mode=auto&sni=office.net&fp=chrome&pinSHA256=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e#🔥Join+Telegram:@Farah_VPN🟣
-trojan://uAr_Uq9D-o_fL-WLtpNPJA@ipfaast3.kingmna.com:443?type=xhttp&security=tls&path=/&host=bx83frq0ekit.global.ssl.fastly.net&mode=auto&sni=office.net&fp=chrome&pinSHA256=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e#🔥Join+Telegram:@Farah_VPN🟣
-trojan://uAr_Uq9D-o_fL-WLtpNPJA@ipfaast4.kingmna.com:443?type=xhttp&security=tls&path=/&host=w6ztt3rt1uzl.global.ssl.fastly.net&mode=auto&sni=office.net&fp=chrome&pinSHA256=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e#🔥Join+Telegram:@Farah_VPN🟣
 trojan://xhl549341@104.18.43.174:443?security=tls&alpn=h3&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=tro.baiyi.cloudns.org#🔥Join+Telegram:@Farah_VPN🟣
 trojan://xvwgZ8BFEJd4Cc/hx5hatRpJhalFbeAfUgRX9nDK0GQ=@vip.zetru.nl:2083?fp=chrome&pbk=uJre5cjAFqVZqtp0c9LO7XWGhCPr1UJKOT2NZTJSRjU&security=reality&sid=c389155b&sni=www.cloudflare.com&spx=/81cd3c378effdce&type=tcp#🔥Join+Telegram:@Farah_VPN🟣
-trojan://xvwgZ8BFEJd4Cc/hx5hatRpJhalFbeAfUgRX9nDK0GQ=@vip.zetru.nl:2083?security=reality&pbk=uJre5cjAFqVZqtp0c9LO7XWGhCPr1UJKOT2NZTJSRjU&headerType=none&fp=chrome&spx=/81cd3c378effdce&type=tcp&sni=www.cloudflare.com&sid=c389155b#🔥Join+Telegram:@Farah_VPN🟣
 trojan://f2117e99-9b6e-47fd-b0a9-634a0b15b998@45.64.22.41:443?sni=jgw2.gaox.ml#%F0%9F%87%B2%F0%9F%87%B4MO-45.64.22.41-0036
 trojan://4bd8ab61-7e87-4ee6-be58-fe14fc62e6c0@ca1.trojanvh.xyz:80?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.216-0064
 trojan://dd04c158-1bac-47cd-99c1-5c4f64796dd5@supersouth.xn--mesv7f5toqlp.club:12004?sni=#%F0%9F%87%BA%F0%9F%87%B8US-103.224.182.249-0386
-trojan://ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f@www.wto.org:8443?sni=jiangjc.pages.dev#%F0%9F%8F%81RELAY-172.64.146.66-0638
-trojan://790c6741-ea40-4af2-99e5-8eaf193d8acc@159.69.25.32:2053?sni=wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id#%F0%9F%87%A9%F0%9F%87%AADE-159.69.25.32-0639
-trojan://eadc39f6-48cf-4f35-b786-7d8606bb01a8@152.175.12.244:55619?sni=www.biliimg.com#%F0%9F%87%AD%F0%9F%87%B0HK-152.175.12.244-0640
-trojan://5931134d1cde66bf83a54acdfebe7ab2@47.250.84.25:443?sni=#%F0%9F%87%B2%F0%9F%87%BEMY-47.250.84.25-0641
-trojan://fa44af33-4a12-4967-838a-23cbf2c1b21f@38.106.19.247:22301?sni=qwec35.sadmartini.com#%F0%9F%87%BA%F0%9F%87%B8US-38.106.19.247-0642
-trojan://8d2d5953-d649-4034-94f2-72f2df2623da@168.138.44.176:443?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-168.138.44.176-1409
-trojan://9c822f05-cfdc-479a-9534-60f3d4127435@138.2.113.248:443?sni=#%F0%9F%87%B0%F0%9F%87%B7KR-138.2.113.248-1410
-trojan://F3CSSRxD8uljgF73IAn34C3aE9wSqAzZDp5ZOCpxDBRacNYelOYayKTe826Xy0@45.64.22.55:443?sni=stutter.freetrade.link#%F0%9F%87%B2%F0%9F%87%B4MO-45.64.22.55-1411
-trojan://dbf9bf9c-2c3f-474a-8031-d4c00666a989@129.146.190.42:443?sni=#%F0%9F%87%BA%F0%9F%87%B8US-129.146.190.42-1430
-trojan://e23f408a-012e-4030-8b31-02022031cb50@129.146.135.157:443?sni=#%F0%9F%87%BA%F0%9F%87%B8US-129.146.135.157-1431
-trojan://54080134-2cba-4535-8599-95650bd9aa54@152.67.160.174:443?sni=#%F0%9F%87%AE%F0%9F%87%B3IN-152.67.160.174-1436
-trojan://05742120-ce23-4cc8-88f5-6d221ce45bf4@129.146.242.130:443?sni=#%F0%9F%87%BA%F0%9F%87%B8US-129.146.242.130-1442
-trojan://origin@176.31.83.90:443?sni=#%F0%9F%87%AB%F0%9F%87%B7FR-176.31.83.90-1464
-trojan://TestingServer@@@94.102.53.19:443?sni=#%F0%9F%87%B3%F0%9F%87%B1NL-94.102.53.19-1472
-trojan://HdsUZmsHQW@148.113.141.99:443?sni=#%F0%9F%87%A8%F0%9F%87%A6CA-148.113.141.99-1478
-trojan://Sp3eDVp@185.212.200.75:443?sni=#%F0%9F%87%BA%F0%9F%87%B8US-185.212.200.75-1486
-trojan://ba4fedf8c217c146@120.236.197.205:3389?sni=n2.gladns.com#%F0%9F%87%A8%F0%9F%87%B3CN-120.236.197.205-1637
-trojan://255c924c-1314-4084-9a9e-1d1a82a5cf49@us2.trojanvh.xyz:80?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.216-1733
-trojan://b640d791-ff83-4300-b509-c2a02f97f167@uk1.trojanvh.xyz:80?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.216-1817
-trojan://0b2d98a4-25bc-3d9f-9694-9d1e929de8dd@120.226.39.25:19215?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-120.226.39.25-1896
-trojan://0b2d98a4-25bc-3d9f-9694-9d1e929de8dd@120.226.39.25:19243?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-120.226.39.25-1898
-trojan://0b2d98a4-25bc-3d9f-9694-9d1e929de8dd@120.226.39.25:19201?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-120.226.39.25-1941
-trojan://0b2d98a4-25bc-3d9f-9694-9d1e929de8dd@120.226.39.25:19240?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-120.226.39.25-1943
-trojan://6d64570c-81d4-30fa-b2e2-dce73e1a2702@173.82.240.199:44301?sni=lav002.jd0001.top#%F0%9F%87%BA%F0%9F%87%B8US-173.82.240.199-1954
-trojan://telegram-id-directvpn@3.145.14.67:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%BA%F0%9F%87%B8US-3.145.14.67-1958
-trojan://b8808043-6566-4923-9195-e66bfb553d57@51.38.99.96:443?sni=ba24.ir#%F0%9F%87%AB%F0%9F%87%B7FR-51.38.99.96-1962
-trojan://cd27884b-c5af-34ec-b75f-8248077818fe@144.24.76.54:8443?sni=2.hg.kr.cat77.cloud#%F0%9F%87%B0%F0%9F%87%B7KR-144.24.76.54-1966
-trojan://0b2d98a4-25bc-3d9f-9694-9d1e929de8dd@120.226.39.25:19241?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-120.226.39.25-1976
-trojan://0b2d98a4-25bc-3d9f-9694-9d1e929de8dd@120.226.39.25:19232?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-120.226.39.25-1977
-trojan://0b2d98a4-25bc-3d9f-9694-9d1e929de8dd@120.226.39.25:19233?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-120.226.39.25-1978
-trojan://0b2d98a4-25bc-3d9f-9694-9d1e929de8dd@120.226.39.25:19239?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-120.226.39.25-1979
-trojan://0b2d98a4-25bc-3d9f-9694-9d1e929de8dd@120.226.39.25:19248?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-120.226.39.25-1980
-trojan://0b2d98a4-25bc-3d9f-9694-9d1e929de8dd@120.226.39.25:19245?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-120.226.39.25-1981
-trojan://0b2d98a4-25bc-3d9f-9694-9d1e929de8dd@120.226.39.25:19225?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-120.226.39.25-1983
-trojan://telegram-id-privatevpns@35.177.137.88:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AC%F0%9F%87%A7GB-35.177.137.88-2008
-trojan://telegram-id-directvpn@35.91.162.93:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%BA%F0%9F%87%B8US-35.91.162.93-2009
-trojan://jKRJgS7uvI@155.248.193.254:31853?sni=#%F0%9F%87%BA%F0%9F%87%B8US-155.248.193.254-2026
-trojan://telegram-id-directvpn@35.182.251.60:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%A8%F0%9F%87%A6CA-35.182.251.60-2105
-trojan://6d64570c-81d4-30fa-b2e2-dce73e1a2702@138.2.45.89:44301?sni=osav101.jd0001.top#%F0%9F%87%AF%F0%9F%87%B5JP-138.2.45.89-2115
-trojan://4d111af8-5078-37e0-a583-34155f60b32c@152.70.143.228:44302?sni=#%F0%9F%87%BA%F0%9F%87%B8US-152.70.143.228-2122
-trojan://telegram-id-privatevpns@13.48.202.26:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%B8%F0%9F%87%AASE-13.48.202.26-2123
-trojan://telegram-id-directvpn@34.210.47.105:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%BA%F0%9F%87%B8US-34.210.47.105-2124
-trojan://telegram-id-directvpn@18.222.168.7:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%BA%F0%9F%87%B8US-18.222.168.7-2125
-trojan://telegram-id-privatevpns@3.253.67.209:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AE%F0%9F%87%AAIE-3.253.67.209-2162
-trojan://telegram-id-directvpn@3.239.128.106:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%BA%F0%9F%87%B8US-3.239.128.106-2164
-trojan://telegram-id-privatevpns@54.93.240.151:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%A9%F0%9F%87%AADE-54.93.240.151-2186
-trojan://telegram-id-privatevpns@54.78.157.126:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AE%F0%9F%87%AAIE-54.78.157.126-2187
-trojan://telegram-id-directvpn@34.220.74.123:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%BA%F0%9F%87%B8US-34.220.74.123-2190
-trojan://telegram-id-directvpn@3.129.217.93:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%BA%F0%9F%87%B8US-3.129.217.93-2191
-trojan://265f092f-418b-30c9-a479-4800fd44dd19mielink@159.65.147.91:443?sni=#%F0%9F%87%AE%F0%9F%87%B3IN-159.65.147.91-2204
-trojan://bs6KJkPBW9MP74uHEa@45.80.190.66:443?sni=#%F0%9F%87%A9%F0%9F%87%AADE-45.80.190.66-2228
-trojan://shenmegui@185.49.33.47:8461?sni=$jp.swiftfalcon.app#%F0%9F%87%AC%F0%9F%87%A7GB-185.49.33.47-2238
-trojan://265f092f-418b-30c9-a479-4800fd44dd19mielink@23.145.24.30:443?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-23.145.24.30-2243
-trojan://JeSDlzqBCKqUCmDskZDSIvgscdvOYWbd@gkifo-8-tr-0.tw-tpe-hinet-0-0.o-two.xyz:889?sni=o-two.bond#%F0%9F%87%BA%F0%9F%87%B8US-166.117.53.61-2245
-trojan://265f092f-418b-30c9-a479-4800fd44dd19mielink@103.135.103.229:443?sni=#%F0%9F%87%AD%F0%9F%87%B0HK-103.135.103.229-2257
-trojan://bs6KJkPBW9MP74uHEa@45.80.190.64:443?sni=#%F0%9F%87%A9%F0%9F%87%AADE-45.80.190.64-2275
-trojan://39386ab3-db28-468f-b87b-471f4ab7ca1c@170.64.130.150:443?sni=$trxn.ballistics.top#%F0%9F%87%A6%F0%9F%87%BAAU-170.64.130.150-2288
-trojan://0f098bb2-9fad-3cc3-8acf-2a3268c1eb27@43.154.172.79:10102?sni=#%F0%9F%87%AD%F0%9F%87%B0HK-43.154.172.79-2321
-trojan://giosZwLNqAUWxczWJDYqXQDgNLMYwbKI@ahgjs-4-tr-0.hkg-01.o-two.xyz:889?sni=o-two.bond#%F0%9F%87%BA%F0%9F%87%B8US-166.117.53.61-2368
-trojan://4d111af8-5078-37e0-a583-34155f60b32c@129.146.175.86:44302?sni=phxv001.jd0001.top#%F0%9F%87%BA%F0%9F%87%B8US-129.146.175.86-2369
-trojan://a70b39d1-62ea-4d9e-b681-9c5408352234@103.103.245.125:50418?sni=#%F0%9F%87%AD%F0%9F%87%B0HK-103.103.245.125-2381
-trojan://265f092f-418b-30c9-a479-4800fd44dd19mielink@20.163.90.12:443?sni=paydiu.com#%F0%9F%87%BA%F0%9F%87%B8US-20.163.90.12-2391
-trojan://b57f94c6-7385-47f7-9c8a-55de6098bd2b@zzjp01.fuqiangren.com:20220?sni=#%F0%9F%87%BA%F0%9F%87%B8US-157.254.193.251-2396
-trojan://cfbabf31-2cf6-40ca-9688-abbb682370aa@cn.speedabc.xyz:32002?sni=jp-bgp.speedaccelerate.com#%F0%9F%87%BA%F0%9F%87%B8US-166.117.53.61-2576
-trojan://qj1Dz1CJmFQRhWr1SP80aA@172.67.204.84:443?sni=cdn-21.gsmxreality.com#%F0%9F%8F%81RELAY-172.67.204.84-2591
-trojan://27876_t7d7f4e3f@23.142.200.175:443?sni=#%F0%9F%87%BA%F0%9F%87%B8US-23.142.200.175-2593
-trojan://TNDSJfNv@36.151.195.48:4603?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-36.151.195.48-2594
-trojan://TNDSJfNv@36.151.195.48:4787?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-36.151.195.48-2617
-trojan://bc7593fe-0604-4fbe-a70bYWVzLTI1Ni1nY206Q1VuZFNabllzUEtjdTaclWNFc1RmRBNk5NQU5KSnga3fa58ac5a3ef0-b4ab-11eb-b65e-1239d0255272@ca-trojan.bonds.id:443?sni=#%F0%9F%87%A8%F0%9F%87%A6CA-51.222.86.136-2644
-trojan://xxoo@138.124.183.222:443?sni=138.124.183.222#%F0%9F%87%AA%F0%9F%87%AAEE-138.124.183.222-2703
-trojan://d1478689-439c-4590-b7ce-36e786a02dc3@107.181.161.163:443?sni=107.181.161.163#%F0%9F%87%BA%F0%9F%87%B8US-107.181.161.163-2743
-trojan://4f2c305b-9a03-4493-b3e4-2dff2f1af8c9@103.168.56.77:443?sni=#%F0%9F%87%B2%F0%9F%87%B3MN-103.168.56.77-2834
-trojan://0c6a3341e8d5ab17@103.172.116.196:3389?sni=#%F0%9F%87%B8%F0%9F%87%ACSG-103.172.116.196-2840
-trojan://2a9ba60d-10ce-4f79-97e7-817334456195@3.85.62.200:54527?sni=tr7.tgcunzhang.xyz#%F0%9F%87%BA%F0%9F%87%B8US-3.85.62.200-2904
-trojan://4f2c305b-9a03-4493-b3e4-2dff2f1af8c9@141.95.61.209:1145?sni=#%F0%9F%87%AB%F0%9F%87%B7FR-141.95.61.209-2929
-trojan://b09d2aaa443af97a@211.72.35.155:3389?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-211.72.35.155-3035
-trojan://a1b16d10-4f43-4dd9-8c4f-52065b2b0910@212.90.123.133:28443?sni=#%F0%9F%87%BA%F0%9F%87%B8US-212.90.123.133-3036
-trojan://750a29bf-0a40-437f-b120-38de74ae7eaf@168.138.189.17:28443?sni=#%F0%9F%87%B8%F0%9F%87%ACSG-168.138.189.17-3044
-trojan://8a03bc28-2a33-42c4-be59-30464dbb9954@fra13.yukiss.eu.org:18818?sni=#%F0%9F%87%A9%F0%9F%87%AADE-130.162.230.82-3046
-trojan://b874173c-dfc6-40f4-9542-d973997f9659@103.81.85.238:443?sni=#%F0%9F%87%BB%F0%9F%87%B3VN-103.81.85.238-3047
-trojan://8a03bc28-2a33-42c4-be59-30464dbb9954@london11.yukiss.eu.org:18818?sni=#%F0%9F%87%AC%F0%9F%87%A7GB-140.238.123.200-3050
-trojan://7a566d21dfcd0f12490275fd3dd3cfc4@trs09.bolab.net:443?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-140.227.54.4-3055
-trojan://c60fbf90-4b55-11ed-b935-225401db9d57@51.75.76.22:443?sni=#%F0%9F%87%A9%F0%9F%87%AADE-51.75.76.22-3059
-trojan://a1b16d10-4f43-4dd9-8c4f-52065b2b0910@45.88.148.237:28443?sni=sbank.ir#%F0%9F%87%B7%F0%9F%87%BARU-45.88.148.237-3063
-trojan://3febb05ea76a940f@60.249.3.125:3389?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-60.249.3.125-3064
-trojan://8a03bc28-2a33-42c4-be59-30464dbb9954@ch12.yukiss.eu.org:18818?sni=#%F0%9F%87%A8%F0%9F%87%ADCH-152.67.71.149-3065
-trojan://c19d1432-8b3e-4818-8837-3d160cf65908@138.2.45.243:443?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-138.2.45.243-3066
-trojan://5623be5f-c9da-4511-81a9-b4b39b16edae@103.195.236.24:443?sni=#%F0%9F%87%BB%F0%9F%87%B3VN-103.195.236.24-3068
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.seoulcitygovernment.com.ua:8443?sni=#%F0%9F%87%B0%F0%9F%87%B7KR-183.97.197.76-3073
-trojan://8b475d9e868e43e0@211.72.35.157:3389?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-211.72.35.157-3076
-trojan://8a03bc28-2a33-42c4-be59-30464dbb9954@syd14.yukiss.eu.org:18818?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-152.67.98.224-3082
-trojan://b84d16a244460e09@211.72.35.152:3389?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-211.72.35.152-3083
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.odesa.ua:2053?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-152.175.38.196-3084
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.co.ua:8443?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-60.250.152.229-3095
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@49.212.221.47:2053?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-49.212.221.47-3097
-trojan://xxoo@138.124.183.216:443?sni=#%F0%9F%87%AA%F0%9F%87%AAEE-138.124.183.216-3100
-trojan://750a29bf-0a40-437f-b120-38de74ae7eaf@155.248.172.87:28443?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-155.248.172.87-3102
-trojan://b291d129-ee55-4801-a9b8-b5316e5c37b7@138.2.113.84:443?sni=#%F0%9F%87%B0%F0%9F%87%B7KR-138.2.113.84-3106
-trojan://3a2c0c6c-9ee5-c05f-c951-fcd73831983e@138.2.115.240:443?sni=#%F0%9F%87%B0%F0%9F%87%B7KR-138.2.115.240-3108
-trojan://6e3b4240-38f9-4321-9b3c-bc669a34b848@141.94.76.177:443?sni=#%F0%9F%87%AB%F0%9F%87%B7FR-141.94.76.177-3109
-trojan://40c89b10235c40321e7a3cef82b53a03@trs16.bolab.net:22?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-153.127.215.49-3115
-trojan://7b06d22a8a7c764f@211.72.35.158:3389?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-211.72.35.158-3118
-trojan://f39bd244-f5fe-415c-8b98-a1e5250bf178@129.146.255.158:443?sni=#%F0%9F%87%BA%F0%9F%87%B8US-129.146.255.158-3119
-trojan://40c89b10235c40321e7a3cef82b53a03@trs17.bolab.net:22?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-153.127.203.108-3133
-trojan://d06a3f01-1ff0-4792-9b8e-a5a604bc74a2@168.138.43.89:443?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-168.138.43.89-3135
-trojan://7ac49a893e0bd10c@60.249.3.227:3389?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-60.249.3.227-3141
-trojan://xxoo@146.19.230.241:443?sni=#%F0%9F%87%AB%F0%9F%87%B7FR-146.19.230.241-3146
-trojan://xxoo@194.156.99.39:443?sni=#%F0%9F%87%B7%F0%9F%87%BARU-194.156.99.39-3148
-trojan://8a03bc28-2a33-42c4-be59-30464dbb9954@mel12.yukiss.eu.org:18818?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-168.138.8.86-3151
-trojan://e8c1ab3c-89b3-4933-92df-682e6dce7819@152.67.98.30:443?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-152.67.98.30-3157
-trojan://0cc6b4268dea0ba8@60.249.3.231:3389?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-60.249.3.231-3161
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.kiev.ua:8443?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-60.250.152.229-3164
-trojan://xxoo@138.124.183.226:443?sni=#%F0%9F%87%AA%F0%9F%87%AAEE-138.124.183.226-3189
-trojan://Gl123qwe@los2.playstone.info:23443?sni=#%F0%9F%87%BA%F0%9F%87%B8US-45.63.60.28-3200
-trojan://3gLlCYBipVwr6Y5F@92.118.149.85:443?sni=#%F0%9F%87%A8%F0%9F%87%BFCZ-92.118.149.85-3202
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.if.ua:8443?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-60.250.80.130-3209
-trojan://61605c66-6d41-4b9d-a496-b9898f3f95d0@jp-h1.sshub.xyz:443?sni=#%F0%9F%87%A9%F0%9F%87%AADE-157.90.33.74-3210
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.kherson.ua:2053?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-152.175.38.179-3217
-trojan://750a29bf-0a40-437f-b120-38de74ae7eaf@89.163.220.99:28443?sni=#%F0%9F%87%A9%F0%9F%87%AADE-89.163.220.99-3222
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@133.167.100.203:2053?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-133.167.100.203-3223
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.kharkov.ua:2053?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-152.175.36.18-3226
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.org.ua:8443?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-60.250.152.229-3231
-trojan://q9870219@181.214.99.54:2035?sni=ht.lljllj.buzz#%F0%9F%87%A9%F0%9F%87%AADE-181.214.99.54-3237
-trojan://182228812d1e0f23@60.249.3.230:3389?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-60.249.3.230-3243
-trojan://8b6daf15-8342-482d-b894-1239fd98ce7f@149.56.141.11:443?sni=#%F0%9F%87%A8%F0%9F%87%A6CA-149.56.141.11-3248
-trojan://7b06d22a8a7c764f@211.72.35.154:3389?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-211.72.35.154-3257
-trojan://d4e41ff772c7fd45@45.11.104.94:3389?sni=sbank.ir#%F0%9F%87%AD%F0%9F%87%B0HK-45.11.104.94-3258
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@160.16.145.107:2053?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-160.16.145.107-3263
-trojan://7ac49a893e0bd10c@60.249.3.226:3389?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-60.249.3.226-3269
-trojan://7ac49a893e0bd10c@60.249.3.228:3389?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-60.249.3.228-3274
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.seoulcityhall.com.ua:8443?sni=#%F0%9F%87%B0%F0%9F%87%B7KR-183.97.158.143-3284
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.kyiv.ua:8443?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-60.250.80.31-3287
-trojan://c09eb137-bf68-4658-84e0-102d94b74168@150.230.217.213:443?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-150.230.217.213-3288
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.dp.ua:8443?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-60.250.80.130-3289
-trojan://02e653c9-7c93-46a9-999d-11834bd0c577@132.145.51.172:443?sni=#%F0%9F%87%AC%F0%9F%87%A7GB-132.145.51.172-3291
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.ivano-frankivsk.ua:2053?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-152.175.38.171-3293
-trojan://182228812d1e0f23@60.249.3.229:3389?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-60.249.3.229-3300
-trojan://750a29bf-0a40-437f-b120-38de74ae7eaf@212.90.123.130:28443?sni=#%F0%9F%87%BA%F0%9F%87%B8US-212.90.123.130-3301
-trojan://7118b5f4-0ea4-4c11-be7f-11471cb91e4a@144.24.72.126:443?sni=#%F0%9F%87%B0%F0%9F%87%B7KR-144.24.72.126-3324
-trojan://origin@188.40.251.19:443?sni=#%F0%9F%87%A9%F0%9F%87%AADE-188.40.251.19-3327
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.ivano-frankivsk.ua:8443?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-220.128.128.151-3333
-trojan://7b06d22a8a7c764f@211.72.35.153:3389?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-211.72.35.153-3336
-trojan://5623be5f-c9da-4511-81a9-b4b39b16edae@103.173.255.234:443?sni=#%F0%9F%87%BB%F0%9F%87%B3VN-103.173.255.234-3337
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.kyiv.ua:2053?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-152.175.38.29-3339
-trojan://7b06d22a8a7c764f@211.72.35.156:3389?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-211.72.35.156-3350
-trojan://555034c8-6420-45d0-893c-905c02342150@51.83.186.142:443?sni=pl1.trojanvh.xyz#%F0%9F%87%B5%F0%9F%87%B1PL-51.83.186.142-3362
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.chernigov.ua:2053?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-152.175.36.33-3366
-trojan://430b6895-2e0f-4716-9410-e1339d0f9af6@uk01.clashzone.xyz:54122?sni=filimo.com#%F0%9F%8F%81RELAY-172.67.201.142-3395
-trojan://b09d2aaa443af97a@211.72.35.152:3389?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-211.72.35.152-3408
-trojan://750a29bf-0a40-437f-b120-38de74ae7eaf@210.0.158.220:28443?sni=#%F0%9F%87%AD%F0%9F%87%B0HK-210.0.158.220-3410
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.seoulcityhall.com.ua:2053?sni=#%F0%9F%87%B0%F0%9F%87%B7KR-183.97.158.143-3413
-trojan://da777aae-defb-41d0-a183-2c27da2b4677@150.230.96.103:443?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-150.230.96.103-3419
-trojan://Gl123qwe@us.playstone.info:23443?sni=#%F0%9F%87%BA%F0%9F%87%B8US-104.224.176.186-3420
-trojan://5623be5f-c9da-4511-81a9-b4b39b16edae@103.173.255.21:443?sni=sbank.ir#%F0%9F%87%BB%F0%9F%87%B3VN-103.173.255.21-3443
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.biz.ua:8443?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-220.128.128.151-3445
-trojan://40c89b10235c40321e7a3cef82b53a03@trs12.bolab.net:22?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-153.125.148.41-3464
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.odessa.ua:2053?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-152.175.38.197-3475
-trojan://750a29bf-0a40-437f-b120-38de74ae7eaf@62.210.254.72:28443?sni=#%F0%9F%87%AB%F0%9F%87%B7FR-62.210.254.72-3482
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.cn.ua:8443?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-60.250.152.229-3484
-trojan://c2b0a060-44b0-11ed-ad2e-1239d0255272@51.81.82.15:443?sni=#%F0%9F%87%BA%F0%9F%87%B8US-51.81.82.15-3493
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.chernovtsy.ua:8443?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-60.250.80.31-3503
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.kiev.ua:2053?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-152.175.36.141-3504
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.net.ua:8443?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-220.128.135.193-3506
-trojan://e05c749b-7c6b-41b8-9c71-9dcf685edf4a@152.67.162.166:443?sni=#%F0%9F%87%AE%F0%9F%87%B3IN-152.67.162.166-3515
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@219.94.250.108:2053?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-219.94.250.108-3525
-trojan://750a29bf-0a40-437f-b120-38de74ae7eaf@45.82.253.234:28443?sni=#%F0%9F%87%A8%F0%9F%87%BECY-45.82.253.234-3527
-trojan://4f9ca636-5195-406a-b48c-0388689dd9a7@212.24.103.3:443?sni=#%F0%9F%87%B1%F0%9F%87%B9LT-212.24.103.3-3529
-trojan://f2117e99-9b6e-47fd-b0a9-634a0b15b998@146.56.189.146:443?sni=#%F0%9F%87%B0%F0%9F%87%B7KR-146.56.189.146-3538
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.com.ua:8443?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-60.250.80.31-3552
-trojan://5623be5f-c9da-4511-81a9-b4b39b16edae@103.173.255.127:443?sni=sbank.ir#%F0%9F%87%BB%F0%9F%87%B3VN-103.173.255.127-3560
-trojan://750a29bf-0a40-437f-b120-38de74ae7eaf@45.88.148.234:28443?sni=#%F0%9F%87%B7%F0%9F%87%BARU-45.88.148.234-3565
-trojan://a1b16d10-4f43-4dd9-8c4f-52065b2b0910@45.82.253.237:28443?sni=#%F0%9F%87%A8%F0%9F%87%BECY-45.82.253.237-3568
-trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@153.121.74.146:2053?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-153.121.74.146-3576
-trojan://750a29bf-0a40-437f-b120-38de74ae7eaf@141.147.191.85:28443?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-141.147.191.85-3583
-trojan://d4e41ff772c7fd45@23.247.137.70:3389?sni=#%F0%9F%87%BA%F0%9F%87%B8US-23.247.137.70-3584
-trojan://FLpONjB2Lb@139.162.45.139:443?sni=#%F0%9F%87%B8%F0%9F%87%ACSG-139.162.45.139-3596
-trojan://8d2d5953-d649-4034-94f2-72f2df2623da@168.138.44.176:443?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-168.138.44.176-3793
-trojan://f2117e99-9b6e-47fd-b0a9-634a0b15b998@146.56.189.146:443?sni=#%F0%9F%87%B0%F0%9F%87%B7KR-146.56.189.146-3879
-trojan://8b6daf15-8342-482d-b894-1239fd98ce7f@149.56.141.11:443?sni=#%F0%9F%87%A8%F0%9F%87%A6CA-149.56.141.11-3960
-trojan://b84d16a244460e09@211.72.35.152:3389?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-211.72.35.152-4151
-trojan://8b475d9e868e43e0@211.72.35.157:3389?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-211.72.35.157-4165
-trojan://8078dd51-d4d9-4024-89df-50e358a00a54@103.195.236.24:443?sni=#%F0%9F%87%BB%F0%9F%87%B3VN-103.195.236.24-4207
-trojan://52171d41-9367-429f-baa6-43660a6c84e4@103.81.85.238:443?sni=#%F0%9F%87%BB%F0%9F%87%B3VN-103.81.85.238-4212
-trojan://f1963001-20c7-464b-8a66-c15ba6f798d0@tw01.henet.top:30000?sni=#%F0%9F%8F%81RELAY-104.21.5.27-4346
-trojan://459d23f4-dcfd-4fef-9ba3-ef0ad10fc336@jp.mjt001.com:443?sni=jp.mjt001.com#%F0%9F%87%A6%F0%9F%87%BAAU-162.4.84.247-4366
-trojan://xxoo@3.34.6.217:443?sni=#%F0%9F%87%B0%F0%9F%87%B7KR-3.34.6.217-4383
-trojan://555034c8-6420-45d0-893c-905c02342150@51.83.186.142:80?sni=pl1.trojanvh.xyz#%F0%9F%87%B5%F0%9F%87%B1PL-51.83.186.142-4391
-trojan://973ed2e0-c4d8-4737-a093-71629148086d@51.77.213.197:443?sni=frt2.sshocean.net#%F0%9F%87%AB%F0%9F%87%B7FR-51.77.213.197-4650
-trojan://vvip-periantara@38.9.140.66:443?sni=id3tr.jagoan.vip#%F0%9F%87%BA%F0%9F%87%B8US-38.9.140.66-4655
-trojan://Sp3eDVp@51.77.71.131:443?sni=#%F0%9F%87%A9%F0%9F%87%AADE-51.77.71.131-4743
-trojan://origin@51.77.71.134:443?sni=#%F0%9F%87%A9%F0%9F%87%AADE-51.77.71.134-4748
-trojan://2dab5d78-5c56-4252-850d-c037753a40db@51.81.211.171:443?sni=#%F0%9F%87%BA%F0%9F%87%B8US-51.81.211.171-4751
-trojan://8A613C3A-E24E-18C2-4B5E-CB104D83C88C@oss-cn-guangzhou.westdatacloud.xyz:20015?sni=#%F0%9F%87%AD%F0%9F%87%B0HK-8.217.195.68-4762
-trojan://14bdba6dede262387ebdebaa706e1c90@trs12.bolab.net:443?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-153.125.148.41-4767
-trojan://8800c518-e68a-4441-a45c-cd67855784c8@hk1.sanfen001.pics:443?sni=hk1.sanfen001.pics#%F0%9F%8F%81RELAY-172.67.215.250-4774
-trojan://8800c518-e68a-4441-a45c-cd67855784c8@hk2.sanfen001.pics:443?sni=#%F0%9F%8F%81RELAY-104.21.91.112-4776
-trojan://8800c518-e68a-4441-a45c-cd67855784c8@jp2.sanfen001.pics:443?sni=jp1.sanfen001.pics#%F0%9F%8F%81RELAY-104.21.91.112-4777
-trojan://8800c518-e68a-4441-a45c-cd67855784c8@kr1.sanfen001.pics:443?sni=#%F0%9F%8F%81RELAY-104.21.91.112-4778
-trojan://8800c518-e68a-4441-a45c-cd67855784c8@kr2.sanfen001.pics:443?sni=kr1.sanfen001.pics#%F0%9F%8F%81RELAY-104.21.91.112-4779
-trojan://b26e31e5-eac1-45b0-9069-83830bd69521@20.187.85.198:443?sni=hkt.iamnotagoodman.com#%F0%9F%87%AD%F0%9F%87%B0HK-20.187.85.198-4858
-trojan://ceaea123-1b4b-469b-8358-bcd5f5529305@104.208.100.101:443?sni=uk.liangyuandian.top#%F0%9F%87%AD%F0%9F%87%B0HK-104.208.100.101-4859
-trojan://28d98f761aca9d636f44db62544628eb@45.66.134.219:443?sni=#%F0%9F%87%A6%F0%9F%87%AAAE-45.66.134.219-4860
-trojan://7x42LetRa0@106.180.225.69:1443?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-106.180.225.69-4861
-trojan://4f7dc540-d244-4e64-af21-4b5bb300add3@132.226.5.246:443?sni=www.tokyo2023.ga#%F0%9F%87%AF%F0%9F%87%B5JP-132.226.5.246-4862
-trojan://YWVzLTI1Ni1nY206eHBRd3lWNFc1RmRBNk5NQU5KSng3M1VT@2.58.242.43:443?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-2.58.242.43-4864
-trojan://1b5eff5a-f36b-4149-8001-7c8c0c4ed2eb@43.206.67.76:36306?sni=sunmoon02.abzoones.xyz#%F0%9F%87%AF%F0%9F%87%B5JP-43.206.67.76-4900
-trojan://f42e1a2e-e650-44f4-8d17-bcb68663da18@150.230.201.192:443?sni=www.seetheworldjp.ga#%F0%9F%87%AF%F0%9F%87%B5JP-150.230.201.192-4901
-trojan://b5fc9fa9-796d-4185-a316-395ecac04a85@150.230.249.20:443?sni=www.gomacau.gq#%F0%9F%87%B0%F0%9F%87%B7KR-150.230.249.20-4902
-trojan://c51d3975-a40c-4a5b-929b-c8595ed87850@15.168.28.231:443?sni=wel-usgt.optage.moe#%F0%9F%87%AF%F0%9F%87%B5JP-15.168.28.231-4904
-trojan://WpfQAbO2wg@45.9.10.103:443?sni=#%F0%9F%87%BA%F0%9F%87%B8US-45.9.10.103-4905
-trojan://idc117okt@103.176.78.153:443?sni=#%F0%9F%87%AE%F0%9F%87%A9ID-103.176.78.153-4925
-trojan://6f6ae34d-fe7f-4ca1-a912-ecc01386bdc4@103.173.155.72:28443?sni=#%F0%9F%87%BB%F0%9F%87%B3VN-103.173.155.72-4926
-trojan://0f5e6d9a-49af-4bc0-b04b-503102382144@51.195.219.173:443?sni=ukt1.sshocean.net#%F0%9F%87%AB%F0%9F%87%B7FR-51.195.219.173-4929
-trojan://8697fe6b-1lWNFc1RmRBNk5NQU5KSnga3fa58ac5a3ef0-b4ab-11eb-b65e-1239d0255272@185.44.76.188:443?sni=#%F0%9F%87%AC%F0%9F%87%A7GB-185.44.76.188-4930
-trojan://67e200f1-4ff5-42ca-8425-3f16f7986c29@51.89.22.228:443?sni=t1.samsung.bforward2.uk#%F0%9F%87%AC%F0%9F%87%A7GB-51.89.22.228-4933
-trojan://dfbf0d67-f03d-4184-a224-c2d64a571f99@s2.hazz.win:12340?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.141-4962
-trojan://dfbf0d67-f03d-4184-a224-c2d64a571f99@s4.hazz.win:12340?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.141-4993
-trojan://4863e1b2-ec2f-4c71-b862-ce533028e57e@trus.moonfree.top:443?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-162.4.84.241-5011
-trojan://7dafe71e-2be6-302f-bdfc-e6319a3299bc@15.204.20.229:443?sni=#%F0%9F%87%BA%F0%9F%87%B8US-15.204.20.229-5016
-trojan://dfbf0d67-f03d-4184-a224-c2d64a571f99@s1.hazz.win:12340?sni=edge.apple.com#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.141-5032
-trojan://6711c6cf-847a-4177-b059-55f519b09de4@103.173.155.72:38000?sni=#%F0%9F%87%BB%F0%9F%87%B3VN-103.173.155.72-5039
-trojan://dfbf0d67-f03d-4184-a224-c2d64a571f99@s3.hazz.win:12340?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.141-5077
-trojan://274c1b23-2bfe-40ac-943c-ebc1aa044b22@41.216.177.41:443?sni=#%F0%9F%87%AE%F0%9F%87%A9ID-41.216.177.41-5083
-trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.2:10819?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.2-5126
-trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.8:10821?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.8-5127
-trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.7:10823?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.7-5128
-trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.6:10820?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.6-5129
-trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.7:10822?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.7-5130
-trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.8:10825?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.8-5131
-trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.6:10824?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.6-5132
-trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.9:10822?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.9-5133
-trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.9:10820?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.9-5134
-trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.9:10824?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.9-5135
-trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.9:10825?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.9-5136
-trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.3:10819?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.3-5137
-trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.7:10826?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.7-5138
-trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.6:10822?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.6-5139
-trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.8:10823?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.8-5140
-trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.4:10825?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.4-5141
-trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.2:10820?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.2-5142
-trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.8:10824?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.8-5143
-trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.2:10826?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.2-5144
-trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.5:10826?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.5-5145
-trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.9:10819?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.9-5146
-trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.7:10821?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.7-5147
-trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.7:10819?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.7-5148
-trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.4:10826?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.4-5149
-trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.6:10823?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.6-5150
-trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.5:10823?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.5-5151
-trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.5:10822?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.5-5152
-trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.8:10819?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.8-5153
-trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.9:10826?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.9-5154
-trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.2:10823?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.2-5155
-trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.3:10823?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.3-5156
-trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.4:10824?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.4-5157
-trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.2:10824?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.2-5158
-trojan://cc05b267-2e17-4e73-92f0-2cf603aa5997@146.56.179.67:40005?sni=#%F0%9F%87%B0%F0%9F%87%B7KR-146.56.179.67-5159
-trojan://38f169d6-d202-4b1b-8db8-e6eb1648f5cf@43.160.197.160:443?sni=#%F0%9F%87%B8%F0%9F%87%ACSG-43.160.197.160-5265
-trojan://rtnh-WQg1NoSn3w5Wgvat_w1bbVKXz7n@nl42.x8lab.org:9443?sni=#%F0%9F%87%B3%F0%9F%87%B1NL-144.31.30.104-5267
-trojan://LSS6HLnp7IeEEJUcox@nl-1.tr202607.com:443?sni=#%F0%9F%87%B3%F0%9F%87%B1NL-78.142.194.98-5368
-trojan://ND91608427@18.179.31.199:443?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-18.179.31.199-5418
-trojan://IQ68037294@81.28.13.92:443?sni=#%F0%9F%87%B8%F0%9F%87%ACSG-81.28.13.92-5438
-trojan://FkQH0Q5EFneySv20Qj3yoArD2GSb2XZF@95.143.196.32:443?sni=#%F0%9F%87%B8%F0%9F%87%AASE-95.143.196.32-5439
-trojan://8r<[9'l6hAO#8ZQi@64.176.36.61:443?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-64.176.36.61-5518
-trojan://OnHLrkVqZVtZyulTwC4bHrIbW7GyUDttKVNGEYVR12Y=@192.236.151.43:443?sni=#%F0%9F%87%BA%F0%9F%87%B8US-192.236.151.43-5519
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.114.166:443?sni=#%F0%9F%87%BA%F0%9F%87%B8US-66.163.114.166-5520
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.114.114:443?sni=#%F0%9F%87%BA%F0%9F%87%B8US-66.163.114.114-5521
-trojan://M08tvzYWtUEJNtbpHp@194.124.216.192:443?sni=#%F0%9F%87%B3%F0%9F%87%B1NL-194.124.216.192-5524
-trojan://F3NzMNuYnG7akU2mSlBY@193.123.160.109:8443?sni=www.microsoft.com#%F0%9F%87%AF%F0%9F%87%B5JP-193.123.160.109-5564
-trojan://kSZddpnUKy@150.136.57.125:41106?sni=#%F0%9F%87%BA%F0%9F%87%B8US-150.136.57.125-5703
-trojan://7166e17c-286a-4aca-8383-250506f4e1d3@bauhinia01.abzoones.xyz:36501?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.142-5791
-trojan://7166e17c-286a-4aca-8383-250506f4e1d3@bauhinia01.abzoones.xyz:36701?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.142-5792
-trojan://b9b55277-010a-48de-8ad9-0fa1bb7de676@bauhinia01.abzoones.xyz:36401?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.142-5797
-trojan://b9b55277-010a-48de-8ad9-0fa1bb7de676@bauhinia01.abzoones.xyz:36206?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.142-5800
-trojan://b9b55277-010a-48de-8ad9-0fa1bb7de676@bauhinia01.abzoones.xyz:36201?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.142-5803
-trojan://b9b55277-010a-48de-8ad9-0fa1bb7de676@bauhinia01.abzoones.xyz:36306?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.142-5804
-trojan://b9b55277-010a-48de-8ad9-0fa1bb7de676@bauhinia01.abzoones.xyz:36301?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.142-5805
-trojan://b9b55277-010a-48de-8ad9-0fa1bb7de676@bauhinia01.abzoones.xyz:36106?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.142-5806
-trojan://b9b55277-010a-48de-8ad9-0fa1bb7de676@bauhinia01.abzoones.xyz:36116?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.142-5810
-trojan://b9b55277-010a-48de-8ad9-0fa1bb7de676@bauhinia01.abzoones.xyz:36601?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.142-5838
-trojan://7166e17c-286a-4aca-8383-250506f4e1d3@bauhinia01.abzoones.xyz:36206?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.142-5851
-trojan://7166e17c-286a-4aca-8383-250506f47166e17c-286a-4aca-8383-250506f4e1d3@bauhinia01.abzoones.xyz:36116?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.142-5860
-trojan://a13820c547fa34c5c45515c12f0cd576@zz6.91js.pw:10051?sni=#%F0%9F%87%BA%F0%9F%87%B8US-38.55.10.40-5885
-trojan://affae2e0-e84b-11ec-b09f-1239d0255272@trojan1.udpgw.com:443?sni=#%F0%9F%87%B8%F0%9F%87%ACSG-172.104.51.247-6000
-trojan://iyinglong@18.141.8.87:443?sni=#%F0%9F%87%B8%F0%9F%87%ACSG-18.141.8.87-6001
-trojan://973ef350-f6a5-11ec-9274-1239d0255272@trojan2.udpgw.com:443?sni=#%F0%9F%87%B8%F0%9F%87%ACSG-128.199.185.211-6002
-trojan://iyinglong@18.140.67.76:443?sni=#%F0%9F%87%B8%F0%9F%87%ACSG-18.140.67.76-6003
-trojan://71086710-33eb-11ed-adce-1239d0255272@sg1-trojan.bonds.id:443?sni=#%F0%9F%87%B8%F0%9F%87%ACSG-103.253.24.212-6005
-trojan://08964210-e7b8-11ec-95aa-1239d0255272@w12.udpgw.com:443?sni=#%F0%9F%87%B8%F0%9F%87%ACSG-172.104.177.105-6007
-trojan://8aab51da-6b67-4bd2-b6e6-5ab3008cf53e@jp.iamnotagoodman.com:443?sni=#%F0%9F%87%A9%F0%9F%87%AADE-157.90.33.74-6095
-trojan://iyinglong@13.213.69.245:443?sni=#%F0%9F%87%B8%F0%9F%87%ACSG-13.213.69.245-6096
-trojan://cd39f62aed7b90f6@5.44.249.43:3389?sni=#%F0%9F%87%B8%F0%9F%87%ACSG-5.44.249.43-6124
-trojan://6f0a9d0fa39d65fa@5.44.249.43:3389?sni=#%F0%9F%87%B8%F0%9F%87%ACSG-5.44.249.43-6126
-trojan://KLF0qOU0ZZGw5Tnu@121.78.213.3:443?sni=swift.protocolbuffer.com#%F0%9F%87%B0%F0%9F%87%B7KR-121.78.213.3-7282
-trojan://ae7cc604-d970-4200-9a9b-eb45087b4fc1@43.198.12.229:28443?sni=mzy.hruqoaw.cn#%F0%9F%87%AD%F0%9F%87%B0HK-43.198.12.229-7283
-trojan://bb5b1337-fa9e-4e00-b8c6-1110e626171d@119.247.119.212:443?sni=sg-01.tiktokcdn.top#%F0%9F%87%AD%F0%9F%87%B0HK-119.247.119.212-7289
-trojan://SyOxpKxC8u5jgNa3DCZ34y3D9CRenFcaABpYATEeqI2RSaXD76zS8YF0Owl3lZ@219.76.13.181:443?sni=arbettp.freetrade.link#%F0%9F%87%AD%F0%9F%87%B0HK-219.76.13.181-7290
-trojan://F3CSSRxD8uljgF73IAn34C3aE9wSqAzZDp5ZOCpxDBRacNYelOYayKTe826Xy0@219.76.13.180:443?sni=stutter.freetrade.link#%F0%9F%87%AD%F0%9F%87%B0HK-219.76.13.180-7291
-trojan://ZRYSly2IRuFlgpZCaep3Ey3DDXqTDczO04aeC8F36OjaYSCABnA573wN8xxK9S@47.52.101.237:443?sni=httah.freetrade.link#%F0%9F%87%AD%F0%9F%87%B0HK-47.52.101.237-7293
-trojan://ZFYOpKqD8uEClpZ2ya83cyCDalwSOYz3F3eCxnBD4eSXNSR5R0aAATj7I3x69g@219.76.13.175:443?sni=golang.protocolbuffer.com#%F0%9F%87%AD%F0%9F%87%B0HK-219.76.13.175-7296
-trojan://idc117okt@103.226.139.201:443?sni=#%F0%9F%87%AE%F0%9F%87%A9ID-103.226.139.201-7299
-trojan://ZDAAFTxBNu5j9pl3Re834a3xSXwOZYeIlE30Dp86qc7yYgKaDCaROCSSnz2FCy@121.78.213.3:443?sni=csharp.protocolbuffer.com#%F0%9F%87%B0%F0%9F%87%B7KR-121.78.213.3-7303
-trojan://xSYy8KOpEyOjgaNFCeC3a72DS6wBAcz90pDZRRSXnxquIFZlT5433ClYD38aeA@45.64.22.55:443?sni=yokoha.freetrade.link#%F0%9F%87%B2%F0%9F%87%B4MO-45.64.22.55-7307
-trojan://Z3YS0KxB8u5jgp736e834y3DaXwSOYzxlFDFqpNCaalDA9CEIRceZOCAnR2yTS@45.64.22.23:443?sni=reooec.freetrade.link#%F0%9F%87%B2%F0%9F%87%B4MO-45.64.22.23-7309
-trojan://Z3YS0KxB8u5jgp736e834y3DaXwSOYzxlFDFqpNCaalDA9CEIRceZOCAnR2yTS@45.64.22.55:443?sni=reooec.freetrade.link#%F0%9F%87%B2%F0%9F%87%B4MO-45.64.22.55-7313
-trojan://ca2345ba-46e7-3991-b1b7-45d18954caf1@20.24.192.3:20712?sni=ssl.ssl12.xyz#%F0%9F%87%AD%F0%9F%87%B0HK-20.24.192.3-7351
-trojan://xxoo@us.blazeppn.info:443?sni=telewebion.com#%F0%9F%87%A9%F0%9F%87%AADE-157.90.33.73-7409
-trojan://b640d791-ff83-4300-b509-c2a02f97f167@uk1.trojanvh.xyz:80?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.216-7413
-trojan://0b65bb06-6b28-487a-8e3c-820dda51e977@series-v1.samanehha.co:443?sni=series-v1.samanehha.co#%F0%9F%8F%81RELAY-172.67.131.245-7420
-trojan://e35026da-e985-49ca-b43b-276062a535a6@notdirect.howhealthyistoomajreally.homes:443?sni=notdirect.howhealthyistoomajreally.homes#%F0%9F%87%BA%F0%9F%87%B8US-103.224.182.211-7434
-trojan://9498f3a0-2992-11ee-a4c7-1239d0255272@fr.test3.net:443?sni=zula.ir#%F0%9F%87%AB%F0%9F%87%B7FR-51.159.59.186-7502
-trojan://4d706727-996f-4427-930d-60f3bd414cf9@cnamemt.ciscocdn1.live:443?sni=c2mt.ciscocdn1.live#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.210-7511
-trojan://4d706727-996f-4427-930d-60f3bd414cf9@cnamemk.ciscocdn1.live:443?sni=c2mk.ciscocdn1.live#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.210-7513
-trojan://63779501-4c22-4a03-83d3-9f611b227e7b@cnamemc1.cdncisco4.co:443?sni=c1mc.cdncisco4.co#%F0%9F%87%BA%F0%9F%87%B8US-103.224.182.211-7514
-trojan://5de2dfab-28e4-4773-b0d3-8d43da0d9ac3@cnamemc.ciscocdn1.live:443?sni=c3mc.ciscocdn1.live#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.210-7516
-trojan://xstack-1718-9761-freevpn@cdn-gr-3.goldaccess.xyz:1935?sni=#%F0%9F%87%BA%F0%9F%87%B8US-166.117.53.61-7533
-trojan://92902210-2eb5-11ee-b234-205c6d5f5d78@95.179.255.171:2087?sni=asia.oceis.net#%F0%9F%87%A9%F0%9F%87%AADE-95.179.255.171-7571
-trojan://mainssh-ddoejfv14@95.179.254.136:443?sni=frtgrpc.mainssh.xyz#%F0%9F%87%A9%F0%9F%87%AADE-95.179.254.136-7573
-trojan://mainssh-niwrhf87@95.179.246.122:443?sni=getgrpc.mainssh.xyz#%F0%9F%87%A9%F0%9F%87%AADE-95.179.246.122-7575
-trojan://79770a32-9607-4919-9483-0f1794559390@95.179.217.221:443?sni=nika2.hdfy2.foriran.trade#%F0%9F%87%AB%F0%9F%87%B7FR-95.179.217.221-7577
-trojan://O4K-nAbZC4qEnBA0a_9EWQ@66.228.55.178:2083?sni=gstatic.com#%F0%9F%87%BA%F0%9F%87%B8US-66.228.55.178-7616
-trojan://O4K-nAbZC4qEnBA0a_9EWQ@66.228.55.178:2083?sni=gstatic.com#%F0%9F%87%BA%F0%9F%87%B8US-66.228.55.178-7618
-trojan://e0d44ae7-cb7d-4acc-a8c0-9861a6f5eaad@51.91.11.29:80?sni=namayesh.com#%F0%9F%87%AB%F0%9F%87%B7FR-51.91.11.29-7623
-trojan://e0d44ae7-cb7d-4acc-a8c0-9861a6f5eaad@51.91.11.29:80?sni=asriran.com#%F0%9F%87%AB%F0%9F%87%B7FR-51.91.11.29-7625
-trojan://e0d44ae7-cb7d-4acc-a8c0-9861a6f5eaad@51.91.11.29:80?sni=softsaaz.ir#%F0%9F%87%AB%F0%9F%87%B7FR-51.91.11.29-7629
-trojan://de798060-31d0-11ee-b282-1239d0255272@51.81.82.15:443?sni=zula.ir#%F0%9F%87%BA%F0%9F%87%B8US-51.81.82.15-7635
-trojan://b640d791-ff83-4300-b509-c2a02f97f167@51.38.71.175:80?sni=uk1.trojanvh.xyz#%F0%9F%87%AC%F0%9F%87%A7GB-51.38.71.175-7642
-trojan://f6a0a650-306e-11ee-b692-1239d0255272@51.158.146.183:443?sni=Speedtest.net#%F0%9F%87%B3%F0%9F%87%B1NL-51.158.146.183-7646
-trojan://telegram-id-directvpn@44.211.71.82:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%BA%F0%9F%87%B8US-44.211.71.82-7721
-trojan://telegram-id-directvpn@44.201.217.130:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%BA%F0%9F%87%B8US-44.201.217.130-7723
-trojan://telegram-id-directvpn@44.201.217.130:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%BA%F0%9F%87%B8US-44.201.217.130-7725
-trojan://Hu4CFM0wJ3@38.150.13.140:57063?sni=38.150.13.140#%F0%9F%87%BA%F0%9F%87%B8US-38.150.13.140-7742
-trojan://telegram-id-directvpn@35.182.28.167:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%A8%F0%9F%87%A6CA-35.182.28.167-7750
-trojan://telegram-id-privatevpns@35.180.36.215:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AB%F0%9F%87%B7FR-35.180.36.215-7752
-trojan://telegram-id-privatevpns@35.180.36.215:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AB%F0%9F%87%B7FR-35.180.36.215-7754
-trojan://telegram-id-privatevpns@35.180.202.29:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AB%F0%9F%87%B7FR-35.180.202.29-7755
-trojan://telegram-id-privatevpns@35.180.202.29:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AB%F0%9F%87%B7FR-35.180.202.29-7757
-trojan://telegram-id-directvpn@35.156.35.238:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%A9%F0%9F%87%AADE-35.156.35.238-7760
-trojan://telegram-id-directvpn@35.156.35.238:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%A9%F0%9F%87%AADE-35.156.35.238-7762
-trojan://telegram-id-directvpn@34.253.231.7:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AE%F0%9F%87%AAIE-34.253.231.7-7763
-trojan://telegram-id-directvpn@34.253.231.7:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AE%F0%9F%87%AAIE-34.253.231.7-7765
-trojan://telegram-id-directvpn@34.219.52.119:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%BA%F0%9F%87%B8US-34.219.52.119-7768
-trojan://telegram-id-directvpn@34.219.52.119:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%BA%F0%9F%87%B8US-34.219.52.119-7770
-trojan://telegram-id-directvpn@3.96.217.9:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%A8%F0%9F%87%A6CA-3.96.217.9-7776
-trojan://telegram-id-privatevpns@3.8.123.26:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AC%F0%9F%87%A7GB-3.8.123.26-7777
-trojan://telegram-id-privatevpns@3.8.123.26:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AC%F0%9F%87%A7GB-3.8.123.26-7779
-trojan://telegram-id-privatevpns@3.252.69.131:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AE%F0%9F%87%AAIE-3.252.69.131-7780
-trojan://telegram-id-privatevpns@3.249.15.72:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AE%F0%9F%87%AAIE-3.249.15.72-7782
-trojan://telegram-id-privatevpns@3.249.15.72:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AE%F0%9F%87%AAIE-3.249.15.72-7784
-trojan://telegram-id-directvpn@3.21.104.170:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%BA%F0%9F%87%B8US-3.21.104.170-7785
-trojan://telegram-id-privatevpns@3.123.22.69:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%A9%F0%9F%87%AADE-3.123.22.69-7786
-trojan://telegram-id-privatevpns@3.123.22.69:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%A9%F0%9F%87%AADE-3.123.22.69-7788
-trojan://telegram-id-privatevpns@3.123.128.240:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%A9%F0%9F%87%AADE-3.123.128.240-7791
-trojan://telegram-id-privatevpns@3.123.128.240:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%A9%F0%9F%87%AADE-3.123.128.240-7793
-trojan://telegram-id-privatevpns@3.120.187.229:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%A9%F0%9F%87%AADE-3.120.187.229-7794
-trojan://telegram-id-privatevpns@3.120.187.229:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%A9%F0%9F%87%AADE-3.120.187.229-7796
-trojan://dTjHHw2kDE@23.94.122.66:38505?sni=telewebion.com#%F0%9F%87%BA%F0%9F%87%B8US-23.94.122.66-7798
-trojan://Cl150MQWlG@209.250.236.93:443?sni=irancell-ir-4.mmdruby13.store#%F0%9F%87%A9%F0%9F%87%AADE-209.250.236.93-7870
-trojan://1d4ddd40-3134-11ee-8623-1239d0255272@206.168.190.219:8443?sni=ba24.ir#%F0%9F%87%BA%F0%9F%87%B8US-206.168.190.219-7871
-trojan://telegram-id-directvpn@18.196.127.24:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%A9%F0%9F%87%AADE-18.196.127.24-7979
-trojan://telegram-id-directvpn@18.196.127.24:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%A9%F0%9F%87%AADE-18.196.127.24-7981
-trojan://telegram-id-privatevpns@18.184.9.101:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%A9%F0%9F%87%AADE-18.184.9.101-7983
-trojan://telegram-id-privatevpns@18.135.6.102:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AC%F0%9F%87%A7GB-18.135.6.102-7985
-trojan://telegram-id-privatevpns@18.135.6.102:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AC%F0%9F%87%A7GB-18.135.6.102-7987
-trojan://telegram-id-privatevpns@18.132.35.140:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AC%F0%9F%87%A7GB-18.132.35.140-7991
-trojan://telegram-id-privatevpns@18.132.35.140:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AC%F0%9F%87%A7GB-18.132.35.140-7993
-trojan://telegram-id-directvpn@18.130.204.79:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AC%F0%9F%87%A7GB-18.130.204.79-7994
-trojan://telegram-id-directvpn@18.130.204.79:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AC%F0%9F%87%A7GB-18.130.204.79-7996
-trojan://telegram-id-privatevpns@16.171.58.121:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%B8%F0%9F%87%AASE-16.171.58.121-8145
-trojan://telegram-id-privatevpns@16.171.58.121:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%B8%F0%9F%87%AASE-16.171.58.121-8147
-trojan://telegram-id-privatevpns@15.237.50.200:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AB%F0%9F%87%B7FR-15.237.50.200-8221
-trojan://telegram-id-privatevpns@15.237.50.200:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AB%F0%9F%87%B7FR-15.237.50.200-8223
-trojan://telegram-id-privatevpns@15.236.122.160:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AB%F0%9F%87%B7FR-15.236.122.160-8227
-trojan://telegram-id-privatevpns@15.236.122.160:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AB%F0%9F%87%B7FR-15.236.122.160-8229
-trojan://16bcc187-a1a0-4b8a-8b69-627f38b7cc0d@15.235.197.4:80?sni=15.235.197.4#%F0%9F%87%B8%F0%9F%87%ACSG-15.235.197.4-8230
-trojan://16bcc187-a1a0-4b8a-8b69-627f38b7cc0d@15.235.197.4:80?sni=getandroid.com#%F0%9F%87%B8%F0%9F%87%ACSG-15.235.197.4-8232
-trojan://c0fde6ac-a07c-4f60-84ae-e7ed4da78a6f@15.204.210.176:80?sni=15.204.210.176#%F0%9F%87%BA%F0%9F%87%B8US-15.204.210.176-8236
-trojan://c0fde6ac-a07c-4f60-84ae-e7ed4da78a6f@15.204.210.176:80?sni=telewebion.com#%F0%9F%87%BA%F0%9F%87%B8US-15.204.210.176-8238
-trojan://db19fc68-c027-4641-a8eb-eed3e1065c8a@146.70.158.111:443?sni=amin.karkas1.ir#%F0%9F%87%AB%F0%9F%87%B7FR-146.70.158.111-8241
-trojan://11ae0edd-2f63-4495-8683-037abbda9986@146.70.158.111:443?sni=amin.karkas1.ir#%F0%9F%87%AB%F0%9F%87%B7FR-146.70.158.111-8243
-trojan://xxoo@146.19.230.241:443?sni=loader.tapsell.ir#%F0%9F%87%AB%F0%9F%87%B7FR-146.19.230.241-8246
-trojan://xxoo@146.19.230.241:443?sni=bmi.ir#%F0%9F%87%AB%F0%9F%87%B7FR-146.19.230.241-8250
-trojan://mainssh-ddoejfv14@140.82.38.103:443?sni=frtgrpc.mainssh.xyz#%F0%9F%87%A9%F0%9F%87%AADE-140.82.38.103-8275
-trojan://mainssh-niwrhf87@140.82.32.17:443?sni=getgrpc.mainssh.xyz#%F0%9F%87%A9%F0%9F%87%AADE-140.82.32.17-8277
-trojan://xxoo@138.197.5.103:443?sni=telewebion.com#%F0%9F%87%BA%F0%9F%87%B8US-138.197.5.103-8280
-trojan://xxoo@138.197.5.103:443?sni=telewebion.com#%F0%9F%87%BA%F0%9F%87%B8US-138.197.5.103-8282
-trojan://800eb26c-cd0c-4269-aae7-e63d75de4edd@135.148.148.4:80?sni=us3.trojanvh.xyz#%F0%9F%87%BA%F0%9F%87%B8US-135.148.148.4-8288
-trojan://800eb26c-cd0c-4269-aae7-e63d75de4edd@135.148.148.4:80?sni=us3.trojanvh.xyz#%F0%9F%87%BA%F0%9F%87%B8US-135.148.148.4-8290
-trojan://ee2bccd3-0f30-42d4-86d6-3d393ad230bd@135.148.148.4:80?sni=us3.trojanvh.xyz#%F0%9F%87%BA%F0%9F%87%B8US-135.148.148.4-8294
-trojan://telegram-id-privatevpns@13.50.16.231:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%B8%F0%9F%87%AASE-13.50.16.231-8300
-trojan://telegram-id-privatevpns@13.50.16.231:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%B8%F0%9F%87%AASE-13.50.16.231-8302
-trojan://telegram-id-privatevpns@13.49.46.49:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%B8%F0%9F%87%AASE-13.49.46.49-8303
-trojan://telegram-id-directvpn@13.49.224.224:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%B8%F0%9F%87%AASE-13.49.224.224-8305
-trojan://telegram-id-directvpn@13.49.224.224:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%B8%F0%9F%87%AASE-13.49.224.224-8307
-trojan://telegram-id-privatevpns@13.48.45.205:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%B8%F0%9F%87%AASE-13.48.45.205-8308
-trojan://telegram-id-privatevpns@13.48.45.205:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%B8%F0%9F%87%AASE-13.48.45.205-8310
-trojan://telegram-id-directvpn@13.48.105.114:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%B8%F0%9F%87%AASE-13.48.105.114-8314
-trojan://telegram-id-directvpn@13.48.105.114:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%B8%F0%9F%87%AASE-13.48.105.114-8316
-trojan://telegram-id-directvpn@13.40.3.71:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AC%F0%9F%87%A7GB-13.40.3.71-8318
-trojan://telegram-id-directvpn@13.40.3.71:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AC%F0%9F%87%A7GB-13.40.3.71-8320
-trojan://telegram-id-directvpn@13.39.112.204:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AB%F0%9F%87%B7FR-13.39.112.204-8322
-trojan://mainssh-niwrhf87@108.61.171.167:443?sni=getgrpc.mainssh.xyz#%F0%9F%87%A9%F0%9F%87%AADE-108.61.171.167-8332
-trojan://mainssh-ddoejfv14@108.61.170.104:443?sni=frtgrpc.mainssh.xyz#%F0%9F%87%A9%F0%9F%87%AADE-108.61.170.104-8334
-trojan://e35026da-e985-49ca-b43b-276062a535a6@104.21.79.246:443?sni=notdirect.howhealthyistoomajreally.homes#%F0%9F%8F%81RELAY-104.21.79.246-8443
-trojan://0b65bb06-6b28-487a-8e3c-820dda51e977@104.21.12.87:443?sni=series-v1.samanehha.co#%F0%9F%8F%81RELAY-104.21.12.87-8464
-trojan://a0514d9b-d109-47fd-b173-1e7f83268f21@104.16.183.101:443?sni=tws23.kallepache.store#%F0%9F%8F%81RELAY-104.16.183.101-8505
-trojan://73658d71-be45-4495-bc3e-e69d36ce73b5@103.234.53.23:50014?sni=telewebion.com#%F0%9F%87%AD%F0%9F%87%B0HK-103.234.53.23-8511
+trojan://ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f@www.wto.org:8443?sni=jiangjc.pages.dev#%F0%9F%8F%81RELAY-172.64.146.66-0633
+trojan://790c6741-ea40-4af2-99e5-8eaf193d8acc@159.69.25.32:2053?sni=wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id#%F0%9F%87%A9%F0%9F%87%AADE-159.69.25.32-0634
+trojan://5931134d1cde66bf83a54acdfebe7ab2@47.250.84.25:443?sni=#%F0%9F%87%B2%F0%9F%87%BEMY-47.250.84.25-0635
+trojan://fa44af33-4a12-4967-838a-23cbf2c1b21f@38.106.19.247:22301?sni=qwec35.sadmartini.com#%F0%9F%87%BA%F0%9F%87%B8US-38.106.19.247-0636
+trojan://9efd3f19-c7cb-4fa9-8d66-0598043597dc@zhilegelian444.bpca2026.top:443?sni=zhilegelian444.bpca2026.top#%F0%9F%87%B9%F0%9F%87%BCTW-61.224.104.233-0637
+trojan://9efd3f19-c7cb-4fa9-8d66-0598043597dc@zhilegelian444.bpca2026.top:443?sni=zhilegelian444.bpca2026.top#%F0%9F%87%B9%F0%9F%87%BCTW-61.224.104.233-0638
+trojan://20bc0771-1fde-45ee-8052-3c26249c43dc@144.24.4.176:34865?sni=zurich.678789.xyz#%F0%9F%87%BA%F0%9F%87%B8US-144.24.4.176-0935
+trojan://a8fce442-ae9a-4cc1-a0cc-20308ff0a0db@104.21.64.1:443?sni=1g.890699.xyZ#%F0%9F%8F%81RELAY-104.21.64.1-0945
+trojan://ji0612uenfs@103.232.213.117:8080?sni=ji0612e.nfjunka.xyz#%F0%9F%87%AF%F0%9F%87%B5JP-103.232.213.117-0948
+trojan://ji0612uenfs@110.9.4.54:50004?sni=ji0612e.nfjunka.xyz#%F0%9F%87%B0%F0%9F%87%B7KR-110.9.4.54-0950
+trojan://a8fce442-ae9a-4cc1-a0cc-20308ff0a0db@104.21.48.1:443?sni=1g.890699.xyZ#%F0%9F%8F%81RELAY-104.21.48.1-0954
+trojan://8d2d5953-d649-4034-94f2-72f2df2623da@168.138.44.176:443?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-168.138.44.176-1244
+trojan://9c822f05-cfdc-479a-9534-60f3d4127435@138.2.113.248:443?sni=#%F0%9F%87%B0%F0%9F%87%B7KR-138.2.113.248-1245
+trojan://F3CSSRxD8uljgF73IAn34C3aE9wSqAzZDp5ZOCpxDBRacNYelOYayKTe826Xy0@45.64.22.55:443?sni=stutter.freetrade.link#%F0%9F%87%B2%F0%9F%87%B4MO-45.64.22.55-1246
+trojan://dbf9bf9c-2c3f-474a-8031-d4c00666a989@129.146.190.42:443?sni=#%F0%9F%87%BA%F0%9F%87%B8US-129.146.190.42-1265
+trojan://e23f408a-012e-4030-8b31-02022031cb50@129.146.135.157:443?sni=#%F0%9F%87%BA%F0%9F%87%B8US-129.146.135.157-1266
+trojan://54080134-2cba-4535-8599-95650bd9aa54@152.67.160.174:443?sni=#%F0%9F%87%AE%F0%9F%87%B3IN-152.67.160.174-1271
+trojan://05742120-ce23-4cc8-88f5-6d221ce45bf4@129.146.242.130:443?sni=#%F0%9F%87%BA%F0%9F%87%B8US-129.146.242.130-1277
+trojan://origin@176.31.83.90:443?sni=#%F0%9F%87%AB%F0%9F%87%B7FR-176.31.83.90-1299
+trojan://TestingServer@@@94.102.53.19:443?sni=#%F0%9F%87%B3%F0%9F%87%B1NL-94.102.53.19-1307
+trojan://HdsUZmsHQW@148.113.141.99:443?sni=#%F0%9F%87%A8%F0%9F%87%A6CA-148.113.141.99-1313
+trojan://Sp3eDVp@185.212.200.75:443?sni=#%F0%9F%87%BA%F0%9F%87%B8US-185.212.200.75-1321
+trojan://ba4fedf8c217c146@120.236.197.205:3389?sni=n2.gladns.com#%F0%9F%87%A8%F0%9F%87%B3CN-120.236.197.205-1472
+trojan://255c924c-1314-4084-9a9e-1d1a82a5cf49@us2.trojanvh.xyz:80?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.216-1568
+trojan://b640d791-ff83-4300-b509-c2a02f97f167@uk1.trojanvh.xyz:80?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.216-1652
+trojan://0b2d98a4-25bc-3d9f-9694-9d1e929de8dd@120.226.39.25:19215?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-120.226.39.25-1758
+trojan://0b2d98a4-25bc-3d9f-9694-9d1e929de8dd@120.226.39.25:19243?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-120.226.39.25-1760
+trojan://0b2d98a4-25bc-3d9f-9694-9d1e929de8dd@120.226.39.25:19201?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-120.226.39.25-1803
+trojan://0b2d98a4-25bc-3d9f-9694-9d1e929de8dd@120.226.39.25:19240?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-120.226.39.25-1805
+trojan://6d64570c-81d4-30fa-b2e2-dce73e1a2702@173.82.240.199:44301?sni=lav002.jd0001.top#%F0%9F%87%BA%F0%9F%87%B8US-173.82.240.199-1816
+trojan://telegram-id-directvpn@3.145.14.67:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%BA%F0%9F%87%B8US-3.145.14.67-1820
+trojan://b8808043-6566-4923-9195-e66bfb553d57@51.38.99.96:443?sni=ba24.ir#%F0%9F%87%AB%F0%9F%87%B7FR-51.38.99.96-1824
+trojan://cd27884b-c5af-34ec-b75f-8248077818fe@144.24.76.54:8443?sni=2.hg.kr.cat77.cloud#%F0%9F%87%B0%F0%9F%87%B7KR-144.24.76.54-1828
+trojan://0b2d98a4-25bc-3d9f-9694-9d1e929de8dd@120.226.39.25:19241?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-120.226.39.25-1838
+trojan://0b2d98a4-25bc-3d9f-9694-9d1e929de8dd@120.226.39.25:19232?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-120.226.39.25-1839
+trojan://0b2d98a4-25bc-3d9f-9694-9d1e929de8dd@120.226.39.25:19233?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-120.226.39.25-1840
+trojan://0b2d98a4-25bc-3d9f-9694-9d1e929de8dd@120.226.39.25:19239?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-120.226.39.25-1841
+trojan://0b2d98a4-25bc-3d9f-9694-9d1e929de8dd@120.226.39.25:19248?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-120.226.39.25-1842
+trojan://0b2d98a4-25bc-3d9f-9694-9d1e929de8dd@120.226.39.25:19245?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-120.226.39.25-1843
+trojan://0b2d98a4-25bc-3d9f-9694-9d1e929de8dd@120.226.39.25:19225?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-120.226.39.25-1845
+trojan://telegram-id-privatevpns@35.177.137.88:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AC%F0%9F%87%A7GB-35.177.137.88-1870
+trojan://telegram-id-directvpn@35.91.162.93:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%BA%F0%9F%87%B8US-35.91.162.93-1871
+trojan://jKRJgS7uvI@155.248.193.254:31853?sni=#%F0%9F%87%BA%F0%9F%87%B8US-155.248.193.254-1888
+trojan://telegram-id-directvpn@35.182.251.60:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%A8%F0%9F%87%A6CA-35.182.251.60-1967
+trojan://6d64570c-81d4-30fa-b2e2-dce73e1a2702@138.2.45.89:44301?sni=osav101.jd0001.top#%F0%9F%87%AF%F0%9F%87%B5JP-138.2.45.89-1977
+trojan://4d111af8-5078-37e0-a583-34155f60b32c@152.70.143.228:44302?sni=#%F0%9F%87%BA%F0%9F%87%B8US-152.70.143.228-1984
+trojan://telegram-id-privatevpns@13.48.202.26:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%B8%F0%9F%87%AASE-13.48.202.26-1985
+trojan://telegram-id-directvpn@34.210.47.105:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%BA%F0%9F%87%B8US-34.210.47.105-1986
+trojan://telegram-id-directvpn@18.222.168.7:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%BA%F0%9F%87%B8US-18.222.168.7-1987
+trojan://telegram-id-privatevpns@3.253.67.209:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AE%F0%9F%87%AAIE-3.253.67.209-2024
+trojan://telegram-id-directvpn@3.239.128.106:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%BA%F0%9F%87%B8US-3.239.128.106-2026
+trojan://telegram-id-privatevpns@54.93.240.151:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%A9%F0%9F%87%AADE-54.93.240.151-2048
+trojan://telegram-id-privatevpns@54.78.157.126:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AE%F0%9F%87%AAIE-54.78.157.126-2049
+trojan://telegram-id-directvpn@34.220.74.123:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%BA%F0%9F%87%B8US-34.220.74.123-2052
+trojan://telegram-id-directvpn@3.129.217.93:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%BA%F0%9F%87%B8US-3.129.217.93-2053
+trojan://265f092f-418b-30c9-a479-4800fd44dd19mielink@159.65.147.91:443?sni=#%F0%9F%87%AE%F0%9F%87%B3IN-159.65.147.91-2066
+trojan://bs6KJkPBW9MP74uHEa@45.80.190.66:443?sni=#%F0%9F%87%A9%F0%9F%87%AADE-45.80.190.66-2090
+trojan://shenmegui@185.49.33.47:8461?sni=$jp.swiftfalcon.app#%F0%9F%87%AC%F0%9F%87%A7GB-185.49.33.47-2100
+trojan://265f092f-418b-30c9-a479-4800fd44dd19mielink@23.145.24.30:443?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-23.145.24.30-2105
+trojan://JeSDlzqBCKqUCmDskZDSIvgscdvOYWbd@gkifo-8-tr-0.tw-tpe-hinet-0-0.o-two.xyz:889?sni=o-two.bond#%F0%9F%87%BA%F0%9F%87%B8US-166.117.53.61-2107
+trojan://265f092f-418b-30c9-a479-4800fd44dd19mielink@103.135.103.229:443?sni=#%F0%9F%87%AD%F0%9F%87%B0HK-103.135.103.229-2119
+trojan://bs6KJkPBW9MP74uHEa@45.80.190.64:443?sni=#%F0%9F%87%A9%F0%9F%87%AADE-45.80.190.64-2137
+trojan://39386ab3-db28-468f-b87b-471f4ab7ca1c@170.64.130.150:443?sni=$trxn.ballistics.top#%F0%9F%87%A6%F0%9F%87%BAAU-170.64.130.150-2150
+trojan://0f098bb2-9fad-3cc3-8acf-2a3268c1eb27@43.154.172.79:10102?sni=#%F0%9F%87%AD%F0%9F%87%B0HK-43.154.172.79-2183
+trojan://giosZwLNqAUWxczWJDYqXQDgNLMYwbKI@ahgjs-4-tr-0.hkg-01.o-two.xyz:889?sni=o-two.bond#%F0%9F%87%BA%F0%9F%87%B8US-166.117.53.61-2230
+trojan://4d111af8-5078-37e0-a583-34155f60b32c@129.146.175.86:44302?sni=phxv001.jd0001.top#%F0%9F%87%BA%F0%9F%87%B8US-129.146.175.86-2231
+trojan://a70b39d1-62ea-4d9e-b681-9c5408352234@103.103.245.125:50418?sni=#%F0%9F%87%AD%F0%9F%87%B0HK-103.103.245.125-2243
+trojan://265f092f-418b-30c9-a479-4800fd44dd19mielink@20.163.90.12:443?sni=paydiu.com#%F0%9F%87%BA%F0%9F%87%B8US-20.163.90.12-2253
+trojan://b57f94c6-7385-47f7-9c8a-55de6098bd2b@zzjp01.fuqiangren.com:20220?sni=#%F0%9F%87%BA%F0%9F%87%B8US-157.254.193.251-2258
+trojan://02e79dc6-40ed-41f6-b810-1c59980da3fe@152.175.12.244:55619?sni=www.biliimg.com#%F0%9F%87%AD%F0%9F%87%B0HK-152.175.12.244-2413
+trojan://cfbabf31-2cf6-40ca-9688-abbb682370aa@cn.speedabc.xyz:32002?sni=jp-bgp.speedaccelerate.com#%F0%9F%87%BA%F0%9F%87%B8US-166.117.53.61-2443
+trojan://qj1Dz1CJmFQRhWr1SP80aA@172.67.204.84:443?sni=cdn-21.gsmxreality.com#%F0%9F%8F%81RELAY-172.67.204.84-2458
+trojan://27876_t7d7f4e3f@23.142.200.175:443?sni=#%F0%9F%87%BA%F0%9F%87%B8US-23.142.200.175-2460
+trojan://TNDSJfNv@36.151.195.48:4603?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-36.151.195.48-2461
+trojan://TNDSJfNv@36.151.195.48:4787?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-36.151.195.48-2484
+trojan://bc7593fe-0604-4fbe-a70bYWVzLTI1Ni1nY206Q1VuZFNabllzUEtjdTaclWNFc1RmRBNk5NQU5KSnga3fa58ac5a3ef0-b4ab-11eb-b65e-1239d0255272@ca-trojan.bonds.id:443?sni=#%F0%9F%87%A8%F0%9F%87%A6CA-51.222.86.136-2511
+trojan://xxoo@138.124.183.222:443?sni=138.124.183.222#%F0%9F%87%AA%F0%9F%87%AAEE-138.124.183.222-2570
+trojan://d1478689-439c-4590-b7ce-36e786a02dc3@107.181.161.163:443?sni=107.181.161.163#%F0%9F%87%BA%F0%9F%87%B8US-107.181.161.163-2610
+trojan://4f2c305b-9a03-4493-b3e4-2dff2f1af8c9@103.168.56.77:443?sni=#%F0%9F%87%B2%F0%9F%87%B3MN-103.168.56.77-2701
+trojan://0c6a3341e8d5ab17@103.172.116.196:3389?sni=#%F0%9F%87%B8%F0%9F%87%ACSG-103.172.116.196-2707
+trojan://2a9ba60d-10ce-4f79-97e7-817334456195@3.85.62.200:54527?sni=tr7.tgcunzhang.xyz#%F0%9F%87%BA%F0%9F%87%B8US-3.85.62.200-2771
+trojan://4f2c305b-9a03-4493-b3e4-2dff2f1af8c9@141.95.61.209:1145?sni=#%F0%9F%87%AB%F0%9F%87%B7FR-141.95.61.209-2796
+trojan://b09d2aaa443af97a@211.72.35.155:3389?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-211.72.35.155-2902
+trojan://a1b16d10-4f43-4dd9-8c4f-52065b2b0910@212.90.123.133:28443?sni=#%F0%9F%87%BA%F0%9F%87%B8US-212.90.123.133-2903
+trojan://750a29bf-0a40-437f-b120-38de74ae7eaf@168.138.189.17:28443?sni=#%F0%9F%87%B8%F0%9F%87%ACSG-168.138.189.17-2911
+trojan://8a03bc28-2a33-42c4-be59-30464dbb9954@fra13.yukiss.eu.org:18818?sni=#%F0%9F%87%A9%F0%9F%87%AADE-130.162.230.82-2913
+trojan://b874173c-dfc6-40f4-9542-d973997f9659@103.81.85.238:443?sni=#%F0%9F%87%BB%F0%9F%87%B3VN-103.81.85.238-2914
+trojan://8a03bc28-2a33-42c4-be59-30464dbb9954@london11.yukiss.eu.org:18818?sni=#%F0%9F%87%AC%F0%9F%87%A7GB-140.238.123.200-2917
+trojan://7a566d21dfcd0f12490275fd3dd3cfc4@trs09.bolab.net:443?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-140.227.54.4-2922
+trojan://c60fbf90-4b55-11ed-b935-225401db9d57@51.75.76.22:443?sni=#%F0%9F%87%A9%F0%9F%87%AADE-51.75.76.22-2926
+trojan://a1b16d10-4f43-4dd9-8c4f-52065b2b0910@45.88.148.237:28443?sni=sbank.ir#%F0%9F%87%B7%F0%9F%87%BARU-45.88.148.237-2930
+trojan://3febb05ea76a940f@60.249.3.125:3389?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-60.249.3.125-2931
+trojan://8a03bc28-2a33-42c4-be59-30464dbb9954@ch12.yukiss.eu.org:18818?sni=#%F0%9F%87%A8%F0%9F%87%ADCH-152.67.71.149-2932
+trojan://c19d1432-8b3e-4818-8837-3d160cf65908@138.2.45.243:443?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-138.2.45.243-2933
+trojan://5623be5f-c9da-4511-81a9-b4b39b16edae@103.195.236.24:443?sni=#%F0%9F%87%BB%F0%9F%87%B3VN-103.195.236.24-2935
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.seoulcitygovernment.com.ua:8443?sni=#%F0%9F%87%B0%F0%9F%87%B7KR-183.97.197.76-2940
+trojan://8b475d9e868e43e0@211.72.35.157:3389?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-211.72.35.157-2943
+trojan://8a03bc28-2a33-42c4-be59-30464dbb9954@syd14.yukiss.eu.org:18818?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-152.67.98.224-2949
+trojan://b84d16a244460e09@211.72.35.152:3389?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-211.72.35.152-2950
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.odesa.ua:2053?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-152.175.38.196-2951
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.co.ua:8443?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-60.250.152.229-2962
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@49.212.221.47:2053?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-49.212.221.47-2964
+trojan://xxoo@138.124.183.216:443?sni=#%F0%9F%87%AA%F0%9F%87%AAEE-138.124.183.216-2967
+trojan://750a29bf-0a40-437f-b120-38de74ae7eaf@155.248.172.87:28443?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-155.248.172.87-2969
+trojan://b291d129-ee55-4801-a9b8-b5316e5c37b7@138.2.113.84:443?sni=#%F0%9F%87%B0%F0%9F%87%B7KR-138.2.113.84-2973
+trojan://3a2c0c6c-9ee5-c05f-c951-fcd73831983e@138.2.115.240:443?sni=#%F0%9F%87%B0%F0%9F%87%B7KR-138.2.115.240-2975
+trojan://6e3b4240-38f9-4321-9b3c-bc669a34b848@141.94.76.177:443?sni=#%F0%9F%87%AB%F0%9F%87%B7FR-141.94.76.177-2976
+trojan://40c89b10235c40321e7a3cef82b53a03@trs16.bolab.net:22?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-153.127.215.49-2982
+trojan://7b06d22a8a7c764f@211.72.35.158:3389?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-211.72.35.158-2985
+trojan://f39bd244-f5fe-415c-8b98-a1e5250bf178@129.146.255.158:443?sni=#%F0%9F%87%BA%F0%9F%87%B8US-129.146.255.158-2986
+trojan://40c89b10235c40321e7a3cef82b53a03@trs17.bolab.net:22?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-153.127.203.108-3000
+trojan://d06a3f01-1ff0-4792-9b8e-a5a604bc74a2@168.138.43.89:443?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-168.138.43.89-3002
+trojan://7ac49a893e0bd10c@60.249.3.227:3389?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-60.249.3.227-3008
+trojan://xxoo@146.19.230.241:443?sni=#%F0%9F%87%AB%F0%9F%87%B7FR-146.19.230.241-3013
+trojan://xxoo@194.156.99.39:443?sni=#%F0%9F%87%B7%F0%9F%87%BARU-194.156.99.39-3015
+trojan://8a03bc28-2a33-42c4-be59-30464dbb9954@mel12.yukiss.eu.org:18818?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-168.138.8.86-3018
+trojan://e8c1ab3c-89b3-4933-92df-682e6dce7819@152.67.98.30:443?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-152.67.98.30-3024
+trojan://0cc6b4268dea0ba8@60.249.3.231:3389?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-60.249.3.231-3028
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.kiev.ua:8443?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-60.250.80.130-3031
+trojan://xxoo@138.124.183.226:443?sni=#%F0%9F%87%AA%F0%9F%87%AAEE-138.124.183.226-3056
+trojan://Gl123qwe@los2.playstone.info:23443?sni=#%F0%9F%87%BA%F0%9F%87%B8US-45.63.60.28-3067
+trojan://3gLlCYBipVwr6Y5F@92.118.149.85:443?sni=#%F0%9F%87%A8%F0%9F%87%BFCZ-92.118.149.85-3069
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.if.ua:8443?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-60.250.80.130-3076
+trojan://61605c66-6d41-4b9d-a496-b9898f3f95d0@jp-h1.sshub.xyz:443?sni=#%F0%9F%87%A9%F0%9F%87%AADE-157.90.33.73-3077
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.kherson.ua:2053?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-152.175.38.179-3084
+trojan://750a29bf-0a40-437f-b120-38de74ae7eaf@89.163.220.99:28443?sni=#%F0%9F%87%A9%F0%9F%87%AADE-89.163.220.99-3089
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@133.167.100.203:2053?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-133.167.100.203-3090
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.kharkov.ua:2053?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-152.175.36.18-3093
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.org.ua:8443?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-60.250.152.229-3098
+trojan://q9870219@181.214.99.54:2035?sni=ht.lljllj.buzz#%F0%9F%87%A9%F0%9F%87%AADE-181.214.99.54-3104
+trojan://182228812d1e0f23@60.249.3.230:3389?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-60.249.3.230-3110
+trojan://8b6daf15-8342-482d-b894-1239fd98ce7f@149.56.141.11:443?sni=#%F0%9F%87%A8%F0%9F%87%A6CA-149.56.141.11-3115
+trojan://7b06d22a8a7c764f@211.72.35.154:3389?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-211.72.35.154-3124
+trojan://d4e41ff772c7fd45@45.11.104.94:3389?sni=sbank.ir#%F0%9F%87%AD%F0%9F%87%B0HK-45.11.104.94-3125
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@160.16.145.107:2053?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-160.16.145.107-3130
+trojan://7ac49a893e0bd10c@60.249.3.226:3389?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-60.249.3.226-3136
+trojan://7ac49a893e0bd10c@60.249.3.228:3389?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-60.249.3.228-3141
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.seoulcityhall.com.ua:8443?sni=#%F0%9F%87%B0%F0%9F%87%B7KR-183.97.158.143-3151
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.kyiv.ua:8443?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-220.128.135.193-3154
+trojan://c09eb137-bf68-4658-84e0-102d94b74168@150.230.217.213:443?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-150.230.217.213-3155
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.dp.ua:8443?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-220.128.135.193-3156
+trojan://02e653c9-7c93-46a9-999d-11834bd0c577@132.145.51.172:443?sni=#%F0%9F%87%AC%F0%9F%87%A7GB-132.145.51.172-3158
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.ivano-frankivsk.ua:2053?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-152.175.38.171-3160
+trojan://182228812d1e0f23@60.249.3.229:3389?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-60.249.3.229-3167
+trojan://750a29bf-0a40-437f-b120-38de74ae7eaf@212.90.123.130:28443?sni=#%F0%9F%87%BA%F0%9F%87%B8US-212.90.123.130-3168
+trojan://7118b5f4-0ea4-4c11-be7f-11471cb91e4a@144.24.72.126:443?sni=#%F0%9F%87%B0%F0%9F%87%B7KR-144.24.72.126-3191
+trojan://origin@188.40.251.19:443?sni=#%F0%9F%87%A9%F0%9F%87%AADE-188.40.251.19-3194
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.ivano-frankivsk.ua:8443?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-60.250.80.130-3200
+trojan://7b06d22a8a7c764f@211.72.35.153:3389?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-211.72.35.153-3203
+trojan://5623be5f-c9da-4511-81a9-b4b39b16edae@103.173.255.234:443?sni=#%F0%9F%87%BB%F0%9F%87%B3VN-103.173.255.234-3204
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.kyiv.ua:2053?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-152.175.38.29-3206
+trojan://7b06d22a8a7c764f@211.72.35.156:3389?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-211.72.35.156-3217
+trojan://555034c8-6420-45d0-893c-905c02342150@51.83.186.142:443?sni=pl1.trojanvh.xyz#%F0%9F%87%B5%F0%9F%87%B1PL-51.83.186.142-3229
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.chernigov.ua:2053?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-152.175.36.33-3233
+trojan://430b6895-2e0f-4716-9410-e1339d0f9af6@uk01.clashzone.xyz:54122?sni=filimo.com#%F0%9F%8F%81RELAY-104.21.52.168-3262
+trojan://b09d2aaa443af97a@211.72.35.152:3389?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-211.72.35.152-3275
+trojan://750a29bf-0a40-437f-b120-38de74ae7eaf@210.0.158.220:28443?sni=#%F0%9F%87%AD%F0%9F%87%B0HK-210.0.158.220-3277
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.seoulcityhall.com.ua:2053?sni=#%F0%9F%87%B0%F0%9F%87%B7KR-183.97.158.143-3280
+trojan://da777aae-defb-41d0-a183-2c27da2b4677@150.230.96.103:443?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-150.230.96.103-3286
+trojan://Gl123qwe@us.playstone.info:23443?sni=#%F0%9F%87%BA%F0%9F%87%B8US-104.224.176.186-3287
+trojan://5623be5f-c9da-4511-81a9-b4b39b16edae@103.173.255.21:443?sni=sbank.ir#%F0%9F%87%BB%F0%9F%87%B3VN-103.173.255.21-3310
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.biz.ua:8443?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-60.250.80.130-3312
+trojan://40c89b10235c40321e7a3cef82b53a03@trs12.bolab.net:22?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-153.125.148.41-3331
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.odessa.ua:2053?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-152.175.38.197-3342
+trojan://750a29bf-0a40-437f-b120-38de74ae7eaf@62.210.254.72:28443?sni=#%F0%9F%87%AB%F0%9F%87%B7FR-62.210.254.72-3349
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.cn.ua:8443?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-60.250.80.31-3351
+trojan://c2b0a060-44b0-11ed-ad2e-1239d0255272@51.81.82.15:443?sni=#%F0%9F%87%BA%F0%9F%87%B8US-51.81.82.15-3360
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.chernovtsy.ua:8443?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-60.250.152.229-3370
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.kiev.ua:2053?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-152.175.36.141-3371
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.net.ua:8443?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-220.128.128.151-3373
+trojan://e05c749b-7c6b-41b8-9c71-9dcf685edf4a@152.67.162.166:443?sni=#%F0%9F%87%AE%F0%9F%87%B3IN-152.67.162.166-3382
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@219.94.250.108:2053?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-219.94.250.108-3392
+trojan://750a29bf-0a40-437f-b120-38de74ae7eaf@45.82.253.234:28443?sni=#%F0%9F%87%A8%F0%9F%87%BECY-45.82.253.234-3394
+trojan://4f9ca636-5195-406a-b48c-0388689dd9a7@212.24.103.3:443?sni=#%F0%9F%87%B1%F0%9F%87%B9LT-212.24.103.3-3396
+trojan://f2117e99-9b6e-47fd-b0a9-634a0b15b998@146.56.189.146:443?sni=#%F0%9F%87%B0%F0%9F%87%B7KR-146.56.189.146-3405
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.com.ua:8443?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-60.250.80.31-3419
+trojan://5623be5f-c9da-4511-81a9-b4b39b16edae@103.173.255.127:443?sni=sbank.ir#%F0%9F%87%BB%F0%9F%87%B3VN-103.173.255.127-3427
+trojan://750a29bf-0a40-437f-b120-38de74ae7eaf@45.88.148.234:28443?sni=#%F0%9F%87%B7%F0%9F%87%BARU-45.88.148.234-3432
+trojan://a1b16d10-4f43-4dd9-8c4f-52065b2b0910@45.82.253.237:28443?sni=#%F0%9F%87%A8%F0%9F%87%BECY-45.82.253.237-3435
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@153.121.74.146:2053?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-153.121.74.146-3443
+trojan://750a29bf-0a40-437f-b120-38de74ae7eaf@141.147.191.85:28443?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-141.147.191.85-3450
+trojan://d4e41ff772c7fd45@23.247.137.70:3389?sni=#%F0%9F%87%BA%F0%9F%87%B8US-23.247.137.70-3451
+trojan://FLpONjB2Lb@139.162.45.139:443?sni=#%F0%9F%87%B8%F0%9F%87%ACSG-139.162.45.139-3463
+trojan://8d2d5953-d649-4034-94f2-72f2df2623da@168.138.44.176:443?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-168.138.44.176-3660
+trojan://f2117e99-9b6e-47fd-b0a9-634a0b15b998@146.56.189.146:443?sni=#%F0%9F%87%B0%F0%9F%87%B7KR-146.56.189.146-3746
+trojan://8b6daf15-8342-482d-b894-1239fd98ce7f@149.56.141.11:443?sni=#%F0%9F%87%A8%F0%9F%87%A6CA-149.56.141.11-3827
+trojan://b84d16a244460e09@211.72.35.152:3389?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-211.72.35.152-4018
+trojan://8b475d9e868e43e0@211.72.35.157:3389?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-211.72.35.157-4032
+trojan://8078dd51-d4d9-4024-89df-50e358a00a54@103.195.236.24:443?sni=#%F0%9F%87%BB%F0%9F%87%B3VN-103.195.236.24-4074
+trojan://52171d41-9367-429f-baa6-43660a6c84e4@103.81.85.238:443?sni=#%F0%9F%87%BB%F0%9F%87%B3VN-103.81.85.238-4079
+trojan://f1963001-20c7-464b-8a66-c15ba6f798d0@tw01.henet.top:30000?sni=#%F0%9F%8F%81RELAY-104.21.5.27-4213
+trojan://459d23f4-dcfd-4fef-9ba3-ef0ad10fc336@jp.mjt001.com:443?sni=jp.mjt001.com#%F0%9F%87%A6%F0%9F%87%BAAU-162.4.84.247-4233
+trojan://xxoo@3.34.6.217:443?sni=#%F0%9F%87%B0%F0%9F%87%B7KR-3.34.6.217-4250
+trojan://555034c8-6420-45d0-893c-905c02342150@51.83.186.142:80?sni=pl1.trojanvh.xyz#%F0%9F%87%B5%F0%9F%87%B1PL-51.83.186.142-4258
+trojan://973ed2e0-c4d8-4737-a093-71629148086d@51.77.213.197:443?sni=frt2.sshocean.net#%F0%9F%87%AB%F0%9F%87%B7FR-51.77.213.197-4517
+trojan://vvip-periantara@38.9.140.66:443?sni=id3tr.jagoan.vip#%F0%9F%87%BA%F0%9F%87%B8US-38.9.140.66-4522
+trojan://Sp3eDVp@51.77.71.131:443?sni=#%F0%9F%87%A9%F0%9F%87%AADE-51.77.71.131-4610
+trojan://origin@51.77.71.134:443?sni=#%F0%9F%87%A9%F0%9F%87%AADE-51.77.71.134-4615
+trojan://2dab5d78-5c56-4252-850d-c037753a40db@51.81.211.171:443?sni=#%F0%9F%87%BA%F0%9F%87%B8US-51.81.211.171-4618
+trojan://8A613C3A-E24E-18C2-4B5E-CB104D83C88C@oss-cn-guangzhou.westdatacloud.xyz:20015?sni=#%F0%9F%87%AD%F0%9F%87%B0HK-8.217.195.68-4629
+trojan://14bdba6dede262387ebdebaa706e1c90@trs12.bolab.net:443?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-153.125.148.41-4634
+trojan://8800c518-e68a-4441-a45c-cd67855784c8@hk1.sanfen001.pics:443?sni=hk1.sanfen001.pics#%F0%9F%8F%81RELAY-172.67.215.250-4641
+trojan://8800c518-e68a-4441-a45c-cd67855784c8@hk2.sanfen001.pics:443?sni=#%F0%9F%8F%81RELAY-172.67.215.250-4643
+trojan://8800c518-e68a-4441-a45c-cd67855784c8@jp2.sanfen001.pics:443?sni=jp1.sanfen001.pics#%F0%9F%8F%81RELAY-172.67.215.250-4644
+trojan://8800c518-e68a-4441-a45c-cd67855784c8@kr1.sanfen001.pics:443?sni=#%F0%9F%8F%81RELAY-172.67.215.250-4645
+trojan://8800c518-e68a-4441-a45c-cd67855784c8@kr2.sanfen001.pics:443?sni=kr1.sanfen001.pics#%F0%9F%8F%81RELAY-172.67.215.250-4646
+trojan://b26e31e5-eac1-45b0-9069-83830bd69521@20.187.85.198:443?sni=hkt.iamnotagoodman.com#%F0%9F%87%AD%F0%9F%87%B0HK-20.187.85.198-4725
+trojan://ceaea123-1b4b-469b-8358-bcd5f5529305@104.208.100.101:443?sni=uk.liangyuandian.top#%F0%9F%87%AD%F0%9F%87%B0HK-104.208.100.101-4726
+trojan://28d98f761aca9d636f44db62544628eb@45.66.134.219:443?sni=#%F0%9F%87%A6%F0%9F%87%AAAE-45.66.134.219-4727
+trojan://7x42LetRa0@106.180.225.69:1443?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-106.180.225.69-4728
+trojan://4f7dc540-d244-4e64-af21-4b5bb300add3@132.226.5.246:443?sni=www.tokyo2023.ga#%F0%9F%87%AF%F0%9F%87%B5JP-132.226.5.246-4729
+trojan://YWVzLTI1Ni1nY206eHBRd3lWNFc1RmRBNk5NQU5KSng3M1VT@2.58.242.43:443?sni=#%F0%9F%87%B9%F0%9F%87%BCTW-2.58.242.43-4731
+trojan://1b5eff5a-f36b-4149-8001-7c8c0c4ed2eb@43.206.67.76:36306?sni=sunmoon02.abzoones.xyz#%F0%9F%87%AF%F0%9F%87%B5JP-43.206.67.76-4767
+trojan://f42e1a2e-e650-44f4-8d17-bcb68663da18@150.230.201.192:443?sni=www.seetheworldjp.ga#%F0%9F%87%AF%F0%9F%87%B5JP-150.230.201.192-4768
+trojan://b5fc9fa9-796d-4185-a316-395ecac04a85@150.230.249.20:443?sni=www.gomacau.gq#%F0%9F%87%B0%F0%9F%87%B7KR-150.230.249.20-4769
+trojan://c51d3975-a40c-4a5b-929b-c8595ed87850@15.168.28.231:443?sni=wel-usgt.optage.moe#%F0%9F%87%AF%F0%9F%87%B5JP-15.168.28.231-4771
+trojan://WpfQAbO2wg@45.9.10.103:443?sni=#%F0%9F%87%BA%F0%9F%87%B8US-45.9.10.103-4772
+trojan://idc117okt@103.176.78.153:443?sni=#%F0%9F%87%AE%F0%9F%87%A9ID-103.176.78.153-4792
+trojan://6f6ae34d-fe7f-4ca1-a912-ecc01386bdc4@103.173.155.72:28443?sni=#%F0%9F%87%BB%F0%9F%87%B3VN-103.173.155.72-4793
+trojan://0f5e6d9a-49af-4bc0-b04b-503102382144@51.195.219.173:443?sni=ukt1.sshocean.net#%F0%9F%87%AB%F0%9F%87%B7FR-51.195.219.173-4796
+trojan://8697fe6b-1lWNFc1RmRBNk5NQU5KSnga3fa58ac5a3ef0-b4ab-11eb-b65e-1239d0255272@185.44.76.188:443?sni=#%F0%9F%87%AC%F0%9F%87%A7GB-185.44.76.188-4797
+trojan://67e200f1-4ff5-42ca-8425-3f16f7986c29@51.89.22.228:443?sni=t1.samsung.bforward2.uk#%F0%9F%87%AC%F0%9F%87%A7GB-51.89.22.228-4800
+trojan://dfbf0d67-f03d-4184-a224-c2d64a571f99@s2.hazz.win:12340?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.141-4829
+trojan://dfbf0d67-f03d-4184-a224-c2d64a571f99@s4.hazz.win:12340?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.141-4860
+trojan://4863e1b2-ec2f-4c71-b862-ce533028e57e@trus.moonfree.top:443?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-162.4.84.241-4878
+trojan://7dafe71e-2be6-302f-bdfc-e6319a3299bc@15.204.20.229:443?sni=#%F0%9F%87%BA%F0%9F%87%B8US-15.204.20.229-4883
+trojan://dfbf0d67-f03d-4184-a224-c2d64a571f99@s1.hazz.win:12340?sni=edge.apple.com#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.141-4899
+trojan://6711c6cf-847a-4177-b059-55f519b09de4@103.173.155.72:38000?sni=#%F0%9F%87%BB%F0%9F%87%B3VN-103.173.155.72-4906
+trojan://dfbf0d67-f03d-4184-a224-c2d64a571f99@s3.hazz.win:12340?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.141-4944
+trojan://274c1b23-2bfe-40ac-943c-ebc1aa044b22@41.216.177.41:443?sni=#%F0%9F%87%AE%F0%9F%87%A9ID-41.216.177.41-4950
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.2:10819?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.2-4993
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.8:10821?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.8-4994
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.7:10823?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.7-4995
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.6:10820?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.6-4996
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.7:10822?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.7-4997
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.8:10825?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.8-4998
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.6:10824?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.6-4999
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.9:10822?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.9-5000
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.9:10820?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.9-5001
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.9:10824?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.9-5002
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.9:10825?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.9-5003
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.3:10819?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.3-5004
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.7:10826?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.7-5005
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.6:10822?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.6-5006
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.8:10823?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.8-5007
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.4:10825?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.4-5008
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.2:10820?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.2-5009
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.8:10824?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.8-5010
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.2:10826?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.2-5011
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.5:10826?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.5-5012
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.9:10819?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.9-5013
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.7:10821?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.7-5014
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.7:10819?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.7-5015
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.4:10826?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.4-5016
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.6:10823?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.6-5017
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.5:10823?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.5-5018
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.5:10822?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.5-5019
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.8:10819?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.8-5020
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.9:10826?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.9-5021
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.2:10823?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.2-5022
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.3:10823?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.3-5023
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.4:10824?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.4-5024
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.2:10824?sni=#%F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.2-5025
+trojan://cc05b267-2e17-4e73-92f0-2cf603aa5997@146.56.179.67:40005?sni=#%F0%9F%87%B0%F0%9F%87%B7KR-146.56.179.67-5026
+trojan://38f169d6-d202-4b1b-8db8-e6eb1648f5cf@43.160.197.160:443?sni=#%F0%9F%87%B8%F0%9F%87%ACSG-43.160.197.160-5132
+trojan://qpbw_r_Ykr5EZTGKX3mNZSVTj9liEAL3@186.241.106.5:443?sni=#%F0%9F%87%BA%F0%9F%87%B8US-186.241.106.5-5133
+trojan://rtnh-WQg1NoSn3w5Wgvat_w1bbVKXz7n@nl42.x8lab.org:9443?sni=#%F0%9F%87%BA%F0%9F%87%B8US-48.102.41.123-5134
+trojan://ND91608427@18.179.31.199:443?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-18.179.31.199-5273
+trojan://IQ68037294@81.28.13.92:443?sni=#%F0%9F%87%B8%F0%9F%87%ACSG-81.28.13.92-5292
+trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.114.166:443?sni=#%F0%9F%87%BA%F0%9F%87%B8US-66.163.114.166-5371
+trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.114.114:443?sni=#%F0%9F%87%BA%F0%9F%87%B8US-66.163.114.114-5373
+trojan://OnHLrkVqZVtZyulTwC4bHrIbW7GyUDttKVNGEYVR12Y=@192.236.151.43:443?sni=#%F0%9F%87%BA%F0%9F%87%B8US-192.236.151.43-5374
+trojan://8r<[9'l6hAO#8ZQi@64.176.36.61:443?sni=#%F0%9F%87%AF%F0%9F%87%B5JP-64.176.36.61-5375
+trojan://M08tvzYWtUEJNtbpHp@nl-4.tr202512.com:443?sni=#%F0%9F%87%B3%F0%9F%87%B1NL-194.124.216.187-5377
+trojan://M08tvzYWtUEJNtbpHp@194.124.216.192:443?sni=#%F0%9F%87%B3%F0%9F%87%B1NL-194.124.216.192-5378
+trojan://kSZddpnUKy@150.136.57.125:41106?sni=#%F0%9F%87%BA%F0%9F%87%B8US-150.136.57.125-5584
+trojan://7166e17c-286a-4aca-8383-250506f4e1d3@bauhinia01.abzoones.xyz:36501?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.142-5672
+trojan://7166e17c-286a-4aca-8383-250506f4e1d3@bauhinia01.abzoones.xyz:36701?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.142-5673
+trojan://b9b55277-010a-48de-8ad9-0fa1bb7de676@bauhinia01.abzoones.xyz:36401?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.142-5678
+trojan://b9b55277-010a-48de-8ad9-0fa1bb7de676@bauhinia01.abzoones.xyz:36206?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.142-5681
+trojan://b9b55277-010a-48de-8ad9-0fa1bb7de676@bauhinia01.abzoones.xyz:36201?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.142-5684
+trojan://b9b55277-010a-48de-8ad9-0fa1bb7de676@bauhinia01.abzoones.xyz:36306?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.142-5685
+trojan://b9b55277-010a-48de-8ad9-0fa1bb7de676@bauhinia01.abzoones.xyz:36301?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.142-5686
+trojan://b9b55277-010a-48de-8ad9-0fa1bb7de676@bauhinia01.abzoones.xyz:36106?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.142-5687
+trojan://b9b55277-010a-48de-8ad9-0fa1bb7de676@bauhinia01.abzoones.xyz:36116?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.142-5691
+trojan://b9b55277-010a-48de-8ad9-0fa1bb7de676@bauhinia01.abzoones.xyz:36601?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.142-5719
+trojan://7166e17c-286a-4aca-8383-250506f4e1d3@bauhinia01.abzoones.xyz:36206?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.142-5732
+trojan://7166e17c-286a-4aca-8383-250506f47166e17c-286a-4aca-8383-250506f4e1d3@bauhinia01.abzoones.xyz:36116?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.142-5741
+trojan://a13820c547fa34c5c45515c12f0cd576@zz6.91js.pw:10051?sni=#%F0%9F%87%BA%F0%9F%87%B8US-38.55.10.40-5766
+trojan://affae2e0-e84b-11ec-b09f-1239d0255272@trojan1.udpgw.com:443?sni=#%F0%9F%87%B8%F0%9F%87%ACSG-172.104.51.247-5881
+trojan://iyinglong@18.141.8.87:443?sni=#%F0%9F%87%B8%F0%9F%87%ACSG-18.141.8.87-5882
+trojan://973ef350-f6a5-11ec-9274-1239d0255272@trojan2.udpgw.com:443?sni=#%F0%9F%87%B8%F0%9F%87%ACSG-128.199.185.211-5883
+trojan://iyinglong@18.140.67.76:443?sni=#%F0%9F%87%B8%F0%9F%87%ACSG-18.140.67.76-5884
+trojan://71086710-33eb-11ed-adce-1239d0255272@sg1-trojan.bonds.id:443?sni=#%F0%9F%87%B8%F0%9F%87%ACSG-103.253.24.212-5886
+trojan://08964210-e7b8-11ec-95aa-1239d0255272@w12.udpgw.com:443?sni=#%F0%9F%87%B8%F0%9F%87%ACSG-172.104.177.105-5888
+trojan://8aab51da-6b67-4bd2-b6e6-5ab3008cf53e@jp.iamnotagoodman.com:443?sni=#%F0%9F%87%A9%F0%9F%87%AADE-157.90.33.74-5976
+trojan://iyinglong@13.213.69.245:443?sni=#%F0%9F%87%B8%F0%9F%87%ACSG-13.213.69.245-5977
+trojan://cd39f62aed7b90f6@5.44.249.43:3389?sni=#%F0%9F%87%B8%F0%9F%87%ACSG-5.44.249.43-6005
+trojan://6f0a9d0fa39d65fa@5.44.249.43:3389?sni=#%F0%9F%87%B8%F0%9F%87%ACSG-5.44.249.43-6007
+trojan://KLF0qOU0ZZGw5Tnu@121.78.213.3:443?sni=swift.protocolbuffer.com#%F0%9F%87%B0%F0%9F%87%B7KR-121.78.213.3-7163
+trojan://ae7cc604-d970-4200-9a9b-eb45087b4fc1@43.198.12.229:28443?sni=mzy.hruqoaw.cn#%F0%9F%87%AD%F0%9F%87%B0HK-43.198.12.229-7164
+trojan://bb5b1337-fa9e-4e00-b8c6-1110e626171d@119.247.119.212:443?sni=sg-01.tiktokcdn.top#%F0%9F%87%AD%F0%9F%87%B0HK-119.247.119.212-7170
+trojan://SyOxpKxC8u5jgNa3DCZ34y3D9CRenFcaABpYATEeqI2RSaXD76zS8YF0Owl3lZ@219.76.13.181:443?sni=arbettp.freetrade.link#%F0%9F%87%AD%F0%9F%87%B0HK-219.76.13.181-7171
+trojan://F3CSSRxD8uljgF73IAn34C3aE9wSqAzZDp5ZOCpxDBRacNYelOYayKTe826Xy0@219.76.13.180:443?sni=stutter.freetrade.link#%F0%9F%87%AD%F0%9F%87%B0HK-219.76.13.180-7172
+trojan://ZRYSly2IRuFlgpZCaep3Ey3DDXqTDczO04aeC8F36OjaYSCABnA573wN8xxK9S@47.52.101.237:443?sni=httah.freetrade.link#%F0%9F%87%AD%F0%9F%87%B0HK-47.52.101.237-7174
+trojan://ZFYOpKqD8uEClpZ2ya83cyCDalwSOYz3F3eCxnBD4eSXNSR5R0aAATj7I3x69g@219.76.13.175:443?sni=golang.protocolbuffer.com#%F0%9F%87%AD%F0%9F%87%B0HK-219.76.13.175-7177
+trojan://idc117okt@103.226.139.201:443?sni=#%F0%9F%87%AE%F0%9F%87%A9ID-103.226.139.201-7180
+trojan://ZDAAFTxBNu5j9pl3Re834a3xSXwOZYeIlE30Dp86qc7yYgKaDCaROCSSnz2FCy@121.78.213.3:443?sni=csharp.protocolbuffer.com#%F0%9F%87%B0%F0%9F%87%B7KR-121.78.213.3-7184
+trojan://xSYy8KOpEyOjgaNFCeC3a72DS6wBAcz90pDZRRSXnxquIFZlT5433ClYD38aeA@45.64.22.55:443?sni=yokoha.freetrade.link#%F0%9F%87%B2%F0%9F%87%B4MO-45.64.22.55-7188
+trojan://Z3YS0KxB8u5jgp736e834y3DaXwSOYzxlFDFqpNCaalDA9CEIRceZOCAnR2yTS@45.64.22.23:443?sni=reooec.freetrade.link#%F0%9F%87%B2%F0%9F%87%B4MO-45.64.22.23-7190
+trojan://Z3YS0KxB8u5jgp736e834y3DaXwSOYzxlFDFqpNCaalDA9CEIRceZOCAnR2yTS@45.64.22.55:443?sni=reooec.freetrade.link#%F0%9F%87%B2%F0%9F%87%B4MO-45.64.22.55-7194
+trojan://ca2345ba-46e7-3991-b1b7-45d18954caf1@20.24.192.3:20712?sni=ssl.ssl12.xyz#%F0%9F%87%AD%F0%9F%87%B0HK-20.24.192.3-7232
+trojan://xxoo@us.blazeppn.info:443?sni=telewebion.com#%F0%9F%87%A9%F0%9F%87%AADE-157.90.33.73-7290
+trojan://b640d791-ff83-4300-b509-c2a02f97f167@uk1.trojanvh.xyz:80?sni=#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.216-7294
+trojan://0b65bb06-6b28-487a-8e3c-820dda51e977@series-v1.samanehha.co:443?sni=series-v1.samanehha.co#%F0%9F%8F%81RELAY-104.21.12.87-7301
+trojan://e35026da-e985-49ca-b43b-276062a535a6@notdirect.howhealthyistoomajreally.homes:443?sni=notdirect.howhealthyistoomajreally.homes#%F0%9F%87%BA%F0%9F%87%B8US-103.224.182.211-7315
+trojan://9498f3a0-2992-11ee-a4c7-1239d0255272@fr.test3.net:443?sni=zula.ir#%F0%9F%87%AB%F0%9F%87%B7FR-51.159.59.186-7383
+trojan://4d706727-996f-4427-930d-60f3bd414cf9@cnamemt.ciscocdn1.live:443?sni=c2mt.ciscocdn1.live#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.210-7392
+trojan://4d706727-996f-4427-930d-60f3bd414cf9@cnamemk.ciscocdn1.live:443?sni=c2mk.ciscocdn1.live#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.210-7394
+trojan://63779501-4c22-4a03-83d3-9f611b227e7b@cnamemc1.cdncisco4.co:443?sni=c1mc.cdncisco4.co#%F0%9F%87%BA%F0%9F%87%B8US-103.224.182.211-7395
+trojan://5de2dfab-28e4-4773-b0d3-8d43da0d9ac3@cnamemc.ciscocdn1.live:443?sni=c3mc.ciscocdn1.live#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.210-7397
+trojan://xstack-1718-9761-freevpn@cdn-gr-3.goldaccess.xyz:1935?sni=#%F0%9F%87%BA%F0%9F%87%B8US-166.117.53.61-7414
+trojan://92902210-2eb5-11ee-b234-205c6d5f5d78@95.179.255.171:2087?sni=asia.oceis.net#%F0%9F%87%A9%F0%9F%87%AADE-95.179.255.171-7452
+trojan://mainssh-ddoejfv14@95.179.254.136:443?sni=frtgrpc.mainssh.xyz#%F0%9F%87%A9%F0%9F%87%AADE-95.179.254.136-7454
+trojan://mainssh-niwrhf87@95.179.246.122:443?sni=getgrpc.mainssh.xyz#%F0%9F%87%A9%F0%9F%87%AADE-95.179.246.122-7456
+trojan://79770a32-9607-4919-9483-0f1794559390@95.179.217.221:443?sni=nika2.hdfy2.foriran.trade#%F0%9F%87%AB%F0%9F%87%B7FR-95.179.217.221-7458
+trojan://O4K-nAbZC4qEnBA0a_9EWQ@66.228.55.178:2083?sni=gstatic.com#%F0%9F%87%BA%F0%9F%87%B8US-66.228.55.178-7497
+trojan://O4K-nAbZC4qEnBA0a_9EWQ@66.228.55.178:2083?sni=gstatic.com#%F0%9F%87%BA%F0%9F%87%B8US-66.228.55.178-7499
+trojan://e0d44ae7-cb7d-4acc-a8c0-9861a6f5eaad@51.91.11.29:80?sni=namayesh.com#%F0%9F%87%AB%F0%9F%87%B7FR-51.91.11.29-7504
+trojan://e0d44ae7-cb7d-4acc-a8c0-9861a6f5eaad@51.91.11.29:80?sni=asriran.com#%F0%9F%87%AB%F0%9F%87%B7FR-51.91.11.29-7506
+trojan://e0d44ae7-cb7d-4acc-a8c0-9861a6f5eaad@51.91.11.29:80?sni=softsaaz.ir#%F0%9F%87%AB%F0%9F%87%B7FR-51.91.11.29-7510
+trojan://de798060-31d0-11ee-b282-1239d0255272@51.81.82.15:443?sni=zula.ir#%F0%9F%87%BA%F0%9F%87%B8US-51.81.82.15-7516
+trojan://b640d791-ff83-4300-b509-c2a02f97f167@51.38.71.175:80?sni=uk1.trojanvh.xyz#%F0%9F%87%AC%F0%9F%87%A7GB-51.38.71.175-7523
+trojan://f6a0a650-306e-11ee-b692-1239d0255272@51.158.146.183:443?sni=Speedtest.net#%F0%9F%87%B3%F0%9F%87%B1NL-51.158.146.183-7527
+trojan://telegram-id-directvpn@44.211.71.82:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%BA%F0%9F%87%B8US-44.211.71.82-7602
+trojan://telegram-id-directvpn@44.201.217.130:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%BA%F0%9F%87%B8US-44.201.217.130-7604
+trojan://telegram-id-directvpn@44.201.217.130:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%BA%F0%9F%87%B8US-44.201.217.130-7606
+trojan://Hu4CFM0wJ3@38.150.13.140:57063?sni=38.150.13.140#%F0%9F%87%BA%F0%9F%87%B8US-38.150.13.140-7623
+trojan://telegram-id-directvpn@35.182.28.167:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%A8%F0%9F%87%A6CA-35.182.28.167-7631
+trojan://telegram-id-privatevpns@35.180.36.215:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AB%F0%9F%87%B7FR-35.180.36.215-7633
+trojan://telegram-id-privatevpns@35.180.36.215:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AB%F0%9F%87%B7FR-35.180.36.215-7635
+trojan://telegram-id-privatevpns@35.180.202.29:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AB%F0%9F%87%B7FR-35.180.202.29-7636
+trojan://telegram-id-privatevpns@35.180.202.29:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AB%F0%9F%87%B7FR-35.180.202.29-7638
+trojan://telegram-id-directvpn@35.156.35.238:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%A9%F0%9F%87%AADE-35.156.35.238-7641
+trojan://telegram-id-directvpn@35.156.35.238:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%A9%F0%9F%87%AADE-35.156.35.238-7643
+trojan://telegram-id-directvpn@34.253.231.7:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AE%F0%9F%87%AAIE-34.253.231.7-7644
+trojan://telegram-id-directvpn@34.253.231.7:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AE%F0%9F%87%AAIE-34.253.231.7-7646
+trojan://telegram-id-directvpn@34.219.52.119:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%BA%F0%9F%87%B8US-34.219.52.119-7649
+trojan://telegram-id-directvpn@34.219.52.119:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%BA%F0%9F%87%B8US-34.219.52.119-7651
+trojan://telegram-id-directvpn@3.96.217.9:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%A8%F0%9F%87%A6CA-3.96.217.9-7657
+trojan://telegram-id-privatevpns@3.8.123.26:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AC%F0%9F%87%A7GB-3.8.123.26-7658
+trojan://telegram-id-privatevpns@3.8.123.26:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AC%F0%9F%87%A7GB-3.8.123.26-7660
+trojan://telegram-id-privatevpns@3.252.69.131:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AE%F0%9F%87%AAIE-3.252.69.131-7661
+trojan://telegram-id-privatevpns@3.249.15.72:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AE%F0%9F%87%AAIE-3.249.15.72-7663
+trojan://telegram-id-privatevpns@3.249.15.72:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AE%F0%9F%87%AAIE-3.249.15.72-7665
+trojan://telegram-id-directvpn@3.21.104.170:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%BA%F0%9F%87%B8US-3.21.104.170-7666
+trojan://telegram-id-privatevpns@3.123.22.69:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%A9%F0%9F%87%AADE-3.123.22.69-7667
+trojan://telegram-id-privatevpns@3.123.22.69:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%A9%F0%9F%87%AADE-3.123.22.69-7669
+trojan://telegram-id-privatevpns@3.123.128.240:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%A9%F0%9F%87%AADE-3.123.128.240-7672
+trojan://telegram-id-privatevpns@3.123.128.240:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%A9%F0%9F%87%AADE-3.123.128.240-7674
+trojan://telegram-id-privatevpns@3.120.187.229:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%A9%F0%9F%87%AADE-3.120.187.229-7675
+trojan://telegram-id-privatevpns@3.120.187.229:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%A9%F0%9F%87%AADE-3.120.187.229-7677
+trojan://dTjHHw2kDE@23.94.122.66:38505?sni=telewebion.com#%F0%9F%87%BA%F0%9F%87%B8US-23.94.122.66-7679
+trojan://Cl150MQWlG@209.250.236.93:443?sni=irancell-ir-4.mmdruby13.store#%F0%9F%87%A9%F0%9F%87%AADE-209.250.236.93-7751
+trojan://1d4ddd40-3134-11ee-8623-1239d0255272@206.168.190.219:8443?sni=ba24.ir#%F0%9F%87%BA%F0%9F%87%B8US-206.168.190.219-7752
+trojan://telegram-id-directvpn@18.196.127.24:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%A9%F0%9F%87%AADE-18.196.127.24-7860
+trojan://telegram-id-directvpn@18.196.127.24:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%A9%F0%9F%87%AADE-18.196.127.24-7862
+trojan://telegram-id-privatevpns@18.184.9.101:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%A9%F0%9F%87%AADE-18.184.9.101-7864
+trojan://telegram-id-privatevpns@18.135.6.102:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AC%F0%9F%87%A7GB-18.135.6.102-7866
+trojan://telegram-id-privatevpns@18.135.6.102:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AC%F0%9F%87%A7GB-18.135.6.102-7868
+trojan://telegram-id-privatevpns@18.132.35.140:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AC%F0%9F%87%A7GB-18.132.35.140-7872
+trojan://telegram-id-privatevpns@18.132.35.140:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AC%F0%9F%87%A7GB-18.132.35.140-7874
+trojan://telegram-id-directvpn@18.130.204.79:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AC%F0%9F%87%A7GB-18.130.204.79-7875
+trojan://telegram-id-directvpn@18.130.204.79:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AC%F0%9F%87%A7GB-18.130.204.79-7877
+trojan://telegram-id-privatevpns@16.171.58.121:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%B8%F0%9F%87%AASE-16.171.58.121-8026
+trojan://telegram-id-privatevpns@16.171.58.121:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%B8%F0%9F%87%AASE-16.171.58.121-8028
+trojan://telegram-id-privatevpns@15.237.50.200:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AB%F0%9F%87%B7FR-15.237.50.200-8102
+trojan://telegram-id-privatevpns@15.237.50.200:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AB%F0%9F%87%B7FR-15.237.50.200-8104
+trojan://telegram-id-privatevpns@15.236.122.160:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AB%F0%9F%87%B7FR-15.236.122.160-8108
+trojan://telegram-id-privatevpns@15.236.122.160:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AB%F0%9F%87%B7FR-15.236.122.160-8110
+trojan://16bcc187-a1a0-4b8a-8b69-627f38b7cc0d@15.235.197.4:80?sni=15.235.197.4#%F0%9F%87%B8%F0%9F%87%ACSG-15.235.197.4-8111
+trojan://16bcc187-a1a0-4b8a-8b69-627f38b7cc0d@15.235.197.4:80?sni=getandroid.com#%F0%9F%87%B8%F0%9F%87%ACSG-15.235.197.4-8113
+trojan://c0fde6ac-a07c-4f60-84ae-e7ed4da78a6f@15.204.210.176:80?sni=15.204.210.176#%F0%9F%87%BA%F0%9F%87%B8US-15.204.210.176-8117
+trojan://c0fde6ac-a07c-4f60-84ae-e7ed4da78a6f@15.204.210.176:80?sni=telewebion.com#%F0%9F%87%BA%F0%9F%87%B8US-15.204.210.176-8119
+trojan://db19fc68-c027-4641-a8eb-eed3e1065c8a@146.70.158.111:443?sni=amin.karkas1.ir#%F0%9F%87%AB%F0%9F%87%B7FR-146.70.158.111-8122
+trojan://11ae0edd-2f63-4495-8683-037abbda9986@146.70.158.111:443?sni=amin.karkas1.ir#%F0%9F%87%AB%F0%9F%87%B7FR-146.70.158.111-8124
+trojan://xxoo@146.19.230.241:443?sni=loader.tapsell.ir#%F0%9F%87%AB%F0%9F%87%B7FR-146.19.230.241-8127
+trojan://xxoo@146.19.230.241:443?sni=bmi.ir#%F0%9F%87%AB%F0%9F%87%B7FR-146.19.230.241-8131
+trojan://mainssh-ddoejfv14@140.82.38.103:443?sni=frtgrpc.mainssh.xyz#%F0%9F%87%A9%F0%9F%87%AADE-140.82.38.103-8156
+trojan://mainssh-niwrhf87@140.82.32.17:443?sni=getgrpc.mainssh.xyz#%F0%9F%87%A9%F0%9F%87%AADE-140.82.32.17-8158
+trojan://xxoo@138.197.5.103:443?sni=telewebion.com#%F0%9F%87%BA%F0%9F%87%B8US-138.197.5.103-8161
+trojan://xxoo@138.197.5.103:443?sni=telewebion.com#%F0%9F%87%BA%F0%9F%87%B8US-138.197.5.103-8163
+trojan://800eb26c-cd0c-4269-aae7-e63d75de4edd@135.148.148.4:80?sni=us3.trojanvh.xyz#%F0%9F%87%BA%F0%9F%87%B8US-135.148.148.4-8169
+trojan://800eb26c-cd0c-4269-aae7-e63d75de4edd@135.148.148.4:80?sni=us3.trojanvh.xyz#%F0%9F%87%BA%F0%9F%87%B8US-135.148.148.4-8171
+trojan://ee2bccd3-0f30-42d4-86d6-3d393ad230bd@135.148.148.4:80?sni=us3.trojanvh.xyz#%F0%9F%87%BA%F0%9F%87%B8US-135.148.148.4-8175
+trojan://telegram-id-privatevpns@13.50.16.231:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%B8%F0%9F%87%AASE-13.50.16.231-8181
+trojan://telegram-id-privatevpns@13.50.16.231:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%B8%F0%9F%87%AASE-13.50.16.231-8183
+trojan://telegram-id-privatevpns@13.49.46.49:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%B8%F0%9F%87%AASE-13.49.46.49-8184
+trojan://telegram-id-directvpn@13.49.224.224:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%B8%F0%9F%87%AASE-13.49.224.224-8186
+trojan://telegram-id-directvpn@13.49.224.224:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%B8%F0%9F%87%AASE-13.49.224.224-8188
+trojan://telegram-id-privatevpns@13.48.45.205:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%B8%F0%9F%87%AASE-13.48.45.205-8189
+trojan://telegram-id-privatevpns@13.48.45.205:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%B8%F0%9F%87%AASE-13.48.45.205-8191
+trojan://telegram-id-directvpn@13.48.105.114:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%B8%F0%9F%87%AASE-13.48.105.114-8195
+trojan://telegram-id-directvpn@13.48.105.114:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%B8%F0%9F%87%AASE-13.48.105.114-8197
+trojan://telegram-id-directvpn@13.40.3.71:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AC%F0%9F%87%A7GB-13.40.3.71-8199
+trojan://telegram-id-directvpn@13.40.3.71:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AC%F0%9F%87%A7GB-13.40.3.71-8201
+trojan://telegram-id-directvpn@13.39.112.204:22222?sni=trj.rollingnext.co.uk#%F0%9F%87%AB%F0%9F%87%B7FR-13.39.112.204-8203
+trojan://mainssh-niwrhf87@108.61.171.167:443?sni=getgrpc.mainssh.xyz#%F0%9F%87%A9%F0%9F%87%AADE-108.61.171.167-8213
+trojan://mainssh-ddoejfv14@108.61.170.104:443?sni=frtgrpc.mainssh.xyz#%F0%9F%87%A9%F0%9F%87%AADE-108.61.170.104-8215
+trojan://e35026da-e985-49ca-b43b-276062a535a6@104.21.79.246:443?sni=notdirect.howhealthyistoomajreally.homes#%F0%9F%8F%81RELAY-104.21.79.246-8324
+trojan://0b65bb06-6b28-487a-8e3c-820dda51e977@104.21.12.87:443?sni=series-v1.samanehha.co#%F0%9F%8F%81RELAY-104.21.12.87-8345
+trojan://a0514d9b-d109-47fd-b173-1e7f83268f21@104.16.183.101:443?sni=tws23.kallepache.store#%F0%9F%8F%81RELAY-104.16.183.101-8386
+trojan://73658d71-be45-4495-bc3e-e69d36ce73b5@103.234.53.23:50014?sni=telewebion.com#%F0%9F%87%AD%F0%9F%87%B0HK-103.234.53.23-8392
 trojan://ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f@www.wto.org:8443?sni=jiangjc.pages.dev#%F0%9F%87%B8%F0%9F%87%AC%5Bwww.v2nodes.com%5D%20trojan-SG-...
-trojan://790c6741-ea40-4af2-99e5-8eaf193d8acc@159.69.25.32:2053?sni=wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id#%F0%9F%87%AB%F0%9F%87%B7%5Bwww.v2nodes.com%5D%20trojan-FR-...%20%232
-trojan://eadc39f6-48cf-4f35-b786-7d8606bb01a8@152.175.12.244:55619?sni=www.biliimg.com#%F0%9F%87%AE%F0%9F%87%B9%5Bwww.v2nodes.com%5D%20trojan-IT-...
+trojan://790c6741-ea40-4af2-99e5-8eaf193d8acc@159.69.25.32:2053?sni=wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id#%F0%9F%87%AB%F0%9F%87%B7%5Bwww.v2nodes.com%5D%20trojan-FR-...%20%231
 trojan://5931134d1cde66bf83a54acdfebe7ab2@47.250.84.25:443?sni=#%F0%9F%87%B2%F0%9F%87%BE%5Bwww.v2nodes.com%5D%20trojan-MY-...
 trojan://fa44af33-4a12-4967-838a-23cbf2c1b21f@38.106.19.247:22301?sni=qwec35.sadmartini.com#%E7%BE%8E%E5%9B%BD5%7C%40ripaojiedian
+trojan://9efd3f19-c7cb-4fa9-8d66-0598043597dc@zhilegelian444.bpca2026.top:443?sni=zhilegelian444.bpca2026.top#%F0%9F%87%B9%F0%9F%87%BC%20%E5%8F%B0%E6%B9%BE2%7C%40ripaojiedian
+trojan://9efd3f19-c7cb-4fa9-8d66-0598043597dc@zhilegelian444.bpca2026.top:443?sni=zhilegelian444.bpca2026.top#%E5%8F%B0%E6%B9%BE2%7C%40ripaojiedian
+trojan://02e79dc6-40ed-41f6-b810-1c59980da3fe@152.175.12.244:55619?sni=www.biliimg.com#%F0%9F%87%AE%F0%9F%87%B3%20%E5%8D%B0%E5%BA%A6%20%7C%20IND%20%231
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?sni=hk.catxstar.com#JP_speednode_0046
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?sni=#JP_speednode_0047
 trojan://4568465a-a435-4569-b3ab-7f606018474f@107.149.238.99:658?allowInsecure=1#%E7%BE%8E%E5%9B%BD%5B01%5D
@@ -1287,7 +1286,7 @@ trojan://eb6fb64d-18c0-44d0-9ee5-f29c29194083@jp1.8b1c7c70-ecf1-6891-9fa7-68a866
 trojan://humanity@188.42.145.180:443?path=%2Fassignment&security=tls&alpn=http%2F1.1&insecure=0&host=www.volumeroot.com&fp=chrome&type=ws&allowInsecure=0&sni=www.volumeroot.com#%E6%9C%AA%E7%9F%A5%20TROJAN-620%20%7C%20free-nodes
 trojan://humanity@78.47.146.151:443?path=/assignment&security=tls&insecure=0&host=www.pleadcourt.org&type=ws&allowInsecure=0&sni=www.pleadcourt.org#%E6%9C%AA%E7%9F%A5%20TROJAN-621%20%7C%20free-nodes
 trojan://humanity@8.47.69.0:443?security=tls&type=ws&sni=www.pleadcourt.org&path=/assignment&host=www.pleadcourt.org#%E6%9C%AA%E7%9F%A5%20TROJAN-622%20%7C%20free-nodes
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?sni=hk.catxstar.com#%E6%9C%AA%E7%9F%A555
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?sni=hk.catxstar.com#%E6%9C%AA%E7%9F%A527
 trojan://humanity@104.18.152.152:443?security=tls&sni=www.ignitelimit.com&fp=chrome&insecure=0&allowInsecure=0&type=ws&path=%2Fassignment#%F0%9F%87%AB%F0%9F%87%B7FR%E6%B3%95%E5%9B%BD%E4%B8%A8yoyapai.com
 trojan://humanity@104.18.152.50:443?security=tls&sni=www.ignitelimit.com&fp=chrome&insecure=0&allowInsecure=0&type=ws&path=%2Fassignment#%F0%9F%87%AB%F0%9F%87%B7FR%E6%B3%95%E5%9C%8B%E4%B8%A8yoyapai.com
 trojan://humanity@104.18.152.77:443?security=tls&sni=www.ignitelimit.com&fp=chrome&insecure=0&allowInsecure=0&type=ws&path=%2Fassignment#%F0%9F%87%AB%F0%9F%87%B7FR%E6%B3%95%E5%9C%8B%E4%B8%A8yoyapai.com
@@ -1298,15 +1297,15 @@ trojan://humanity@www.ignitelimit.com:443?security=tls&insecure=0&allowInsecure=
 trojan://humanity@104.16.174.36:443?security=tls&sni=www.ignitelimit.com&insecure=0&allowInsecure=0&type=ws&host=www.ignitelimit.com&path=%2Fassignment#FR%E6%B3%95%E5%9B%BD%E4%B8%A8yoyapai.com
 trojan://humanity@104.18.152.204:443?security=tls&sni=www.ignitelimit.com&fp=chrome&insecure=0&allowInsecure=0&type=ws&path=%2Fassignment#%F0%9F%87%A8%F0%9F%87%A6CA%E5%8A%A0%E6%8B%BF%E5%A4%A7%E4%B8%A8yoyapai.com
 trojan://humanity@104.26.15.137:443?security=tls&sni=www.ignitelimit.com&fp=chrome&insecure=0&allowInsecure=0&type=ws&path=%2Fassignment#%F0%9F%87%AB%F0%9F%87%B7FR%E6%B3%95%E5%9C%8B%E4%B8%A8yoyapai.com
+trojan://humanity@104.18.152.229:443?security=tls&sni=www.ignitelimit.com&fp=chrome&insecure=0&allowInsecure=0&type=ws&path=%2Fassignment#%F0%9F%87%A8%F0%9F%87%A6CA%E5%8A%A0%E6%8B%BF%E5%A4%A7%E4%B8%A8yoyapai.com
 trojan://humanity@104.18.152.208:443?security=tls&sni=www.ignitelimit.com&fp=chrome&insecure=0&allowInsecure=0&type=ws&path=%2Fassignment#%F0%9F%87%A8%F0%9F%87%A6CA%E5%8A%A0%E6%8B%BF%E5%A4%A7%E4%B8%A8yoyapai.com
 trojan://humanity@104.18.152.133:443?security=tls&sni=www.ignitelimit.com&fp=chrome&insecure=0&allowInsecure=0&type=ws&path=%2Fassignment#%F0%9F%87%A8%F0%9F%87%A6CA%E5%8A%A0%E6%8B%BF%E5%A4%A7%E4%B8%A8yoyapai.com
 trojan://d9064589-74af-432a-9390-5d8a9da281bf@sclass-00.catcat321.com:20103?security=tls&sni=hk.catxstar.com&insecure=0&allowInsecure=0&type=tcp&headerType=none#%F0%9F%87%AD%F0%9F%87%B0HK%E9%A6%99%E6%B8%AF%E4%B8%A8yoyapai.com
-trojan://humanity@104.18.152.229:443?security=tls&sni=www.ignitelimit.com&fp=chrome&insecure=0&allowInsecure=0&type=ws&path=%2Fassignment#%F0%9F%87%A8%F0%9F%87%A6CA%E5%8A%A0%E6%8B%BF%E5%A4%A7%E4%B8%A8yoyapai.com
-trojan://790c6741-ea40-4af2-99e5-8eaf193d8acc@108.62.160.192:8443?allowInsecure=1&insecure=1&security=tls&sni=wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id&fp=chrome&alpn=http%2F1.1&type=ws&path=%2Ftr%2FxgIpW572ghv1vWk0aW9%3Fed%3D2560#US%E7%BE%8E%E5%9B%BD%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29
-trojan://e7TTceggMwUMg%2BaFN%3AF4@172.66.47.18:443?security=tls&sni=APkD964o1oghlTghHt0L0Of.pAgeS.Dev&fp=chrome&type=ws&path=%2Ftr%2FSIeRkg2QvR2Zcpu0SeEMow%3Fed%3D2560#US%E7%BE%8E%E5%9B%BD%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29
 trojan://e7TTceggMwUMg%2BaFN%3AF4@172.66.47.18:443?security=tls&sni=APkD964o1oghlTghHt0L0Of.pAgeS.Dev&type=ws&path=%2Ftr%2FSIeRkg2QvR2Zcpu0SeEMow%3Fed%3D2560#US%E7%BE%8E%E5%9B%BD%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29
 trojan://vP%21XvZBNdw.e%2AddSgmH%21@188.114.96.3:2096?security=tls&sni=n0q4XPrJ2D4X4PRCQ29L8JKCZd0.pAGES.dev&fp=chrome&alpn=http%2F1.1&type=ws&path=%2Ftr%2FZFttmjSqvda5ohOQ%3Fed%3D2560#US%E7%BE%8E%E5%9B%BD%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29
+trojan://790c6741-ea40-4af2-99e5-8eaf193d8acc@108.62.160.192:8443?security=tls&sni=wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id&fp=chrome&alpn=http%2F1.1&type=ws&path=%2Ftr%2FxgIpW572ghv1vWk0aW9%3Fed%3D2560#US%E7%BE%8E%E5%9B%BD%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29
 trojan://vP%21XvZBNdw.e%2AddSgmH%21@104.19.9.47:2096?security=tls&sni=N0Q4xprJ2d4X4pRCQ29l8JkcZd0.paGES.DeV&fp=chrome&alpn=http%2F1.1&type=ws&path=%2Ftr%2FlqCTAonDgcErIZylZuNyy%3Fed%3D2560#US%E7%BE%8E%E5%9B%BD%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29
+trojan://e7TTceggMwUMg%2BaFN%3AF4@172.66.47.18:443?security=tls&sni=APkD964o1oghlTghHt0L0Of.pAgeS.Dev&fp=chrome&type=ws&path=%2Ftr%2FSIeRkg2QvR2Zcpu0SeEMow%3Fed%3D2560#US%E7%BE%8E%E5%9B%BD%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29
 trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?sni=107.174.218.92&type=tcp&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8US_243%7C2.0MB%2Fs%7CA004-260618%20%5B71174460466a%5D
 trojan://F3NzMNuYnG7akU2mSlBY@193.123.160.109:8443?sni=193.123.160.109&allowInsecure=1&type=tcp&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5JP_73%7C695KB%2Fs%7CM003-260806%20%5B74b9f6ac2a3d%5D
 trojan://F3NzMNuYnG7akU2mSlBY@193.123.160.109:8443?sni=www.microsoft.com&allowInsecure=1&type=tcp&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5JP_62%7C694KB%2Fs%7CB006-260618%20%5B7ec13b89c551%5D
@@ -1331,11 +1330,16 @@ trojan://273e3ba1-ef63-47c1-88db-c368bf1e8736@172.64.155.112:443?sni=musetest.pa
 trojan://bpb-trojan@172.67.71.122:443?sni=kargar001.pages.dev&type=ws&path=%2Ftr%3Fed%3D2560&alpn=h3&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8US_2935%7C998KB%2Fs%7CB004-260618%20%5Bdbff9ddd1f8c%5D
 trojan://273e3ba1-ef63-47c1-88db-c368bf1e8736@104.16.244.102:443?sni=musetest.pages.dev&type=ws&path=%2F&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8US_2946%7C2.2MB%2Fs%7CB004-260618%20%5Beefd5d912483%5D
 trojan://zhs000666@104.17.187.57:443?sni=666-4sd.pages.dev&type=ws&path=%2F&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8US_2979%7C757KB%2Fs%7CM003-260806%20%5Bf5a4032ea172%5D
+trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?sni=107.174.218.92&type=tcp&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8US_237%7C2.2MB%2Fs%7CA004-260618%20%5B71174460466a%5D
+trojan://F3NzMNuYnG7akU2mSlBY@193.123.160.109:8443?sni=193.123.160.109&allowInsecure=1&type=tcp&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5JP_71%7C668KB%2Fs%7CM003-260806%20%5B74b9f6ac2a3d%5D
+trojan://F3NzMNuYnG7akU2mSlBY@193.123.160.109:8443?sni=www.microsoft.com&allowInsecure=1&type=tcp&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5JP_92%7C584KB%2Fs%7CM003-260806%20%5B7ec13b89c551%5D
 trojan://ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f@www.wto.org:8443?allowInsecure=1&sni=jiangjc.pages.dev&type=ws&host=jiangjc.pages.dev&path=/#%F0%9F%87%B8%F0%9F%87%AC%5Bwww.v2nodes.com%5D%20trojan-SG-...
-trojan://790c6741-ea40-4af2-99e5-8eaf193d8acc@159.69.25.32:2053?allowInsecure=1&sni=wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id&alpn=http/1.1&type=ws&host=wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id&path=/tr/xgIpW572ghv1vWk0aW9?ed=2560#%F0%9F%87%AB%F0%9F%87%B7%5Bwww.v2nodes.com%5D%20trojan-FR-...%20%232
-trojan://eadc39f6-48cf-4f35-b786-7d8606bb01a8@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#%F0%9F%87%AE%F0%9F%87%B9%5Bwww.v2nodes.com%5D%20trojan-IT-...
+trojan://790c6741-ea40-4af2-99e5-8eaf193d8acc@159.69.25.32:2053?allowInsecure=1&sni=wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id&alpn=http/1.1&type=ws&host=wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id&path=/tr/xgIpW572ghv1vWk0aW9?ed=2560#%F0%9F%87%AB%F0%9F%87%B7%5Bwww.v2nodes.com%5D%20trojan-FR-...%20%231
 trojan://5931134d1cde66bf83a54acdfebe7ab2@47.250.84.25:443?#%F0%9F%87%B2%F0%9F%87%BE%5Bwww.v2nodes.com%5D%20trojan-MY-...
 trojan://fa44af33-4a12-4967-838a-23cbf2c1b21f@38.106.19.247:22301?allowInsecure=1&sni=qwec35.sadmartini.com#%E7%BE%8E%E5%9B%BD5%7C%40ripaojiedian
+trojan://9efd3f19-c7cb-4fa9-8d66-0598043597dc@zhilegelian444.bpca2026.top:443?allowInsecure=1&sni=zhilegelian444.bpca2026.top&type=ws&host=zhilegelian444.bpca2026.top&path=/images#%F0%9F%87%B9%F0%9F%87%BC%20%E5%8F%B0%E6%B9%BE2%7C%40ripaojiedian
+trojan://9efd3f19-c7cb-4fa9-8d66-0598043597dc@zhilegelian444.bpca2026.top:443?allowInsecure=1&sni=zhilegelian444.bpca2026.top&type=ws&host=zhilegelian444.bpca2026.top&path=%2Fimages#%E5%8F%B0%E6%B9%BE2%7C%40ripaojiedian
+trojan://02e79dc6-40ed-41f6-b810-1c59980da3fe@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#%F0%9F%87%AE%F0%9F%87%B3%20%E5%8D%B0%E5%BA%A6%20%7C%20IND%20%231
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=0&sni=hk.catxstar.com#JP_speednode_0046
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=1#JP_speednode_0047
 trojan://0cc6b4268dea0ba8@211.72.35.155:3389?sni=#%F0%9F%87%B9%F0%9F%87%BC%20TW%201%20TJN
@@ -2988,29 +2992,23 @@ trojan://2dbd2a10-9512-4b60-84e6-5d9926a9fe5b@104.18.202.232:2083?sni=laenatbar.
 trojan://qG9K8AGnn9XH5jUqeFu96g@104.16.123.175:2083?sni=cdn13.cdn2cdn.com#%F0%9F%87%BA%F0%9F%87%B8%20US%20994%20%E2%86%92%20tg%40nicevpn123
 trojan://dba20dcb635e430fa4d3bfc303a149d2@104.17.61.2:443?sni=jobscareerforstudent.com#%F0%9F%87%BA%F0%9F%87%B8%20US%20997%20%E2%86%92%20tg%40nicevpn123
 trojan://bb1fe31e-097b-3960-9305-da72fa195920@18.183.228.134:46885?sni=us-lala.zodport.com#%F0%9F%87%BA%F0%9F%87%B8%20US%20999%20%E2%86%92%20tg%40nicevpn123
+trojan://01bb2e90-b0a3-8fea-2e5e-111cea1e3e7a@http.dev:443?path=/eyJqdW5rIjoiU1lRWEQyblRrSGUiLCJwcm90b2NvbCI6InRyIiwibW9kZSI6InByb3h5aXAiLCJwYW5lbElQcyI6W10sInJlbGF5SWR4Ijo0fQ==&security=tls&host=d1.charlie4871.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=d1.charlie4871.workers.dev#@V2rayNGVPN > کانفیگ رایگان
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@167.88.61.20:443?security=tls&insecure=0&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&allowInsecure=0&sni=api.browseseniorrolesandenhanceyourcareertoday.com#@cnetvpn 🇹🇷
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@167.88.61.52:443?security=tls#[213422]
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@193.108.119.15:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=courses.iloverussia2026.com#@AZARBAYJB1🧐 6
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.152.147.74:443?security=tls&insecure=0&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=api.connectingpeoplewithgreatjobs.com#@cnetvpn 🇺🇸
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.112.142:443?security=tls&insecure=0&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&allowInsecure=0&sni=cdn.unlockyourfuturefindyourperfectcareer.com#@cnetvpn 🇫🇮
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.114.106:443?security=tls#[217438] - 🇺🇸 United States | @freenettir
 trojan://20ba0c60-0133-11f1-95ef-1239d0255272@172.64.152.23:443?path=/howdy&security=tls&insecure=1&host=uk1.test3.net&type=ws&allowInsecure=1&sni=uk1.test3.net#@KAFING_2
 trojan://2223970e6a0b8ad289d3c43dd85dd2c9@167.82.101.159:443?mode=auto&security=tls&alpn=h2&extra={  "uplinkDataPlacement" : "auto"}&insecure=0&host=denyyyour-name.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=ssl.fastly.com#@V2rayLs | Telegram ✅️
-trojan://31591f6d-a620-4d78-80c1-a2c1625f8192@43.200.1.210:443?security=tls&sni=43.200.1.210#🇰🇷252497 | ⚡️Telegram = t.me/SOSkeyNET
-trojan://39386ab3-db28-468f-b87b-471f4ab7ca1c@170.64.130.150:443?security=tls&sni=$trxn.ballistics.top#[217449] - 🇦🇺 Australia | @freenettir
-trojan://43deb843e3f5da502d0b394995fc42d2@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&allowInsecure=1#🇨🇳252552 | ⚡️Telegram = t.me/SOSkeyNET
-trojan://4863e1b2-ec2f-4c71-b862-ce533028e57e@trus.moonfree.top:443?security=tls#[217426] - 🇺🇸 United States | @freenettir
-trojan://4e9ba37c-f557-4f30-9603-7be27810b617@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#@VPsave
+trojan://31591f6d-a620-4d78-80c1-a2c1625f8192@43.200.1.210:443?security=tls&headerType=none&type=tcp&allowInsecure=0&sni=43.200.1.210#@monix_shop8 🇰🇷
+trojan://31591f6d-a620-4d78-80c1-a2c1625f8192@43.200.1.210:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=43.200.1.210#@ConfigV2RayNG
+trojan://35d0b407d742f02e3aceaa9c28f60e15@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&allowInsecure=1#@VPsave
 trojan://5931134d1cde66bf83a54acdfebe7ab2@47.250.84.25:443?#🇲🇾 Join+Telegram:@Farah_VPN 🇲🇾
 trojan://669d0ac7b5b64ebbb1abb75d5d540a5c@104.16.159.6:443?path=/6b777a91&security=tls&host=bangladeshipatri.com&type=ws&sni=bangladeshipatri.com#🩵+@Azarakhsh_Proxy+🩷
 trojan://6c862415-30d2-4813-8e49-42e99a0bd415@104.16.72.101:443?security=tls&sni=space.byu.id.yxls.eu.cc&insecure=0&allowInsecure=0&type=ws&host=space.byu.id.yxls.eu.cc&path=/us-gllc@soskeynets#🇨🇦139770 | ⚡️Telegram = t.me/SOSkeyNET
 trojan://6ec301428255a78a1d826988d86cc87e@95.40.110.184:50887?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=www.nintendogames.net#Telegram:@v2rayng3
 trojan://6ec301428255a78a1d826988d86cc87e@95.40.43.135:50887?security=tls&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=www.nintendogames.net#@leviconfigs🪐-27
-trojan://7791bb300c8e7840b29e95b062148425@154.23.160.126:8444?allowInsecure=1&fp=chrome#⚡18 | ⚡Telegram = t.me/ex_proxies
-trojan://790c6741-ea40-4af2-99e5-8eaf193d8acc@159.69.25.32:2053?allowInsecure=1&sni=wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id&alpn=http/1.1&type=ws&host=wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id&path=/tr/xgIpW572ghv1vWk0aW9?ed=2560#🇫🇷 Join+Telegram:@Farah_VPN 🇫🇷
-trojan://7ad79fc1-d708-45cb-8bfc-a3cbe1400957@sclass-01.catcat321.com:20173?allowInsecure=1&sni=hk.catxstar.com#🇺🇸US-🚀@VPNine1
+trojan://790c6741-ea40-4af2-99e5-8eaf193d8acc@159.69.25.32:2053?allowInsecure=1&sni=wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id&alpn=http/1.1&type=ws&host=wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id&path=/tr/xgIpW572ghv1vWk0aW9?ed=2560#🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪
 trojan://7b3109586b86483e3cfbe7acf298df37@77.216.138.73:2083?alpn=h2,http/1.1&fp=chrome&sni=v.bitfabric.cam#🚹96@v2ray_configs_pools
-trojan://8078dd51-d4d9-4024-89df-50e358a00a54@103.195.236.24:443?security=tls#[217441] - 🇻🇳 Vietnam | @freenettir
 trojan://883e3cc8-9613-4f2d-8c42-0dd3d429db55@104.25.95.49:443?path=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&insecure=0&host=ltf8.jueson.de5.net&type=ws&allowInsecure=0&sni=ltf8.jueson.de5.net#⚜️ ➠ @EXPRESSVPN_420
 trojan://8bS8vVC5CQ2GsckhMh8IT1jv@193.124.46.65:443?security=tls&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=193.124.46.65#@leviconfigs🪐-13
 trojan://8deb189a-3aed-4865-843b-b72dae954c46@144.31.252.100:8443?path=/&security=tls&insecure=0&host=api.85s.me&type=ws&allowInsecure=0&sni=api.85s.me#🔰 @prrofile_purple (تلگرام)
@@ -3018,14 +3016,12 @@ trojan://8r<[9'l6hAO#8ZQi@104.16.7.70:443?path=/tr&security=tls&insecure=1&host=
 trojan://8r<[9'l6hAO#8ZQi@104.16.7.70:443?path=/tr&security=tls&insecure=1&host=Koma-YT.PAGeS.Dev&type=ws&allowInsecure=1&sni=Koma-YT.PAGeS.Dev#Telegram : @spikevpn   @spikevpn
 trojan://8r<[9'l6hAO#8ZQi@104.18.109.147:443?path=/tr&security=tls&insecure=1&host=Koma-YT.PAGeS.Dev&type=ws&allowInsecure=1&sni=Koma-YT.PAGeS.Dev#Telegram : @spikevpn
 trojan://8r<[9'l6hAO#8ZQi@172.64.149.54:2096?path=/tr&security=tls&insecure=0&host=Koma-YT.PAGeS.Dev&type=ws&allowInsecure=0&sni=Koma-YT.PAGeS.Dev#‌
+trojan://955d4050-3152-42e3-b55a-79958c4566bc@45.78.4.8:4016/?type=tcp&security=tls&sni=45.78.4.8&allowInsecure=1#🇺🇸28@exclavevpn
 trojan://@ZhilaVPN@91.107.174.133:14639?mode=auto&path=/&security=reality&pbk=E7nNU4kKyWD1oPuKzzXKsAhc8ZFWxBQuQf_xocrmdTk&fp=chrome&spx=/&type=xhttp&sni=play.google.com&sid=2f368a9b67#@leviconfigs🪐-7
 trojan://AE62539071@wanted-marmoset.rooster465.autos:443?security=tls&sni=wanted-marmoset.rooster465.autos&path=/#[193227]
-trojan://CiK7coMJSTGbfhRFYJGCDJQM@eu1.px.enzonic.com:21402?sni=eu1.px.enzonic.com&alpn=h2,http/1.1#🇫🇷252520 | ⚡️Telegram = t.me/SOSkeyNET
-trojan://CiK7coMJSTGbfhRFYJGCDJQM@eu1.px.enzonic.com:21402?sni=eu1.px.enzonic.com&alpn=h2,http/1.1#🇫🇷FR-🚀@VPNine1
+trojan://CiK7coMJSTGbfhRFYJGCDJQM@eu1.px.enzonic.com:21402?sni=eu1.px.enzonic.com&alpn=h2,http/1.1#@fastkanfig
 trojan://F1V7MhBl382cAjQnT8MJ9y9DUSQ1uN2J@ger.traffic-tak.ir:8443?security=reality&pqv=F3kr2Uor51L1CfCqPzrbNFPCeeLbECDN35aFbGfi1TYNYy3DZoBnVgi5e4GUV_u2_CcMSQRxrOPXMd-i4fPA-2hsnLQNGrJiLVsLMuY5ofTCcnyc4mQMjoVPGJQ22jf4CIbeBoHgpfJShJpUNM7ridDdq1618mh6Ljv4Jm1Wml5PhQfw_gS1V9X3qCQkPm88Sti7_aPp0Cr0ZdoFNxyxzgyr-TWy21d82rQeBKCzrgfemCiq00Vv2AfKAr2zZs1VsqZAwpxEspyCjgLmtQwlk7E_5krxIyvPa0as3td0R6wB_DaSfAYfDJo8nCyiGmY3RJOIQol4QJ_TMgf8CwnOf8M-HVTZUdZ6BsDmp2Q05FRqtDsr_WEAnxhsuFrRw9KOba6g3fzeUqPbAUh4B8FSFsdJpC7UneaYFaASDSCtOj54Ez8yAlneTiC8720FbNQ1V-tDmsjW79I-V96cgspPxWnzmO38KsfQIZ0q9CSB7MJw_MMg1NCEd79eHDztF5CcESnf-ciiFPu-kyS6pavXOTaL-lNmX-eRLXHGCj-QQREhVI6nOSCov5XjtZ3V95vEnIId5R50UYEii9rbsxvqXDcSsHvVfHqF78ogB_1hDaWqRLalHIsG8BndkqZ0md5RZneuREcElFNX3QBG_2Oqrj87Ru9PcusyYlN6wKW7vtG7Ke7c9Aa8N9MsEGhxd56rkYKpvgcgPdVNwUVAndPOCdepc6moUyEWxgYlXCkGsgpmaKf63SmuArKIjYa1KzHfrO4PpTcJoAdDMrxCDf02AUkxgh4_7V04dC3rlMCIylW-3ULtZPV8XF0OgrPbcIbJxTwntpelp6yNJg4BQT0onEsOdilAb8mb013I5fYLLoPyF-zo-MHoSqJBP2AchlyMMEdijYvAH_uaQWmNljAcoPg_7W_fPTUcZNzu8B1VVE6d4uaep-W90i07upU_VycOUolR-kvMsUQCIVZ99zZH6tnHEkITgT3FTJ7ksZ2l-TtpRyQ-T0S-aDqzK0uzb_NhlndE-15AwzAfv1Fu9qga5C4AifuYvkRiI2CN5YQI4YvoNk3bJWMWi5QjjdXRVYn8PiBGfZ3CKjY_aMR2FCdjVhifbz6K-hV2MUqLYswV6kFXrWfsRUMkkEbUaPBXylvGK6cO8KsNegvsMSP5EYJz9g0Nj9Qzf9yh6MYwCPfFTRF8UPbp0XSPcbqvawgvijYLbsawqjLD9QZ5Tjjf5bx0eWWq0LT1v-a8N3eGGU7Nn6cEvt15IIG1kM3BK21YgDdHsLx5HH_UQikkcJY4KQk9GmtVsLVDJ5vQfnCb9P--m1bk_q669U0-AXK7hCpjXKEry7TyQtK_5HwF6m6YhR_TcWxan87vYAYTFJmZLrGQs87rEPuNa5sW-LqxFObZFb4CxXMxj_LVYft_JHAUQC9G-8WwRVks1FYL4CzNA7LbV273z44isSUhTE53NeTfo-ZlccwbYWMT3mGCZ_Y1ur7a7XxH5prBwjPTZdHMyK6ijXO72iNDQQjUdtoCiz5ttozGRbJUJAy5hBG0K1DnRBfdOpSTr9lbM3EgeabjbG1g1vKTd2U50xnxUutEe6VgEIPuwY7PxnB-Ko8wFXra8wIO3_4GII3LHkMWbWJybuclRT89U_ia9xuVvDqgODzIQ7I7NNFK8Z3tUOlIT_FlnH7G1imcbThTOtxlXt9_XlR1_dlXjMOEnTpwP58JOo_fHIMI9sYng2YsNxPaxu1Wbg2ItP6ty3VH-UjGftdYuCPpLLYdnBsyv1N01qJ9LRj9B5gTLDOMv2Ku5CsWkDUwMB4qwu9ysnBZUWQWYniMYIB058qvU5gm_Z5F0ObVZ5glWzTQNMnSiY7SoUx5TqRFT_yfaBufBBzDQUIDHvOLqhX38vzHrN6RxXfna7Z21PRGwXurDx5eKu3fR9Wj1_iBWT0IrfwX4KCXU3Kevfkf-_47XL761s3F-x52zU6X6HY6cQLu7WtYBo5h9et3sE3tim6owWTQyF987fyzBgI9nnWFZyKRGRfNWRLMy7JgAXv7PO4UA2T9qy21436YORuzPJHPnV92VdbPsASPfLT5EicjM6a9o9z1tgJ8oqBXMzNGGg2JCdebxy9XY4wPjutOiAeRx7f0f3Mw-OG9fS5p7rusl435eyoOvmhLEUu8ZUwZVVCMVBZ-5uVIXOU1Me8VbNWdtvc8cYydmZq_LZ8oEaIjCT06dqV_Ashg0N9k_KPOIW2vKR1gqzp7idIQQk7w05o5s9hKhCYNWSQUrl1R5rd3tgoLnfcuyu7oEaANUtE992C-UU91HjMd9gYvdd6TeCfQRjwC05H6gdUGmVoUbJu4QRYQ4pNTvtqQf7h66YXkV7Q7-tiKNk1fKzD0cMMk2Nf3jbARHkE74-s2sD229eMlo5x5DcIK3BnkTuMICXMZQdYBiVRck3CfK7iGloFJePr1ez4mKYwRTrmyEFHDyxLD-XvH6FM8WAu6d19RAZE6P-Kpdon8ZQE0EDeCDJoDfdbsC6BsUi3HpCpBSsjuX_algs214eU60_8RgUhBXuamrHIGBAR19sn1JkWzCzR6cBk2-fZWvt1KlPQmu52n3iWFA1Q&pbk=VEWqkVrE8xDGgnYuFuRnprmgV0u5UQiExEQciJr8piE&headerType=none&fp=chrome&type=tcp&sni=play.google.com&sid=95ee3fed069cb99c#🇩🇪@IRAN_V2PING
 trojan://F1V7MhBl382cAjQnT8MJ9y9DUSQ1uN2J@ssl-ger.zorfel.ir:8443?security=reality&pbk=VEWqkVrE8xDGgnYuFuRnprmgV0u5UQiExEQciJr8piE&host=/?Telegram---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP&headerType=none&fp=chrome&type=tcp&sni=play.google.com&sid=95ee3fed069cb99c#configraygan
-trojan://F1V7MhBl382cAjQnT8MJ9y9DUSQ1uN2J@ssl-ger.zorfel.ir:8443?security=reality&pqv=F3kr2Uor51L1CfCqPzrbNFPCeeLbECDN35aFbGfi1TYNYy3DZoBnVgi5e4GUV_u2_CcMSQRxrOPXMd-i4fPA-2hsnLQNGrJiLVsLMuY5ofTCcnyc4mQMjoVPGJQ22jf4CIbeBoHgpfJShJpUNM7ridDdq1618mh6Ljv4Jm1Wml5PhQfw_gS1V9X3qCQkPm88Sti7_aPp0Cr0ZdoFNxyxzgyr-TWy21d82rQeBKCzrgfemCiq00Vv2AfKAr2zZs1VsqZAwpxEspyCjgLmtQwlk7E_5krxIyvPa0as3td0R6wB_DaSfAYfDJo8nCyiGmY3RJOIQol4QJ_TMgf8CwnOf8M-HVTZUdZ6BsDmp2Q05FRqtDsr_WEAnxhsuFrRw9KOba6g3fzeUqPbAUh4B8FSFsdJpC7UneaYFaASDSCtOj54Ez8yAlneTiC8720FbNQ1V-tDmsjW79I-V96cgspPxWnzmO38KsfQIZ0q9CSB7MJw_MMg1NCEd79eHDztF5CcESnf-ciiFPu-kyS6pavXOTaL-lNmX-eRLXHGCj-QQREhVI6nOSCov5XjtZ3V95vEnIId5R50UYEii9rbsxvqXDcSsHvVfHqF78ogB_1hDaWqRLalHIsG8BndkqZ0md5RZneuREcElFNX3QBG_2Oqrj87Ru9PcusyYlN6wKW7vtG7Ke7c9Aa8N9MsEGhxd56rkYKpvgcgPdVNwUVAndPOCdepc6moUyEWxgYlXCkGsgpmaKf63SmuArKIjYa1KzHfrO4PpTcJoAdDMrxCDf02AUkxgh4_7V04dC3rlMCIylW-3ULtZPV8XF0OgrPbcIbJxTwntpelp6yNJg4BQT0onEsOdilAb8mb013I5fYLLoPyF-zo-MHoSqJBP2AchlyMMEdijYvAH_uaQWmNljAcoPg_7W_fPTUcZNzu8B1VVE6d4uaep-W90i07upU_VycOUolR-kvMsUQCIVZ99zZH6tnHEkITgT3FTJ7ksZ2l-TtpRyQ-T0S-aDqzK0uzb_NhlndE-15AwzAfv1Fu9qga5C4AifuYvkRiI2CN5YQI4YvoNk3bJWMWi5QjjdXRVYn8PiBGfZ3CKjY_aMR2FCdjVhifbz6K-hV2MUqLYswV6kFXrWfsRUMkkEbUaPBXylvGK6cO8KsNegvsMSP5EYJz9g0Nj9Qzf9yh6MYwCPfFTRF8UPbp0XSPcbqvawgvijYLbsawqjLD9QZ5Tjjf5bx0eWWq0LT1v-a8N3eGGU7Nn6cEvt15IIG1kM3BK21YgDdHsLx5HH_UQikkcJY4KQk9GmtVsLVDJ5vQfnCb9P--m1bk_q669U0-AXK7hCpjXKEry7TyQtK_5HwF6m6YhR_TcWxan87vYAYTFJmZLrGQs87rEPuNa5sW-LqxFObZFb4CxXMxj_LVYft_JHAUQC9G-8WwRVks1FYL4CzNA7LbV273z44isSUhTE53NeTfo-ZlccwbYWMT3mGCZ_Y1ur7a7XxH5prBwjPTZdHMyK6ijXO72iNDQQjUdtoCiz5ttozGRbJUJAy5hBG0K1DnRBfdOpSTr9lbM3EgeabjbG1g1vKTd2U50xnxUutEe6VgEIPuwY7PxnB-Ko8wFXra8wIO3_4GII3LHkMWbWJybuclRT89U_ia9xuVvDqgODzIQ7I7NNFK8Z3tUOlIT_FlnH7G1imcbThTOtxlXt9_XlR1_dlXjMOEnTpwP58JOo_fHIMI9sYng2YsNxPaxu1Wbg2ItP6ty3VH-UjGftdYuCPpLLYdnBsyv1N01qJ9LRj9B5gTLDOMv2Ku5CsWkDUwMB4qwu9ysnBZUWQWYniMYIB058qvU5gm_Z5F0ObVZ5glWzTQNMnSiY7SoUx5TqRFT_yfaBufBBzDQUIDHvOLqhX38vzHrN6RxXfna7Z21PRGwXurDx5eKu3fR9Wj1_iBWT0IrfwX4KCXU3Kevfkf-_47XL761s3F-x52zU6X6HY6cQLu7WtYBo5h9et3sE3tim6owWTQyF987fyzBgI9nnWFZyKRGRfNWRLMy7JgAXv7PO4UA2T9qy21436YORuzPJHPnV92VdbPsASPfLT5EicjM6a9o9z1tgJ8oqBXMzNGGg2JCdebxy9XY4wPjutOiAeRx7f0f3Mw-OG9fS5p7rusl435eyoOvmhLEUu8ZUwZVVCMVBZ-5uVIXOU1Me8VbNWdtvc8cYydmZq_LZ8oEaIjCT06dqV_Ashg0N9k_KPOIW2vKR1gqzp7idIQQk7w05o5s9hKhCYNWSQUrl1R5rd3tgoLnfcuyu7oEaANUtE992C-UU91HjMd9gYvdd6TeCfQRjwC05H6gdUGmVoUbJu4QRYQ4pNTvtqQf7h66YXkV7Q7-tiKNk1fKzD0cMMk2Nf3jbARHkE74-s2sD229eMlo5x5DcIK3BnkTuMICXMZQdYBiVRck3CfK7iGloFJePr1ez4mKYwRTrmyEFHDyxLD-XvH6FM8WAu6d19RAZE6P-Kpdon8ZQE0EDeCDJoDfdbsC6BsUi3HpCpBSsjuX_algs214eU60_8RgUhBXuamrHIGBAR19sn1JkWzCzR6cBk2-fZWvt1KlPQmu52n3iWFA1Q&pbk=VEWqkVrE8xDGgnYuFuRnprmgV0u5UQiExEQciJr8piE&headerType=none&fp=chrome&type=tcp&sni=play.google.com&sid=95ee3fed069cb99c#🇩🇪@IRAN_V2PING
-trojan://F3NzMNuYnG7akU2mSlBY@193.123.160.109:8443?sni=193.123.160.109&allowInsecure=1&type=tcp#🇯🇵JP-🚀@VPNine1
 trojan://I1vtf6pjYsAu-nFnraWAMjKTy90AHitdAz@91.233.8.25:443?security=tls&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=fra34.tracker-ws.click#TEL;Father_vpn
 trojan://Ixtv9_2nDz2YYxxiM3Q7Xncf1OZRHSDF@46.203.233.127:8446?security=tls&alpn=http/1.1&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=filesf1c9.static.tv-av.fun#@appsooner کانال تلگرام 🕊️
 trojan://MITIVpN@151.101.56.7:443?path=/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/NLSus---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh&security=tls&alpn=http/1.1&insecure=0&host=mitivpn---ss--s---mitivpn-22e.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#@Tarkshodeh 🇨🇷
@@ -3034,6 +3030,8 @@ trojan://MITIVpN@167.82.76.7:443?path=/---@Tarkshodeh---@Tarkshodeh/---@Tarkshod
 trojan://MITIVpN@199.232.78.101:443?path=/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/NLSus---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh&security=tls&alpn=http/1.1&insecure=0&host=mitivpn---ss--s---mitivpn-11e.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#@Tarkshodeh 🇨🇷
 trojan://MITIVpN@199.232.78.160:443?path=/&security=tls&alpn=http/1.1&insecure=0&host=mitivpn---ss--s---mitivpn-44e.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#@V2rayLs | Telegram ✅️
 trojan://MITIVpN@199.232.78.160:443?path=/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/NLSus---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh&security=tls&alpn=http/1.1&insecure=0&host=mitivpn---ss--s---mitivpn-44e.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#@Tarkshodeh 🇨🇷
+trojan://MItIVPN@199.232.78.101:443?security=tls&alpn=http/1.1&insecure=0&host=mitivpn---ss--s---mitivpn-11e.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#@prrofile_purple | 𝗙𝗮𝗦𝗧 💚
+trojan://MItIVPN@199.232.78.160:443?security=tls&alpn=http/1.1&insecure=0&host=mitivpn---ss--s---mitivpn-55e.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#@prrofile_purple | 𝗙𝗮𝗦𝗧 💚
 trojan://Masir_Sefid@37.156.46.29:2053?security=reality&pbk=w0XepGv1Hk0gBh1Apiw-nvn8SfzjWcDuxdxN1mpaF3g&headerType=none&fp=chrome&spx=/W8svbYrFok2DfFx&type=tcp&sni=store.steampowered.com&sid=20b301df70#❤️‍🔥 ک
 trojan://Masir_Sefid@37.156.46.29:2053?security=reality&pbk=w0XepGv1Hk0gBh1Apiw-nvn8SfzjWcDuxdxN1mpaF3g&headerType=none&fp=chrome&spx=/W8svbYrFok2DfFx&type=tcp&sni=store.steampowered.com&sid=20b301df70#❤️‍🔥 کانال تلگرام HiByeVPNN@
 trojan://Masir_Sefid@83.228.225.220:1040?security=reality&pbk=w0XepGv1Hk0gBh1Apiw-nvn8SfzjWcDuxdxN1mpaF3g&headerType=none&fp=chrome&spx=/aRBYGa427aKKE16&type=tcp&sni=store.steampowered.com&sid=84e87fdcdf2ea9e8#❤️‍🔥 کانال تلگرام HiByeVPNN@
@@ -3052,12 +3050,13 @@ trojan://MiTIVPN@199.232.78.160:443?path=/---@Tarkshodeh---@Tarkshodeh/---@Tarks
 trojan://MiTIVPN@199.232.78.160:443?path=/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/D-e2@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh&security=tls&alpn=http/1.1&insecure=0&host=mitivpn---ss--s---mitivpn-55e.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#@Tarkshodeh 🌙
 trojan://MiTiVPN@140.248.185.253:443?path=/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/s-w@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN&security=tls&alpn=http/1.1&insecure=0&host=4-mitivpn--mitivpn------mitivpn.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#@leviconfigs🪐-6
 trojan://MiTiVPN@146.75.57.120:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&security=tls&alpn=http/1.1&insecure=0&host=mitivpn--mitivpn.ac.ir&fp=chrome&type=ws&allowInsecure=0&sni=firefox.com#🔰 @prrofile_purple (تلگرام)
-trojan://MiTiVPN@146.75.57.160:443?type=ws&host=Abu.ac.ir&path=/—@MiTiVPN—@MiTiVPN&security=tls&fp=chrome&sni=cdn.akamai.steamstatic.com&alpn=http/1.1&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e#⚡️ @Nap_v2ray 🇨🇦
+trojan://MiTiVPN@151.101.56.255:443?security=tls&alpn=http/1.1&insecure=0&host=mitivpn---nl--s---mitivpn-2.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#@prrofile_purple | 𝗙𝗮𝗦𝗧 💚
 trojan://MiTiVPN@167.82.64.120:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&security=tls&alpn=http/1.1&insecure=0&host=mitivpn--mitivpn.ac.ir&fp=chrome&type=ws&allowInsecure=0&sni=firefox.com#🔰 @prrofile_purple (تلگرام)
 trojan://MiTiVPN@199.232.78.254:443?type=ws&host=Abu.ac.ir&path=/---@MiTiVPN---@MiTiVPN&security=tls&fp=chrome&sni=cdn.akamai.steamstatic.com&alpn=http/1.1&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e#⚡️  @Nap_v2ray 🇮🇶
 trojan://MiTiVPN@wwww.qarvian.ir:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&security=tls&alpn=http/1.1&insecure=0&host=mitivpn--mitivpn.ac.ir&fp=chrome&type=ws&allowInsecure=0&sni=firefox.com#🔰 @prrofile_purple (تلگرام)
 trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.173:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=/&security=tls&insecure=0&host=0yh5fx0h24pv.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net# ⚜️𝗝𝗼𝗶𝗻 ➠[Telegram:tik7net_vpn]
 trojan://Q2N72BKBByXWys3xXi2BKv-VwSEpPypQ@ir8.jetpingnet.com:2104?mode=stream-up&path=/&security=tls&alpn=h2&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=dl.jetpingnet.com#♾️𝗝𝗼𝗶𝗻➠🆔️ @ATLAS_V2VPN | 730
+trojan://R3jyS309IFXY1Ta0NKZO_EC5@spider-mohsen-production.up.railway.app:443?path=/live/dc853641-4531-46d4-93d2-fc5eabfabfa9?ed=2560&security=tls&alpn=http/1.1&insecure=1&host=spider-mohsen-production.up.railway.app&fp=chrome&type=ws&allowInsecure=1&sni=spider-mohsen-production.up.railway.app#@proxy_online_net
 trojan://SvCfTrojanbcdd0a945ddc@[2606:4700:4408::ac40:9bd1]:443?path=/trojan-cf&security=tls&alpn=http/1.1&insecure=0&host=proxy.csctvawtfagent.com&fp=chrome&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#@NexGozar | 7
 trojan://SvCfTrojanbcdd0a945ddc@[2a06:98c1:3120::7]:443?path=/trojan-cf&security=tls&alpn=http/1.1&insecure=0&host=proxy.csctvawtfagent.com&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#@NexGozar | 5
 trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?path=/trojan-cf&security=tls&insecure=0&host=proxy.csctvawtfagent.com&fp=chrome&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#@NexGozar | 9
@@ -3076,24 +3075,15 @@ trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&peer=f
 trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&type=tcp#@pass_net 2
 trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&type=tcp#@pass_net 5
 trojan://UX82473651@87.121.33.206:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=inviting-serval.otter826.click#@NexGozar | 13
-trojan://UX82473651@87.121.33.206:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=inviting-serval.otter826.click#@VPsave
-trojan://UX82473651@87.121.33.206:443?sni=inviting-serval.otter826.click&type=tcp#@OutlineReleasedKey
 trojan://UX82473651@glad-mallard.otter826.click:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=glad-mallard.otter826.click#@NexGozar | 9
 trojan://UX82473651@logical-kodiak.otter826.click:443?security=tls#@pass_net 2
 trojan://UX82473651@logical-kodiak.otter826.click:443?security=tls#@pass_net 4
 trojan://UX82473651@logical-kodiak.otter826.click:443?security=tls#@pass_net 5
 trojan://WFer-5gN21nfHbVB2N8s71Z74EPUfzVj@fi.zhabulik.ru:443?security=tls&alpn=h2,http/1.1&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=fi.zhabulik.ru#@prrofile_purple | 𝗙𝗮𝗦𝗧 💚
-trojan://WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0@43.156.36.253:443?sni=43.156.36.253&allowInsecure=1&type=tcp&fp=chrome#🇸🇬06 | ⚡Telegram = t.me/ex_proxies
-trojan://Z-jckziI1rW4yrUMorrv0Q@ipfast.kingmna.com:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=/TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER&security=tls&insecure=0&host=looaboi4jji.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#🔰 @prrofile_purple (تلگرام)
-trojan://Z-jckziI1rW4yrUMorrv0Q@ipfast.kingmna.com:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=/TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER&security=tls&insecure=0&host=looasaaa2boijji.global.ssl.fastly.net&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#🔰 @prrofile_purple (تلگرام)
-trojan://Z-jckziI1rW4yrUMorrv0Q@ipfast.kingmna.com:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=/TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER&security=tls&insecure=0&host=looasaaaboijji.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#🔰 @prrofile_purple (تلگرام)
-trojan://Z-jckziI1rW4yrUMorrv0Q@ipfast.kingmna.com:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=/TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER&security=tls&insecure=0&host=looazzboijji.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#🔰 @prrofile_purple (تلگرام)
-trojan://Z-jckziI1rW4yrUMorrv0Q@ipfast.kingmna.com:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=/TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER&security=tls&insecure=0&host=loosnsj5aboijji.global.ssl.fastly.net&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#🔰 @prrofile_purple (تلگرام)
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?type=tcp&security=tls&fp=chrome&sni=t21.emnode.top#@pass_net 5
 trojan://auto@129.146.254.39:443?path=/@Azarakhsh_Proxy?ed=2560&security=tls&alpn=http/1.1&host=tg.cmliussss.us.kg&fp=chrome&type=ws&sni=tg.cmliussss.us.kg#🩵+@Azarakhsh_Proxy+🩷
 trojan://auto@iranserver.com:8443?path=/@Azarakhsh_Proxy?ed=2560&security=tls&alpn=http/1.1&host=tg.cmliussss.us.kg&fp=chrome&type=ws&sni=tg.cmliussss.us.kg#🩵+@Azarakhsh_Proxy+🩷
 trojan://auto@zula.ir:443?path=/@Azarakhsh_Proxy?ed=2560&security=tls&alpn=http/1.1&host=tg.cmliussss.us.kg&fp=chrome&type=ws&sni=tg.cmliussss.us.kg#🩵+@Azarakhsh_Proxy+🩷
-trojan://b9b55277-010a-48de-8ad9-0fa1bb7de676@bauhinia01.abzoones.xyz:36206?security=tls#[217443] - 🇦🇺 Australia | @freenettir
 trojan://bX_lNHWoW6ywq82mI=KUr+8i__VSp0Hs_E@172.235.63.252:443?security=tls&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0#TEL;Father_vpn
 trojan://bpb-trojan@190.93.244.202:443?path=/tr?ed&security=tls&host=fcspring.ggff.net&type=ws&sni=fcspring.ggff.net#🩵+@Azarakhsh_Proxy+🩷
 trojan://bptHV5U91mWneB61rRKhCQ8f@87.121.218.169:443?security=tls&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=87.121.218.169#@leviconfigs🪐-26
@@ -3105,7 +3095,6 @@ trojan://cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5@31.76.102.62:443?security=reality&pbk=
 trojan://cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5@31.76.102.62:443?security=reality&pbk=yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&sni=static.anmbl.com&sid=43dcff53849b81e6#[19588] - Telegram : @configraygan
 trojan://cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5@31.76.102.62:443?sni=static.anmbl.com&security=reality&pbk=yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0&sid=43dcff53849b81e6&headerType=none&type=tcp&host=&fp=chrome#@pass_net 5
 trojan://cMCQxnflDO@31.76.10.180:36508?type=tcp&security=none#@v2rayng3
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?allowInsecure=0&sni=hk.catxstar.com#@fastkanfig
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?sni=hk.catxstar.com#@pass_net 2
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?sni=hk.catxstar.com#@pass_net 3
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?sni=hk.catxstar.com#@pass_net 4
@@ -3115,40 +3104,40 @@ trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?sni=hk.catxs
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?sni=hk.catxstar.com&type=tcp#@pass_net 3
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?sni=hk.catxstar.com&type=tcp#@pass_net 4
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?sni=hk.catxstar.com&type=tcp#@pass_net 5
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=0&sni=hk.catxstar.com#@fastkanfig
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&sni=hk.catxstar.com#@pass_net 5
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=hk.catxstar.com#[27352] - Telegram : @V2All
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=hk.catxstar.com#v2ray_configs_pool-155
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=hk.catxstar.com#@pass_net 5
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com&fp=chrome&type=tcp&headerType=none#@pass_net 5
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com&fp=chrome&type=tcp&headerType=none#🌍252484 | ⚡️Telegram = t.me/SOSkeyNET
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com&type=tcp&headerType=none#@pass_net 4
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com&type=tcp&headerType=none#@pass_net 5
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?sni=hk.catxstar.com#@pass_net 5
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?type=tcp&sni=hk.catxstar.com#@OutlineReleasedKey
-trojan://d7563108-615c-4338-a7bd-77f359869a4a@sclass-b1.catcat321.com:20051?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=hk.catxstar.com#@AZARBAYJB1
 trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?sni=107.174.218.92&type=tcp#@pass_net 1
 trojan://db266163-bcd8-4d17-bd11-89dc2d47fe71@trj.thugiping.com:443?security=tls&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=grmtrj.thugiping.com#🇩🇪@IRAN_V2PING
 trojan://de4dbc41-fe13-4498-b5b4-083e451270f6@89.116.46.68:443?path=/my-wbv&security=tls&insecure=0&host=zaintest.vuclip.com.cyylr.eu.cc&type=ws&allowInsecure=0&sni=zaintest.vuclip.com.cyylr.eu.cc#TEL:Father_vpn
 trojan://e0e09a65-9868-43de-9265-0af95e8b4dd8@trj.thugiping.com:443?security=tls&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=grmtrj.thugiping.com#🇩🇪@IRAN_V2PING
-trojan://e0e09a65-9868-43de-9265-0af95e8b4dd8@trj.thugiping.com:443?security=tls&sni=grmtrj.thugiping.com&fp=chrome&type=ws&path=/#Channel : @Daily_Configs
-trojan://ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f@www.wto.org:8443?allowInsecure=1&sni=jiangjc.pages.dev&type=ws&host=jiangjc.pages.dev&path=/#🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦
-trojan://f426d3c9-fb43-43c0-868b-898dfa451a74@194.5.98.83:8443?security=tls&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=likejennie.pages.dev#@fastkanfig
+trojan://ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f@www.wto.org:8443?allowInsecure=1&sni=jiangjc.pages.dev&type=ws&host=jiangjc.pages.dev&path=/#🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸
 trojan://ffa7b2ef-fffe-4643-b67c-f9fb9fa65766@trj.thugiping.com:443?security=tls&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=grmtrj.thugiping.com#🇩🇪@IRAN_V2PING
+trojan://frRpTvTxsCwm4vWGz88LMgoe@51.254.243.107:21402?security=tls&alpn=h2,http/1.1&insecure=0&headerType=&type=tcp&allowInsecure=0&sni=eu1.px.enzonic.com#@WallWeb Enzonic 🇫🇷 France Roubaix Trojan TCP IP
+trojan://frRpTvTxsCwm4vWGz88LMgoe@eu1.px.enzonic.com:21402?security=tls&alpn=h2,http/1.1&insecure=0&headerType=&type=tcp&allowInsecure=0&sni=eu1.px.enzonic.com#@WallWeb Enzonic 🇫🇷 France Roubaix Trojan TCP
+trojan://hgjkkjk66-vpnjantit.com@13.143.171.36:8443?security=tls&sni=be1.vpnjantit.com&type=tcp&headerType=none#@fastkanfig
+trojan://hgjkkjk66-vpnjantit.com@be1.vpnjantit.com:8443?security=tls&sni=be1.vpnjantit.com&type=tcp&headerType=none#@OutlineReleasedKey
+trojan://hgjkkjk66-vpnjantit.com@be1.vpnjantit.com:8443?security=tls&sni=be1.vpnjantit.com&type=tcp&headerType=none#@fastkanfig
 trojan://humanity@104.18.35.86:443?path=/assignment&security=tls&alpn=http/1.1&fm={"tcp":[{"type":"fragment","settings":{"packets":"tlshello","lengths":["0","104"]}}]}&insecure=0&host=www.volumerOot.coM.&type=ws&allowInsecure=0&sni=www.volumerOot.coM.#@prrofile_purple | 𝗙𝗮𝗦𝗧 💚
-trojan://humanity@104.18.35.86:443?path=/assignment&security=tls&alpn=http/1.1&fm={"tcp":[{"type":"fragment","settings":{"packets":"tlshello","lengths":["0","104"]}}]}&insecure=0&host=www.volumerOot.coM.&type=ws&allowInsecure=0&sni=www.volumerOot.coM.#🇺🇸252476 | ⚡️Telegram = t.me/SOSkeyNET
 trojan://humanity@104.18.35.86:443?path=/assignment&security=tls&alpn=http/1.1&fm={#@VPsave
 trojan://humanity@104.18.9.83:443?path=/assignment&security=tls&insecure=0&host=www.calmlunch.com&type=ws&allowInsecure=0#Telegram:@v2rayng3
 trojan://humanity@141.193.213.172:443?path=/assignment&security=tls&insecure=0&host=www.calmlunch.com&ech=ip.gs+udp://8.8.8.8&type=ws&allowInsecure=0&sni=www.calmlunch.com#@prrofile_purple | 𝗙𝗮𝗦𝗧 💚
 trojan://humanity@185.225.68.232:443?path=/assignment&security=tls&insecure=0&host=www.calmlunch.com&type=ws&allowInsecure=0&sni=www.calmlunch.com#@Tarkshodeh 🇺🇲
 trojan://humanity@188.114.97.6:443?path=//assignment&security=tls&alpn=http/1.1&fm={"tcp":[{"type":"fragment","settings":{"packets":"tlshello","lengths":["0","104"]}}]}&insecure=0&host=www.calmlunch.com&type=ws&allowInsecure=0&sni=www.calmlunch.com#@prrofile_purple | 𝗙𝗮𝗦𝗧 💚
+trojan://humanity@188.114.97.6:443?path=//assignment&security=tls&alpn=http/1.1&fm={"tcp":[{"type":"fragment","settings":{"packets":"tlshello","lengths":["0","104"]}}]}&insecure=0&host=www.ignitelimit.com&type=ws&allowInsecure=0&sni=www.ignitelimit.com#@prrofile_purple | 𝗙𝗮𝗦𝗧 💚
 trojan://humanity@188.114.97.6:443?path=/assignment&security=tls&alpn=http/1.1&fm={"tcp":[{"type":"fragment","settings":{"packets":"tlshello","lengths":["0","104"]}}]}&insecure=0&host=www.calmlunch.com&type=ws&allowInsecure=0&sni=www.calmlunch.com#@prrofile_purple | 𝗙𝗮𝗦𝗧 💚
-trojan://humanity@188.114.97.6:443?path=/assignment&security=tls&alpn=http/1.1&fm={"tcp":[{"type":"fragment","settings":{"packets":"tlshello","lengths":["0","104"]}}]}&insecure=0&host=www.calmlunch.com&type=ws&allowInsecure=0&sni=www.calmlunch.com#🇨🇦252474 | ⚡️Telegram = t.me/SOSkeyNET
+trojan://humanity@188.114.97.6:443?path=/assignment&security=tls&alpn=http/1.1&fm={"tcp":[{"type":"fragment","settings":{"packets":"tlshello","lengths":["0","104"]}}]}&insecure=0&host=www.ignitelimit.com&fp=unsafe&type=ws&allowInsecure=0&sni=www.ignitelimit.com#@prrofile_purple | 𝗙𝗮𝗦𝗧 💚
 trojan://humanity@188.114.97.6:443?path=/assignment&security=tls&alpn=http/1.1&fm={"tcp":[{"type":"fragment","settings":{"packets":"tlshello","lengths":["0","104"]}}]}&insecure=0&host=www.pleadcourt.org&type=ws&allowInsecure=0&sni=www.pleadcourt.org#@prrofile_purple | 𝗙𝗮𝗦𝗧 💚
 trojan://humanity@188.114.97.6:443?path=/assignment&security=tls&alpn=http/1.1&fm={"tcp":[{"type":"fragment","settings":{"packets":"tlshello","lengths":["0","104"]}}]}&insecure=0&host=www.volumeroot.com&type=ws&allowInsecure=0&sni=www.volumeroot.com#@prrofile_purple | 𝗙𝗮𝗦𝗧 💚
 trojan://humanity@188.114.97.6:443?path=/assignment&security=tls&alpn=http/1.1&fm={#@VPsave
 trojan://humanity@188.114.97.6:443?path=/assignment&security=tls&alpn=http/1.1&insecure=0&host=www.trusteeforward.com&fp=chrome&ech=cloudflare-ech.com+udp://1.1.1.1&type=ws&allowInsecure=0&sni=www.trusteeforward.com#@prrofile_purple | 𝗙𝗮𝗦𝗧 💚
 trojan://humanity@188.114.97.6:443?path=/assignment&security=tls&alpn=http/1.1&insecure=0&host=www.volumeroot.com&fp=chrome&ech=cloudflare-ech.com+udp://1.1.1.1&type=ws&allowInsecure=0&sni=www.volumeroot.com#@prrofile_purple | 𝗙𝗮𝗦𝗧 💚
+trojan://humanity@188.114.97.6:443?path=/assignment&security=tls&fm={"tcp":[{"type":"fragment","settings":{"packets":"tlshello","lengths":["0","104"]}}]}&insecure=0&host=www.ignitelimit.com&fp=unsafe&type=ws&allowInsecure=0&sni=www.ignitelimit.com#@prrofile_purple | 𝗙𝗮𝗦𝗧 💚
+trojan://humanity@188.114.97.6:443?path=/assignment&security=tls&fm={"tcp":[{"type":"fragment","settings":{"packets":"tlshello","lengths":["0","104"]}}]}&insecure=0&host=www.pleadcourt.org&fp=unsafe&type=ws&allowInsecure=0&sni=www.pleadcourt.org#@prrofile_purple | 𝗙𝗮𝗦𝗧 💚
 trojan://humanity@188.114.97.6:443?path=/assignment&security=tls&fm={"tcp":[{"type":"fragment","settings":{"packets":"tlshello","lengths":["0","104"]}}]}&insecure=0&host=www.pleadcourt.org&type=ws&allowInsecure=0&sni=www.pleadcourt.org#@prrofile_purple | 𝗙𝗮𝗦𝗧 💚
 trojan://humanity@188.114.97.6:443?path=/assignment&security=tls&insecure=0&host=www.calmloud.com&type=ws&allowInsecure=0&sni=www.calmloud.com#TEL;Father_vpn
 trojan://humanity@188.42.145.180:443?path=/assignment&security=tls&alpn=http/1.1&insecure=0&host=www.volumeroot.com&fp=chrome&type=ws&allowInsecure=0&sni=www.volumeroot.com#@Tarkshodeh 🇺🇲
@@ -3166,6 +3155,7 @@ trojan://lDU6Jpl4nSXA-x4sWmb1LQ@ipfast.kingmna.com:443?pcs=cd6e838b9bfe31cab8b3d
 trojan://lDU6Jpl4nSXA-x4sWmb1LQ@ipfast.kingmna.com:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=/TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER&security=tls&insecure=0&host=copy_az_channel_NUFiLTER_17i.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#🔰 @prrofile_purple (تلگرام)
 trojan://lDU6Jpl4nSXA-x4sWmb1LQ@ipfast.kingmna.com:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=/TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER&security=tls&insecure=0&host=copy_az_channel_NUFiLTER_7i.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#🔰 @prrofile_purple (تلگرام)
 trojan://mI7wiFfe88IJluAcsjrTeA@6684c82b33301f686684c82b33301f686684c82b33301f68.valfena.ir:4075?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=e2295065d9dfa0c4.valfena.ir#@appsooner کانال تلگرام 🕊️
+trojan://miTivpn@151.101.56.90:443?security=tls&alpn=http/1.1&insecure=0&host=mitivpn---ss--s---mitivpn-66e.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#@prrofile_purple | 𝗙𝗮𝗦𝗧 💚
 trojan://mitivpn@104.16.72.70:443?path=/index.php/ed=mitivpn&security=tls&alpn=http/1.1&insecure=0&host=gamingdll.ir&fp=chrome&type=ws&allowInsecure=0&sni=gamingdll.ir#TEL;Father_vpn
 trojan://mitivpn@151.101.36.244:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/NLSus---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN&security=tls&alpn=http/1.1&insecure=0&host=mitivpn-mitivpn.ac.ir&fp=chrome&type=ws&allowInsecure=0&sni=ns2.firefox.com#@cnetvpn
 trojan://mitivpn@151.101.56.56:443?path=/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/D-e2@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh&security=tls&alpn=http/1.1&insecure=0&host=mitivpn---ss--s---mitivpn-66e.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#@Tarkshodeh 🇧🇿
@@ -3193,12 +3183,10 @@ trojan://mitivpn@216.24.57.245:443?pcs=269860ac87ec93b0940ffdda080a568911f4af517
 trojan://mitivpn@27.50.48.49:443?path=/index.html/ed=mitivpn&security=tls&alpn=http/1.1&insecure=0&host=gamingdll.ir&fp=chrome&type=ws&allowInsecure=0&sni=gamingdll.ir#TEL;Father_vpn
 trojan://mitivpn@mitivpn-2.miti.lifestyle:443?type=ws&security=tls&path=/mitivpn?&host=shah.miti.lifeStyle.&sni=shah.miti.lifeStyle&alpn=http/1.1&fp=chrome&pinSHA256=269860ac87ec93b0940ffdda080a568911f4af517b1967e5535a4355f558f4c4&pcs=269860ac87ec93b0940ffdda080a568911f4af517b1967e5535a4355f558f4c4#configraygan
 trojan://mitivpn@mitivpn.miti.lifestyle:443?type=ws&security=tls&path=/mitivpn?&host=shah.miti.lifeStyle.&sni=shah.miti.lifeStyle&alpn=http/1.1&fp=chrome&pinSHA256=269860ac87ec93b0940ffdda080a568911f4af517b1967e5535a4355f558f4c4&pcs=269860ac87ec93b0940ffdda080a568911f4af517b1967e5535a4355f558f4c4#configraygan
-trojan://nodes-402d4d44@node-nl-1.v2sv.top:8443?security=tls&headerType=none&type=tcp&sni=node-nl-1.v2sv.top#ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🦭
 trojan://nzrc4ma4087c1ukr@104.18.154.96:2083?path=/WWEiIlL225IiiILl&security=tls&insecure=0&host=dl1.rahetejarat.com&fp=chrome&type=httpupgrade&allowInsecure=0&sni=dl2.rahetejarat.com#✔︎𝐜𝐡𝐚𝐧𝐧𝐞𝐥➪@ConfigV2rayForFree
 trojan://nzrc4ma4087c1ukr@188.114.96.1:2083?path=/WWEiIlL225IiiILl&security=tls&insecure=0&host=dl1.rahetejarat.com&fp=chrome&type=httpupgrade&allowInsecure=0&sni=dl2.rahetejarat.com#✔︎𝐜𝐡𝐚𝐧𝐧𝐞𝐥➪@ConfigV2rayForFree
 trojan://nzrc4ma4087c1ukr@188.114.96.4:2083?path=/WWEiIlL225IiiILl&security=tls&insecure=0&host=dl1.rahetejarat.com&fp=chrome&type=httpupgrade&allowInsecure=0&sni=dl2.rahetejarat.com#✔︎𝐜𝐡𝐚𝐧𝐧𝐞𝐥➪@ConfigV2rayForFree
 trojan://nzrc4ma4087c1ukr@188.114.96.5:2083?path=/WWEiIlL225IiiILl&security=tls&insecure=0&host=dl1.rahetejarat.com&fp=chrome&type=httpupgrade&allowInsecure=0&sni=dl2.rahetejarat.com#✔︎𝐜𝐡𝐚𝐧𝐧𝐞𝐥➪@ConfigV2rayForFree
-trojan://q40A_5jyfqg8X1i__GcNfA@ipfaast1.kingmna.com:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=/&security=tls&insecure=0&host=jdtznin50fel.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#@meliproxyy
 trojan://q40A_5jyfqg8X1i__GcNfA@ipfaast1.kingmna.com:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=/&security=tls&insecure=0&host=jdtznin50fel.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#configraygan
 trojan://q40A_5jyfqg8X1i__GcNfA@ipfaast1.kingmna.com:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=/&security=tls&insecure=0&host=vtroafjf5knx.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#configraygan
 trojan://q40A_5jyfqg8X1i__GcNfA@ipfaast1.kingmna.com:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&insecure=0&host=vtroafjf5knx.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#configraygan
@@ -3210,20 +3198,8 @@ trojan://sshs8_6481354771@86.38.247.109:2087?security=tls&sni=ul-singapore1.09vp
 trojan://t5ZTZ0bYgRLNmJKv-Wg2wmsMx21s6RhX@78.17.171.140:2053?path=/2fc2ec03a65d451dffa4592d68c43a29?&security=tls&alpn=http/1.1&insecure=0&host=ra-p1.victorycloud.ru&type=ws&allowInsecure=0&sni=ra-p1.victorycloud.ru#@pass_net 3
 trojan://t5ZTZ0bYgRLNmJKv-Wg2wmsMx21s6RhX@78.17.171.140:2053?path=/2fc2ec03a65d451dffa4592d68c43a29?&security=tls&alpn=http/1.1&insecure=0&host=ra-p1.victorycloud.ru&type=ws&allowInsecure=0&sni=ra-p1.victorycloud.ru#@pass_net 4
 trojan://t5ZTZ0bYgRLNmJKv-Wg2wmsMx21s6RhX@78.17.171.140:2053?path=/2fc2ec03a65d451dffa4592d68c43a29?&security=tls&alpn=http/1.1&insecure=0&host=ra-p1.victorycloud.ru&type=ws&allowInsecure=0&sni=ra-p1.victorycloud.ru#@pass_net 5
-trojan://uAr_Uq9D-o_fL-WLtpNPJA@90.98.0.5:443?type=xhttp&security=tls&path=/&host=ax1oq5um3jgo.global.ssl.fastly.net&mode=auto&sni=office.net&fp=chrome&pinSHA256=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e#@VPsave
-trojan://uAr_Uq9D-o_fL-WLtpNPJA@ipfaast1.kingmna.com:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=/&security=tls&insecure=0&host=hk4ig6yof0m1.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#@mehrosaboran
-trojan://uAr_Uq9D-o_fL-WLtpNPJA@ipfaast1.kingmna.com:443?type=xhttp&security=tls&path=/&host=hk4ig6yof0m1.global.ssl.fastly.net&mode=auto&sni=office.net&fp=chrome&pinSHA256=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e#@VPsave
-trojan://uAr_Uq9D-o_fL-WLtpNPJA@ipfaast2.kingmna.com:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=/&security=tls&insecure=0&host=klwzpdygb486.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#@mehrosaboran
-trojan://uAr_Uq9D-o_fL-WLtpNPJA@ipfaast2.kingmna.com:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=/&security=tls&insecure=0&host=klwzpdygb486.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#@vmesskhodam
-trojan://uAr_Uq9D-o_fL-WLtpNPJA@ipfaast2.kingmna.com:443?type=xhttp&security=tls&path=/&host=klwzpdygb486.global.ssl.fastly.net&mode=auto&sni=office.net&fp=chrome&pinSHA256=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e#@VPsave
-trojan://uAr_Uq9D-o_fL-WLtpNPJA@ipfaast3.kingmna.com:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=/&security=tls&insecure=0&host=bx83frq0ekit.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#@mehrosaboran
-trojan://uAr_Uq9D-o_fL-WLtpNPJA@ipfaast3.kingmna.com:443?type=xhttp&security=tls&path=/&host=bx83frq0ekit.global.ssl.fastly.net&mode=auto&sni=office.net&fp=chrome&pinSHA256=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e#@VPsave
-trojan://uAr_Uq9D-o_fL-WLtpNPJA@ipfaast4.kingmna.com:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=/&security=tls&insecure=0&host=w6ztt3rt1uzl.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#@mehrosaboran
-trojan://uAr_Uq9D-o_fL-WLtpNPJA@ipfaast4.kingmna.com:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&security=tls&insecure=0&host=w6ztt3rt1uzl.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#@B2Hub
-trojan://uAr_Uq9D-o_fL-WLtpNPJA@ipfaast4.kingmna.com:443?type=xhttp&security=tls&path=/&host=w6ztt3rt1uzl.global.ssl.fastly.net&mode=auto&sni=office.net&fp=chrome&pinSHA256=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e#@VPsave
 trojan://xhl549341@104.18.43.174:443?security=tls&alpn=h3&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=tro.baiyi.cloudns.org#@pass_net 3
 trojan://xvwgZ8BFEJd4Cc/hx5hatRpJhalFbeAfUgRX9nDK0GQ=@vip.zetru.nl:2083?fp=chrome&pbk=uJre5cjAFqVZqtp0c9LO7XWGhCPr1UJKOT2NZTJSRjU&security=reality&sid=c389155b&sni=www.cloudflare.com&spx=/81cd3c378effdce&type=tcp#@V2ray_confiig
-trojan://xvwgZ8BFEJd4Cc/hx5hatRpJhalFbeAfUgRX9nDK0GQ=@vip.zetru.nl:2083?fp=chrome&pbk=uJre5cjAFqVZqtp0c9LO7XWGhCPr1UJKOT2NZTJSRjU&security=reality&sid=c389155b&sni=www.cloudflare.com&spx=/81cd3c378effdce&type=tcp#@meliproxyy
 trojan://Aimer@167.68.4.199:2053?ed=2560&eh=Sec-WebSocket-Protocol&host=epge.muarua.filegear-sg.me&path=%2F%3Fproxyip%3Dts.hpc.tw&sni=epge.muarua.filegear-sg.me&type=ws#%3E%3E%40oneclickvpnkeys%3A%3AUS
 trojan://LcICDcp%21jD9TFV%24NbH@dl2uf-ivdezilz3e86rk18.hhvt37tjm2xbosql5hxogn-y.workers.dev:443?path=%2Ftr%2Fpg4wM48V9O859nmqsJg22EOFKN4S570y%3Fed%3D2560&security=tls&alpn=http%2F1.1&insecure=0&host=dl2uf-ivdezilz3e86rk18.hhvt37tjm2xbosql5hxogn-y.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=dl2uF-iVdeZILZ3E86rK18.Hhvt37tjm2XBOsQL5HXogN-Y.woRKERS.dEv#%3E%3E%40configV2rayNG%3A%3AUS
 trojan://eabf1999fefbb7d2@waysi.waysi6688.workers.dev:2087?alpn=http%2F1.1&ed=2560&eh=Sec-WebSocket-Protocol&fp=ios&host=waysi.waysi6688.workers.dev&path=%2Ftr%2FsMpzOZ0eWEt6jbZ1jjN3BaM7LLoQ&sni=WaYSi.wAYsI6688.WOrkeRS.deV&type=ws#%3E%3E%40oneclickvpnkeys%3A%3AUS
