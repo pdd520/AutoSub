@@ -1,6 +1,6 @@
 # 节点订阅统计与下载
 
-更新时间：2026-12-30 10:24 CST
+更新时间：2026-12-31 10:08 CST
 
 ## 节点统计：
 ```
@@ -36,14 +36,14 @@
 [警告] 下载失败：https://raw.githubusercontent.com/lagzian/SS-Collector/main/SS/VM_TrinityBase  404 Client Error: Not Found for url: https://raw.githubusercontent.com/lagzian/SS-Collector/main/SS/VM_TrinityBase
 [分组] 有效 36 条
 [分组] 失效 16 条
-[写入] ss.txt : 15268 条
+[写入] ss.txt : 15171 条
 [写入] ssr.txt : 12 条
-[写入] vmess.txt : 12893 条
-[写入] vless.txt : 17217 条
-[写入] trojan.txt : 3222 条
-[写入] hysteria2.txt : 723 条
-[写入] clash.yaml : 13700 条
-[完成] all.txt : 49904 条
+[写入] vmess.txt : 13075 条
+[写入] vless.txt : 17675 条
+[写入] trojan.txt : 3245 条
+[写入] hysteria2.txt : 742 条
+[写入] clash.yaml : 13775 条
+[完成] all.txt : 50486 条
 ```
 
 ## 下载链接：
